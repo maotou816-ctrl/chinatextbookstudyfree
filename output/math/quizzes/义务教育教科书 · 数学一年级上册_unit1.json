@@ -1,0 +1,701 @@
+{
+  "textbook": "人教版小学数学一年级上册",
+  "unit": "准备课",
+  "unit_number": 1,
+  "unit_test": {
+    "title": "第1单元「准备课」基础过关测验",
+    "total_score": 103,
+    "time_minutes": 40,
+    "questions": [
+      {
+        "answer": "错",
+        "difficulty": 1,
+        "explanation": "题目说一排有5个物体，但只数到第4个时，还有1个没有数到，所以不能说总数是4。要把5个物体都数过，最后数到5，才能确定总数是5。",
+        "knowledge_point": "1~10各数的数数与认读",
+        "options": [],
+        "question": "一排有5个物体，只数到第4个，就能说这排物体一共有4个。",
+        "score": 2,
+        "type": "true_false",
+        "id": 1
+      },
+      {
+        "type": "true_false",
+        "score": 2,
+        "difficulty": 1,
+        "knowledge_point": "同样多、多、少的含义",
+        "question": "两个篮子里各装了5个苹果，说明这两个篮子里的苹果同样多。",
+        "options": [],
+        "answer": "对",
+        "explanation": "两个篮子里的苹果都是5个。把苹果一个对一个配起来，两边都没有剩余，所以这两个篮子里的苹果同样多。",
+        "id": 2
+      },
+      {
+        "answer": "对",
+        "difficulty": 1,
+        "explanation": "1到10从小到大依次是1、2、3、4、5、6、7、8、9、10。9后面的一个数是10，所以10在9的后面。",
+        "knowledge_point": "1~10各数的数数与认读",
+        "options": [],
+        "question": "从小到大数，10在9的后面。",
+        "score": 2,
+        "type": "true_false",
+        "id": 3
+      },
+      {
+        "type": "true_false",
+        "score": 2,
+        "difficulty": 2,
+        "knowledge_point": "同样多、多、少的含义",
+        "question": "小明有3块糖，小红有5块糖，小明比小红多。",
+        "options": [],
+        "answer": "错",
+        "explanation": "小明有3块糖，小红有5块糖。把两人的糖一一配对后，小红还剩下糖，所以小红比小明多，小明比小红少。题干说小明比小红多，因此是错的。",
+        "id": 4
+      },
+      {
+        "id": 5,
+        "type": "true_false",
+        "score": 2,
+        "difficulty": 2,
+        "knowledge_point": "比多少的实践应用",
+        "question": "3只兔子分4个萝卜，每个兔子分1个，萝卜会有剩余。",
+        "options": [],
+        "answer": "对",
+        "explanation": "$4 > 3$，萝卜比兔子多，所以分完后还剩 $4 - 3 = 1$ 个。验算：$3 + 1 = 4$。"
+      },
+      {
+        "answer": "5个",
+        "difficulty": 1,
+        "explanation": "一只手有1个大拇指和4个手指，一个一个数，共有5个手指头，所以答案是5个。",
+        "knowledge_point": "1~10各数的数数与认读",
+        "options": [
+          "4个",
+          "6个",
+          "5个",
+          "3个"
+        ],
+        "question": "一只手有几个手指头？",
+        "score": 5,
+        "type": "choice",
+        "id": 6
+      },
+      {
+        "type": "choice",
+        "score": 5,
+        "difficulty": 1,
+        "knowledge_point": "同样多、多、少的含义",
+        "question": "桌上有3个杯子和3个盖子，杯子和盖子的数量关系是？",
+        "options": [
+          "杯子多",
+          "盖子多",
+          "同样多",
+          "无法确定"
+        ],
+        "answer": "同样多",
+        "explanation": "杯子有3个，盖子也有3个。两组数量相等，一一配对后都没有剩余，所以杯子和盖子同样多。",
+        "id": 7
+      },
+      {
+        "answer": "5",
+        "difficulty": 1,
+        "explanation": "从小到大数，4、5、6依次相邻，所以6前面的一个数是5。",
+        "knowledge_point": "1~10各数的数数与认读",
+        "options": [
+          "7",
+          "5",
+          "4",
+          "8"
+        ],
+        "question": "按从小到大的顺序数，6前面的一个数是几？",
+        "score": 5,
+        "type": "choice",
+        "id": 8
+      },
+      {
+        "answer": "9",
+        "difficulty": 1,
+        "explanation": "从小到大数，8后面的一个数是9，所以9比8大。选项中的6和7比8小，8与8相同。",
+        "knowledge_point": "1~10各数的数数与认读",
+        "options": [
+          "8",
+          "6",
+          "7",
+          "9"
+        ],
+        "question": "下面哪个数比8大？",
+        "score": 5,
+        "type": "choice",
+        "id": 9
+      },
+      {
+        "type": "choice",
+        "score": 5,
+        "difficulty": 1,
+        "knowledge_point": "同样多、多、少的含义",
+        "question": "盘子里有8个红苹果，6个青苹果，哪种苹果少？",
+        "options": [
+          "红苹果少",
+          "青苹果少",
+          "一样多",
+          "无法比较"
+        ],
+        "answer": "青苹果少",
+        "explanation": "红苹果有8个，青苹果有6个。把两种苹果一一配对后，红苹果还有剩余，因此青苹果比红苹果少。",
+        "id": 10
+      },
+      {
+        "type": "choice",
+        "score": 5,
+        "difficulty": 1,
+        "knowledge_point": "1~10各数的数数与认读",
+        "question": "桌上有3支铅笔，盒子里还有2支铅笔。一共有几支铅笔？",
+        "options": [
+          "4支",
+          "6支",
+          "5支",
+          "3支"
+        ],
+        "answer": "5支",
+        "explanation": "桌上有3支，盒子里有2支。把两处的铅笔合起来一个一个数，共数到5，所以一共有5支铅笔。",
+        "id": 11
+      },
+      {
+        "id": 12,
+        "type": "choice",
+        "score": 5,
+        "difficulty": 2,
+        "knowledge_point": "比多少的实践应用",
+        "question": "小明有5个球，小红有7个球，谁的球多？",
+        "options": [
+          "小明多",
+          "小红多",
+          "一样多",
+          "不确定"
+        ],
+        "answer": "小红多",
+        "explanation": "$7 > 5$，所以小红的球多。"
+      },
+      {
+        "id": 13,
+        "type": "choice",
+        "score": 5,
+        "difficulty": 2,
+        "knowledge_point": "比多少的实践应用",
+        "question": "5个小朋友分6把椅子，每人坐一把，结果是？",
+        "options": [
+          "椅子有剩余",
+          "小朋友没位子",
+          "刚好坐满",
+          "无法判断"
+        ],
+        "answer": "椅子有剩余",
+        "explanation": "椅子6把，人5个，$6 > 5$，所以会有多出来的椅子。验算：$6 - 5 = 1$。"
+      },
+      {
+        "type": "choice",
+        "score": 5,
+        "difficulty": 2,
+        "knowledge_point": "1~10各数的数数与认读",
+        "question": "从10开始倒着数，第3个数是几？",
+        "options": [
+          "8",
+          "7",
+          "9",
+          "6"
+        ],
+        "answer": "8",
+        "explanation": "从10开始倒着数，10是第1个数，9是第2个数，8是第3个数，所以答案是8。",
+        "id": 14
+      },
+      {
+        "answer": "6颗",
+        "difficulty": 1,
+        "explanation": "红珠有2颗，蓝珠有3颗，黄珠有1颗。把三组珠子合起来，接着数：红珠数到2，蓝珠接着数到5，黄珠再数到6，因此一共有6颗珠子。",
+        "knowledge_point": "1~10各数的数数与认读",
+        "options": [
+          "5颗",
+          "7颗",
+          "6颗",
+          "4颗"
+        ],
+        "question": "盘子里有2颗红珠、3颗蓝珠和1颗黄珠。盘子里一共有几颗珠子？",
+        "score": 5,
+        "type": "choice",
+        "id": 15
+      },
+      {
+        "type": "choice",
+        "score": 5,
+        "difficulty": 2,
+        "knowledge_point": "同样多、多、少的含义",
+        "question": "第一排摆了4个圆，第二排也摆了4个圆，两排圆的关系是？",
+        "options": [
+          "第一排多",
+          "第二排多",
+          "不能比较",
+          "同样多"
+        ],
+        "answer": "同样多",
+        "explanation": "第一排有4个圆，第二排也有4个圆。一一对应后两排都没有剩余，所以两排圆同样多。",
+        "id": 16
+      },
+      {
+        "id": 17,
+        "type": "choice",
+        "score": 5,
+        "difficulty": 3,
+        "knowledge_point": "比多少的实践应用",
+        "question": "猫妈妈钓了8条鱼，小猫钓了5条鱼，小猫再钓几条就和妈妈同样多？",
+        "options": [
+          "2条",
+          "3条",
+          "4条",
+          "13条"
+        ],
+        "answer": "3条",
+        "explanation": "要求同样多，即小猫也要有8条。$8 - 5 = 3$（条）。验算：$5 + 3 = 8$。"
+      },
+      {
+        "id": 18,
+        "type": "choice",
+        "score": 5,
+        "difficulty": 3,
+        "knowledge_point": "比多少的实践应用",
+        "question": "一列队伍中小华前面有2人，后面有3人，这一队共有几人？",
+        "options": [
+          "4人",
+          "5人",
+          "6人",
+          "7人"
+        ],
+        "answer": "6人",
+        "explanation": "前面2人 + 小华本人(1人) + 后面3人。列式：$2 + 1 + 3 = 6$。"
+      },
+      {
+        "answer": "3",
+        "difficulty": 1,
+        "explanation": "题目明确说家里只有爸爸、妈妈和小明，共有3个人，所以空格填3。",
+        "knowledge_point": "1~10各数的数数与认读",
+        "options": [],
+        "question": "小明家只有爸爸、妈妈和小明。小明家一共有___口人。",
+        "score": 5,
+        "type": "fill_blank",
+        "id": 19
+      },
+      {
+        "answer": "6",
+        "difficulty": 1,
+        "explanation": "题目给出4个苹果和2个梨，水果总数是两组数量合起来。从4接着数两个数：5、6，因此一共有6个水果。",
+        "knowledge_point": "1~10各数的数数与认读",
+        "options": [],
+        "question": "桌上有4个苹果和2个梨，一共有___个水果。",
+        "score": 5,
+        "type": "fill_blank",
+        "id": 20
+      },
+      {
+        "id": 21,
+        "type": "fill_blank",
+        "score": 5,
+        "difficulty": 2,
+        "knowledge_point": "比多少的实践应用",
+        "question": "小红有 10 支铅笔，小明有 8 支，小红比小明多 ___ 支。",
+        "options": [],
+        "answer": "2",
+        "explanation": "求多多少用减法。$10 - 8 = 2$（支）。验算：$8 + 2 = 10$。"
+      },
+      {
+        "answer": "7",
+        "difficulty": 1,
+        "explanation": "从6开始往后数一个数，6后面紧接着是7，因此空格填7。",
+        "knowledge_point": "1~10各数的数数与认读",
+        "options": [],
+        "question": "从6开始往后数一个数，是___。",
+        "score": 5,
+        "type": "fill_blank",
+        "id": 22
+      },
+      {
+        "answer": "8",
+        "difficulty": 1,
+        "explanation": "从9开始倒着数一个数，9前面的数是8，因此空格填8。",
+        "knowledge_point": "1~10各数的数数与认读",
+        "options": [],
+        "question": "从9开始倒着数一个数，是___。",
+        "score": 5,
+        "type": "fill_blank",
+        "id": 23
+      },
+      {
+        "type": "fill_blank_text",
+        "score": 3,
+        "difficulty": 2,
+        "knowledge_point": "同样多、多、少的含义",
+        "question": "小华的贴纸比小雨少。填空：从“小华、小雨、一样多”中选一个填在横线上。贴纸多的是______。",
+        "options": [],
+        "answer": "小雨",
+        "explanation": "题目说明小华的贴纸比小雨少，所以小雨的贴纸比小华多。按给定词语范围填写，小雨是正确答案。",
+        "id": 24
+      }
+    ]
+  },
+  "exam": {
+    "title": "第1单元「准备课」综合素质大比拼",
+    "total_score": 100,
+    "time_minutes": 60,
+    "questions": [
+      {
+        "id": 1,
+        "type": "true_false",
+        "score": 2,
+        "difficulty": 1,
+        "knowledge_point": "1~10各数的数数与认读",
+        "question": "7在6的后面，所以7比6大。",
+        "options": [],
+        "answer": "对",
+        "explanation": "在自然数顺序中，后面的数比前面的数大。"
+      },
+      {
+        "id": 2,
+        "type": "true_false",
+        "score": 2,
+        "difficulty": 1,
+        "knowledge_point": "同样多、多、少的含义",
+        "question": "5比4多，4比5少。",
+        "options": [],
+        "answer": "对",
+        "explanation": "比较大小的相对性。$5 > 4$，则 $4 < 5$。"
+      },
+      {
+        "id": 3,
+        "type": "true_false",
+        "score": 2,
+        "difficulty": 2,
+        "knowledge_point": "1~10各数的数数与认读",
+        "question": "把3个苹果放在2个盘子里，每个盘子一定都有苹果。",
+        "options": [],
+        "answer": "错",
+        "explanation": "不一定。可能一个盘子放3个，另一个盘子放0个。"
+      },
+      {
+        "id": 4,
+        "type": "true_false",
+        "score": 2,
+        "difficulty": 2,
+        "knowledge_point": "同样多、多、少的含义",
+        "question": "只要是一一对应后没有剩余，这两组物体就同样多。",
+        "options": [],
+        "answer": "对",
+        "explanation": "一一对应法是判断同样多的标准逻辑。"
+      },
+      {
+        "id": 5,
+        "type": "true_false",
+        "score": 2,
+        "difficulty": 3,
+        "knowledge_point": "比多少的实践应用",
+        "question": "小红和小明同样高，后来小红长高了2厘米，现在还是同样高。",
+        "options": [],
+        "answer": "错",
+        "explanation": "原本一样，其中一人增加了，现在肯定不一样高了。"
+      },
+      {
+        "id": 6,
+        "type": "choice",
+        "score": 5,
+        "difficulty": 1,
+        "knowledge_point": "1~10各数的数数与认读",
+        "question": "数一数，太阳有几个？",
+        "options": [
+          "1个",
+          "2个",
+          "3个",
+          "0个"
+        ],
+        "answer": "1个",
+        "explanation": "常识与数数：天空只有一个太阳。"
+      },
+      {
+        "id": 7,
+        "type": "choice",
+        "score": 5,
+        "difficulty": 1,
+        "knowledge_point": "同样多、多、少的含义",
+        "question": "哥哥有6支笔，姐姐也有6支笔，他们的笔？",
+        "options": [
+          "同样多",
+          "哥哥多",
+          "姐姐多",
+          "不能比"
+        ],
+        "answer": "同样多",
+        "explanation": "$6 = 6$，所以同样多。"
+      },
+      {
+        "id": 8,
+        "type": "choice",
+        "score": 5,
+        "difficulty": 2,
+        "knowledge_point": "1~10各数的数数与认读",
+        "question": "按规律数数：2, 4, 6, 8, ( )。括号里应该是？",
+        "options": [
+          "9",
+          "10",
+          "11",
+          "12"
+        ],
+        "answer": "10",
+        "explanation": "每次加2。$8 + 2 = 10$。"
+      },
+      {
+        "id": 9,
+        "type": "choice",
+        "score": 5,
+        "difficulty": 2,
+        "knowledge_point": "同样多、多、少的含义",
+        "question": "小花有10元钱，小明有7元钱，谁的钱少？",
+        "options": [
+          "小花少",
+          "小明少",
+          "一样多",
+          "无法判断"
+        ],
+        "answer": "小明少",
+        "explanation": "$7 < 10$，所以小明少。"
+      },
+      {
+        "id": 10,
+        "type": "choice",
+        "score": 5,
+        "difficulty": 2,
+        "knowledge_point": "比多少的实践应用",
+        "question": "水壶能装4杯水，现在有5个人，每人一杯够分吗？",
+        "options": [
+          "够分",
+          "不够分",
+          "正好",
+          "不确定"
+        ],
+        "answer": "不够分",
+        "explanation": "$4 < 5$，水壶的水量少于人数，所以不够。"
+      },
+      {
+        "id": 11,
+        "type": "choice",
+        "score": 5,
+        "difficulty": 2,
+        "knowledge_point": "1~10各数的数数与认读",
+        "question": "从左往右数，第4个数字是几？（列：1, 3, 5, 7, 9）",
+        "options": [
+          "3",
+          "5",
+          "7",
+          "9"
+        ],
+        "answer": "7",
+        "explanation": "1是第1，3是第2，5是第3，7是第4。"
+      },
+      {
+        "id": 12,
+        "type": "choice",
+        "score": 5,
+        "difficulty": 2,
+        "knowledge_point": "比多少的实践应用",
+        "question": "左边有6块橡皮，右边有9块橡皮，要把两边变得同样多，应该？",
+        "options": [
+          "右边给左边一些",
+          "左边给右边一些",
+          "不动",
+          "拿走左边的"
+        ],
+        "answer": "右边给左边一些",
+        "explanation": "右边多，左边少，平衡需要多的一方向少的一方提供。验算：右边给左边1块，变7和8；给1.5块（或右边拿掉3块）。"
+      },
+      {
+        "id": 13,
+        "type": "choice",
+        "score": 5,
+        "difficulty": 3,
+        "knowledge_point": "1~10各数的数数与认读",
+        "question": "比5大且比8小的数有几个？",
+        "options": [
+          "1个",
+          "2个",
+          "3个",
+          "4个"
+        ],
+        "answer": "2个",
+        "explanation": "符合条件的数有 6 和 7，共2个。"
+      },
+      {
+        "id": 14,
+        "type": "choice",
+        "score": 5,
+        "difficulty": 3,
+        "knowledge_point": "比多少的实践应用",
+        "question": "小明排队，从前数他是第3个，从后数他也是第3个，这一队共有几人？",
+        "options": [
+          "4人",
+          "5人",
+          "6人",
+          "7人"
+        ],
+        "answer": "5人",
+        "explanation": "前面2人 + 小明1人 + 后面2人 = 5人。列式：$3 + 3 - 1 = 5$。"
+      },
+      {
+        "id": 15,
+        "type": "choice",
+        "score": 5,
+        "difficulty": 3,
+        "knowledge_point": "同样多、多、少的含义",
+        "question": "两根绳子一样长，第一根剪掉1米，第二根剪掉2米，剩下的哪根长？",
+        "options": [
+          "第一根剩下的长",
+          "第二根剩下的长",
+          "一样长",
+          "无法比较"
+        ],
+        "answer": "第一根剩下的长",
+        "explanation": "减去的越少，剩下的越多。$1 < 2$，所以第一根剩下的长。"
+      },
+      {
+        "id": 16,
+        "type": "choice",
+        "score": 5,
+        "difficulty": 1,
+        "knowledge_point": "1~10各数的数数与认读",
+        "question": "写数时，8像什么？",
+        "options": [
+          "鸭子",
+          "耳朵",
+          "葫芦",
+          "红旗"
+        ],
+        "answer": "葫芦",
+        "explanation": "数字形象化记忆：8像葫芦。"
+      },
+      {
+        "id": 17,
+        "type": "choice",
+        "score": 5,
+        "difficulty": 2,
+        "knowledge_point": "1~10各数的数数与认读",
+        "question": "双休放假，星期六和星期天一共放假几天？",
+        "options": [
+          "1天",
+          "2天",
+          "3天",
+          "5天"
+        ],
+        "answer": "2天",
+        "explanation": "数一数：1（周六），2（周日）。共2天。"
+      },
+      {
+        "id": 18,
+        "type": "choice",
+        "score": 5,
+        "difficulty": 3,
+        "knowledge_point": "比多少的实践应用",
+        "question": "一筐苹果不到10个，比7个多，可能是多少个？",
+        "options": [
+          "6个",
+          "7个",
+          "9个",
+          "10个"
+        ],
+        "answer": "9个",
+        "explanation": "大于7且小于10的数有8和9。选项中只有9符合。"
+      },
+      {
+        "id": 19,
+        "type": "fill_blank",
+        "score": 5,
+        "difficulty": 2,
+        "knowledge_point": "1~10各数的数数与认读",
+        "question": "小明有 4 块饼干，妈妈又给了他 3 块，他现在一共 ___ 块饼干。",
+        "options": [],
+        "answer": "7",
+        "explanation": "$4 + 3 = 7$。验算：$7 - 3 = 4$。"
+      },
+      {
+        "id": 20,
+        "type": "fill_blank",
+        "score": 5,
+        "difficulty": 2,
+        "knowledge_point": "1~10各数的数数与认读",
+        "question": "停车场原来有 9 辆车，开走了 4 辆，还剩 ___ 辆。",
+        "options": [],
+        "answer": "5",
+        "explanation": "$9 - 4 = 5$。验算：$5 + 4 = 9$。"
+      },
+      {
+        "id": 21,
+        "type": "fill_blank",
+        "score": 5,
+        "difficulty": 3,
+        "knowledge_point": "比多少的实践应用",
+        "question": "小红有 6 颗星，小亮有 10 颗星，小亮给小红 ___ 颗星，两人的星就同样多。",
+        "options": [],
+        "answer": "2",
+        "explanation": "总数：$6 + 10 = 16$。同样多即每人 $16 \bdiv 2 = 8$ 颗。$10 - 8 = 2$。验算：$6 + 2 = 8$，$10 - 2 = 8$。"
+      },
+      {
+        "id": 22,
+        "type": "calculation",
+        "score": 5,
+        "difficulty": 1,
+        "knowledge_point": "1~10各数的数数与认读",
+        "question": "计算：$5 + 5 = ?$",
+        "options": [],
+        "answer": "10",
+        "explanation": "$5 + 5 = 10$。验算：$10 - 5 = 5$。"
+      },
+      {
+        "id": 23,
+        "type": "calculation",
+        "score": 5,
+        "difficulty": 2,
+        "knowledge_point": "1~10各数的数数与认读",
+        "question": "计算：$10 - 7 = ?$",
+        "options": [],
+        "answer": "3",
+        "explanation": "$10 - 7 = 3$。验算：$7 + 3 = 10$。"
+      }
+    ]
+  },
+  "knowledge_summary": [
+    {
+      "common_mistakes": [
+        "点数时漏数或重复数：一个物体对应一个数词，数过的物体可移开或做记号。",
+        "物体还没数完就把已说出的数当成总数：全部数完后，最后数到的数才表示总数。",
+        "数序中跳数，或把相邻数弄错：按顺序逐个核对，例如6后面是7，9后面是10。",
+        "比较两组物体时只看摆放范围：要一个对一个地配，再看哪组有剩余。"
+      ],
+      "core_concept": "数物体时，一个一个地点，每个物体只数一次；全部数完后，最后数到的数表示总数。1到10从小到大的顺序是1、2、3、4、5、6、7、8、9、10。例如，数完一组物体后最后数到7，就知道这组有7个。比较两组物体的多少，可以一个对一个地配：两组都没有剩余，就是同样多；有剩余的那组多，另一组少。",
+      "key_formula": "点一个，数一个；全部数完后，最后数到的数就是总数。比较多少时，一个对一个配，观察有没有剩余。",
+      "point": "1~10各数的数数与认读",
+      "tips": "先看清要数哪些物体，从一端开始，边指边数；数过的物体可移开或做记号。数完检查每个物体是否都数过且没有重复。认读数字时，按1到10的顺序逐个核对。比较多少时，先说清要比较的两组，再一一配对并检查剩余。"
+    },
+    {
+      "point": "同样多、多、少的含义",
+      "core_concept": "比较两组物体的数量，可以把它们一个对一个地配起来。配完后两组都没有剩余，就是同样多；哪一组有剩余，哪一组就多，另一组就少。例如，3本书和3张书签一一配对后都没有剩余，说明它们同样多。",
+      "key_formula": "一一对应后：都没有剩余→同样多；一组有剩余→这一组多，另一组少。",
+      "tips": "先看清楚要比较的两组物体，再一个对一个地配。配完后检查有没有剩余；说“谁多”或“谁少”时，要把比较的两组说清楚。",
+      "common_mistakes": [
+        "只看物体摆得宽不宽、占的地方大不大，没有数清个数或一一配对。",
+        "把“甲比乙多”和“甲比乙少”说反；可以用剩下的是哪一组来判断。",
+        "认为两组物体外形不同就不能比较；只要数的是物体个数，就可以一一对应比较。"
+      ]
+    },
+    {
+      "point": "比多少的实践应用",
+      "core_concept": "将数数和比较多少应用到生活情境中。例如，根据人数分发餐具，或者比较不同颜色气球的数量。这要求学生不仅能数出数字，还要能通过减法或逻辑推理解决“还差几个”或“多出几个”的实际问题。",
+      "key_formula": "差距计算：大数 - 小数 = 相差的数量",
+      "common_mistakes": [
+        "忽略自身：在排队问题中，容易忘记数自己。",
+        "逆向理解困难：不理解“小明比小红多2个”其实等同于“小红比小明少2个”。"
+      ],
+      "tips": "遇到复杂的排队或分配问题，可以在纸上画简单的圆点来代表物体，让抽象的数字变形象。"
+    }
+  ]
+}

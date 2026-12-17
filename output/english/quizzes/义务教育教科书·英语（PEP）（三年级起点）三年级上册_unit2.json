@@ -1,0 +1,758 @@
+{
+  "textbook": "PEP Primary English Grade 3 Volume 1",
+  "unit": "Colours",
+  "unit_number": 2,
+  "unit_test": {
+    "title": "Unit 2 Colours 基础过关测验",
+    "total_score": 105,
+    "time_minutes": 40,
+    "questions": [
+      {
+        "answer": "对",
+        "difficulty": 1,
+        "explanation": "red 的中文意思是红色。",
+        "knowledge_point": "颜色词汇与色彩感知",
+        "options": [],
+        "question": "'red' 的中文意思是红色。",
+        "score": 2,
+        "type": "true_false",
+        "id": 1
+      },
+      {
+        "answer": "错",
+        "difficulty": 1,
+        "explanation": "blue 是蓝色，绿色是 green。",
+        "knowledge_point": "颜色词汇与色彩感知",
+        "options": [],
+        "question": "'blue' 的中文意思是绿色。",
+        "score": 2,
+        "type": "true_false",
+        "id": 2
+      },
+      {
+        "answer": "对",
+        "difficulty": 1,
+        "explanation": "答案是“对”。题目中的“This is Miss White.”用“This is + 姓名或称呼”介绍第三方，句型正确。",
+        "knowledge_point": "介绍他人与社交礼仪",
+        "options": [],
+        "question": "介绍朋友时可以说：“This is Miss White.”",
+        "score": 2,
+        "type": "true_false",
+        "id": 3
+      },
+      {
+        "answer": "错",
+        "difficulty": 1,
+        "explanation": "答案是“错”。“Good morning.”是早上见面时的问候语，不是专门用于初次见面的表达。初次见面可以说“Nice to meet you.”",
+        "knowledge_point": "介绍他人与社交礼仪",
+        "options": [],
+        "question": "只要是初次见面，打招呼就应说：“Good morning.”",
+        "score": 2,
+        "type": "true_false",
+        "id": 4
+      },
+      {
+        "answer": "错",
+        "difficulty": 1,
+        "explanation": "B的小写形式是b；d是D的小写形式。",
+        "knowledge_point": "字母Aa至Dd的音形辨析",
+        "options": [],
+        "question": "字母 'B' 的小写形式是 'd'。",
+        "score": 2,
+        "type": "true_false",
+        "id": 5
+      },
+      {
+        "answer": "yellow",
+        "difficulty": 1,
+        "explanation": "成熟的香蕉通常是黄色的，黄色的英文是 yellow。",
+        "knowledge_point": "颜色词汇与色彩感知",
+        "options": [
+          "red",
+          "blue",
+          "yellow",
+          "black"
+        ],
+        "question": "香蕉通常是什么颜色的？",
+        "score": 5,
+        "type": "choice",
+        "id": 6
+      },
+      {
+        "answer": "blue",
+        "difficulty": 1,
+        "explanation": "天空通常被描述为蓝色，蓝色的英文是 blue。",
+        "knowledge_point": "颜色词汇与色彩感知",
+        "options": [
+          "green",
+          "blue",
+          "white",
+          "orange"
+        ],
+        "question": "晴朗的白天天空通常是什么颜色？",
+        "score": 5,
+        "type": "choice",
+        "id": 7
+      },
+      {
+        "answer": "Nice to meet you, too.",
+        "difficulty": 1,
+        "explanation": "答案是“Nice to meet you, too.” 对方说“Nice to meet you.”表示很高兴认识你；回应时加“too”，表示“我也很高兴认识你”。",
+        "knowledge_point": "介绍他人与社交礼仪",
+        "options": [
+          "Good morning.",
+          "Nice to meet you, too.",
+          "I'm fine.",
+          "Hello!"
+        ],
+        "question": "初次见面时，对方说“Nice to meet you.”，你可以怎样回应？",
+        "score": 5,
+        "type": "choice",
+        "id": 8
+      },
+      {
+        "answer": "This is my mum.",
+        "difficulty": 1,
+        "explanation": "答案是“This is my mum.” 题目要求把妈妈介绍给老师，属于介绍第三方，应使用“This is...”；“my mum”表示“我的妈妈”。",
+        "knowledge_point": "介绍他人与社交礼仪",
+        "options": [
+          "Goodbye, Mum.",
+          "This is my mum.",
+          "Hi, I'm Mum.",
+          "I am a teacher."
+        ],
+        "question": "你要把妈妈介绍给老师，应该说：",
+        "score": 5,
+        "type": "choice",
+        "id": 9
+      },
+      {
+        "answer": "green",
+        "difficulty": 2,
+        "explanation": "草地上的草通常是绿色的，绿色的英文是 green。",
+        "knowledge_point": "颜色词汇与色彩感知",
+        "options": [
+          "orange",
+          "red",
+          "green",
+          "brown"
+        ],
+        "question": "草地通常是什么颜色？",
+        "score": 5,
+        "type": "choice",
+        "id": 10
+      },
+      {
+        "answer": "apple",
+        "difficulty": 1,
+        "explanation": "apple以字母a开头。",
+        "knowledge_point": "字母Aa至Dd的音形辨析",
+        "options": [
+          "bag",
+          "cat",
+          "apple",
+          "dog"
+        ],
+        "question": "哪个词的首字母是 'a'？",
+        "score": 5,
+        "type": "choice",
+        "id": 11
+      },
+      {
+        "answer": "cat",
+        "difficulty": 1,
+        "explanation": "cat以字母C开头，C和c是同一字母的大小写形式。",
+        "knowledge_point": "字母Aa至Dd的音形辨析",
+        "options": [
+          "duck",
+          "cat",
+          "ant",
+          "book"
+        ],
+        "question": "哪个单词以字母 'Cc' 开头？",
+        "score": 5,
+        "type": "choice",
+        "id": 12
+      },
+      {
+        "answer": "black and white",
+        "difficulty": 2,
+        "explanation": "熊猫通常被描述为黑白相间，black 是黑色，white 是白色。",
+        "knowledge_point": "颜色词汇与色彩感知",
+        "options": [
+          "orange and green",
+          "red and blue",
+          "black and white",
+          "brown and yellow"
+        ],
+        "question": "熊猫常见的毛色是：",
+        "score": 5,
+        "type": "choice",
+        "id": 13
+      },
+      {
+        "answer": "Good afternoon, Miss Wang.",
+        "difficulty": 2,
+        "explanation": "答案是“Good afternoon, Miss Wang.” 题目说明是在下午见到王老师；下午问候用“Good afternoon”，称呼老师时保留“Miss Wang”。",
+        "knowledge_point": "介绍他人与社交礼仪",
+        "options": [
+          "Good morning, Miss Wang.",
+          "Good afternoon, Miss Wang.",
+          "Goodbye, Miss Wang.",
+          "This is Miss Wang."
+        ],
+        "question": "下午见到王老师，应当怎样打招呼？",
+        "score": 5,
+        "type": "choice",
+        "id": 14
+      },
+      {
+        "answer": "green",
+        "difficulty": 3,
+        "explanation": "常见颜料混色中，黄色和蓝色混合通常会得到绿色。",
+        "knowledge_point": "颜色词汇与色彩感知",
+        "options": [
+          "red",
+          "orange",
+          "green",
+          "black"
+        ],
+        "question": "把黄色和蓝色颜料混合在一起，通常会变成哪种颜色？",
+        "score": 5,
+        "type": "choice",
+        "id": 15
+      },
+      {
+        "answer": "blue",
+        "difficulty": 1,
+        "explanation": "蓝色的英文是 blue。",
+        "knowledge_point": "颜色词汇与色彩感知",
+        "options": [],
+        "question": "Show me ________.（请出示蓝色。）",
+        "score": 5,
+        "type": "fill_blank_text",
+        "id": 16
+      },
+      {
+        "answer": "orange",
+        "difficulty": 1,
+        "explanation": "橙色的英文是 orange；orange 以元音音素开头，因此前面用 an。",
+        "knowledge_point": "颜色词汇与色彩感知",
+        "options": [],
+        "question": "I have an ________ crayon.（我有一支橙色的蜡笔。）",
+        "score": 5,
+        "type": "fill_blank_text",
+        "id": 17
+      },
+      {
+        "answer": "apple",
+        "difficulty": 2,
+        "explanation": "句意是“那个苹果在书上”，apple表示“苹果”，且以字母a开头。",
+        "knowledge_point": "字母Aa至Dd的音形辨析",
+        "options": [],
+        "question": "The ________ is on the book.（那个苹果在书上）",
+        "score": 5,
+        "type": "fill_blank_text",
+        "id": 18
+      },
+      {
+        "answer": "This",
+        "difficulty": 2,
+        "explanation": "答案是“This”。完整句子是“This is Mr Jones.”，用“This is + 姓名或称呼”介绍他人。句首首字母应大写。",
+        "knowledge_point": "介绍他人与社交礼仪",
+        "options": [],
+        "question": "根据中文提示补全句子，只填1个单词：这是琼斯先生。________ is Mr Jones.",
+        "score": 5,
+        "type": "fill_blank_text",
+        "id": 19
+      },
+      {
+        "answer": "A-2,B-4,C-3,D-1",
+        "difficulty": 1,
+        "explanation": "red 是红色，green 是绿色，yellow 是黄色，white 是白色。",
+        "knowledge_point": "颜色词汇与色彩感知",
+        "options": [
+          "red",
+          "green",
+          "yellow",
+          "white",
+          "白色",
+          "红色",
+          "黄色",
+          "绿色"
+        ],
+        "question": "词汇连连看：将英文颜色词与对应的中文意思连起来。A. red；B. green；C. yellow；D. white。1. 白色；2. 红色；3. 黄色；4. 绿色。",
+        "score": 5,
+        "type": "fill_blank_text",
+        "id": 20
+      },
+      {
+        "answer": "A-蚂蚁，B-书本，C-猫，D-鸭子",
+        "difficulty": 1,
+        "explanation": "ant以A开头，book以B开头，cat以C开头，duck以D开头。",
+        "knowledge_point": "字母Aa至Dd的音形辨析",
+        "options": [
+          "ant",
+          "book",
+          "cat",
+          "duck",
+          "猫",
+          "书本",
+          "鸭子",
+          "蚂蚁"
+        ],
+        "question": "将单词与中文意思配对：ant、book、cat、duck。",
+        "score": 5,
+        "type": "fill_blank_text",
+        "id": 21
+      },
+      {
+        "answer": "This,is,Mr,Jones",
+        "difficulty": 2,
+        "explanation": "答案是“This is Mr Jones.” 介绍他人使用“This is + 姓名或称呼”；“This”位于句首，首字母大写，姓名称呼“Mr Jones”放在后面。",
+        "knowledge_point": "介绍他人与社交礼仪",
+        "options": [],
+        "question": "将下面的词按顺序排列成句子，并补上句号：is, This, Jones, Mr",
+        "score": 5,
+        "type": "fill_blank_text",
+        "id": 22
+      },
+      {
+        "answer": "Nice,to,meet,you",
+        "difficulty": 3,
+        "explanation": "答案是“Nice to meet you.” 这是初次见面的常用表达，词序为“Nice to meet you”，句首大写并在句末加句号。",
+        "knowledge_point": "介绍他人与社交礼仪",
+        "options": [],
+        "question": "将下面的词按顺序排列成句子，并补上句号：meet, you, Nice, to",
+        "score": 5,
+        "type": "fill_blank_text",
+        "id": 23
+      },
+      {
+        "answer": "b",
+        "difficulty": 1,
+        "explanation": "大写B对应的小写字母是b。注意b的竖画在左、圆弧在右。",
+        "knowledge_point": "字母Aa至Dd的音形辨析",
+        "options": [],
+        "question": "填入与大写字母B对应的小写字母：B—______。",
+        "score": 5,
+        "type": "fill_blank",
+        "id": 24
+      }
+    ]
+  },
+  "exam": {
+    "title": "Unit 2 Colours 综合学业质量质量测试",
+    "total_score": 100,
+    "time_minutes": 60,
+    "questions": [
+      {
+        "id": 1,
+        "type": "true_false",
+        "score": 2,
+        "difficulty": 1,
+        "knowledge_point": "颜色词汇与色彩感知",
+        "question": "西红柿通常是 'red' 的。",
+        "options": [],
+        "answer": "对",
+        "explanation": "red代表红色。"
+      },
+      {
+        "id": 2,
+        "type": "true_false",
+        "score": 2,
+        "difficulty": 1,
+        "knowledge_point": "字母Aa至Dd的音形辨析",
+        "question": "'ant' 的首字母是 'A'。",
+        "options": [],
+        "answer": "对",
+        "explanation": "ant首字母为a。"
+      },
+      {
+        "id": 3,
+        "type": "true_false",
+        "score": 2,
+        "difficulty": 2,
+        "knowledge_point": "颜色词汇与色彩感知",
+        "question": "黑板的颜色是 'white'。",
+        "options": [],
+        "answer": "错",
+        "explanation": "black是黑色，blackboard是黑板。"
+      },
+      {
+        "id": 4,
+        "type": "true_false",
+        "score": 2,
+        "difficulty": 2,
+        "knowledge_point": "介绍他人与社交礼仪",
+        "question": "与人第二次见面可以说 'Nice to meet you'。",
+        "options": [],
+        "answer": "错",
+        "explanation": "Nice to meet you通常用于初次见面。"
+      },
+      {
+        "id": 5,
+        "type": "true_false",
+        "score": 2,
+        "difficulty": 3,
+        "knowledge_point": "颜色词汇与色彩感知",
+        "question": "Brown 的中文意思是灰色。",
+        "options": [],
+        "answer": "错",
+        "explanation": "brown是棕色。"
+      },
+      {
+        "id": 6,
+        "type": "choice",
+        "score": 5,
+        "difficulty": 1,
+        "knowledge_point": "颜色词汇与色彩感知",
+        "question": "Which is 'red'?",
+        "options": [
+          "Apple",
+          "Sky",
+          "Grass",
+          "Banana"
+        ],
+        "answer": "Apple",
+        "explanation": "苹果通常是红色的。"
+      },
+      {
+        "id": 7,
+        "type": "choice",
+        "score": 5,
+        "difficulty": 1,
+        "knowledge_point": "颜色词汇与色彩感知",
+        "question": "The ________ is orange.",
+        "options": [
+          "dog",
+          "orange",
+          "cat",
+          "ant"
+        ],
+        "answer": "orange",
+        "explanation": "orange既代表橙子也代表橙色。"
+      },
+      {
+        "id": 8,
+        "type": "choice",
+        "score": 5,
+        "difficulty": 2,
+        "knowledge_point": "介绍他人与社交礼仪",
+        "question": "— Mum, ________ is Mike. — Nice to meet you.",
+        "options": [
+          "it",
+          "this",
+          "is",
+          "my"
+        ],
+        "answer": "this",
+        "explanation": "This is... 用于向父母介绍自己的朋友。"
+      },
+      {
+        "id": 9,
+        "type": "choice",
+        "score": 5,
+        "difficulty": 1,
+        "knowledge_point": "颜色词汇与色彩感知",
+        "question": "Black and ________ are basic colours.",
+        "options": [
+          "white",
+          "ant",
+          "pencil",
+          "this"
+        ],
+        "answer": "white",
+        "explanation": "Black和white是反义颜色词。"
+      },
+      {
+        "id": 10,
+        "type": "choice",
+        "score": 5,
+        "difficulty": 2,
+        "knowledge_point": "字母Aa至Dd的音形辨析",
+        "question": "按字母顺序排列正确的一组是：",
+        "options": [
+          "a c b d",
+          "a d b c",
+          "a b c d",
+          "d c b a"
+        ],
+        "answer": "a b c d",
+        "explanation": "考查26个字母的前四个排列顺序。"
+      },
+      {
+        "id": 11,
+        "type": "choice",
+        "score": 5,
+        "difficulty": 2,
+        "knowledge_point": "颜色词汇与色彩感知",
+        "question": "I have ________ yellow pencil.",
+        "options": [
+          "an",
+          "a",
+          "/",
+          "am"
+        ],
+        "answer": "a",
+        "explanation": "yellow以辅音音素开头，使用不定冠词a。"
+      },
+      {
+        "id": 12,
+        "type": "choice",
+        "score": 5,
+        "difficulty": 2,
+        "knowledge_point": "颜色词汇与色彩感知",
+        "question": "Colour it ________. (把它涂成棕色)",
+        "options": [
+          "black",
+          "brown",
+          "blue",
+          "bag"
+        ],
+        "answer": "brown",
+        "explanation": "brown是棕色的意思。"
+      },
+      {
+        "id": 13,
+        "type": "choice",
+        "score": 5,
+        "difficulty": 3,
+        "knowledge_point": "介绍他人与社交礼仪",
+        "question": "当你想让别人出示绿色时，应说：",
+        "options": [
+          "Show me green.",
+          "This is green.",
+          "I like green.",
+          "Look at green."
+        ],
+        "answer": "Show me green.",
+        "explanation": "Show me ... 是指令性用语。"
+      },
+      {
+        "id": 14,
+        "type": "choice",
+        "score": 5,
+        "difficulty": 3,
+        "knowledge_point": "字母Aa至Dd的音形辨析",
+        "question": "下列哪个单词代表的动物不会飞？",
+        "options": [
+          "ant",
+          "bird",
+          "duck",
+          "cat"
+        ],
+        "answer": "cat",
+        "explanation": "词义理解，cat（猫）是陆生不飞动物。"
+      },
+      {
+        "id": 15,
+        "type": "choice",
+        "score": 5,
+        "difficulty": 3,
+        "knowledge_point": "颜色词汇与色彩感知",
+        "question": "Which set is all colours? (哪组全是颜色词)",
+        "options": [
+          "red, cat, blue",
+          "green, yellow, bag",
+          "blue, brown, white",
+          "apple, red, black"
+        ],
+        "answer": "blue, brown, white",
+        "explanation": "排除含有名词项的选项。"
+      },
+      {
+        "id": 16,
+        "type": "fill_blank_text",
+        "score": 5,
+        "difficulty": 1,
+        "knowledge_point": "颜色词汇与色彩感知",
+        "question": "The sunflower is ________. (葵花是黄色的)",
+        "options": [],
+        "answer": "yellow",
+        "explanation": "考察黄色词汇拼写。"
+      },
+      {
+        "id": 17,
+        "type": "fill_blank_text",
+        "score": 5,
+        "difficulty": 2,
+        "knowledge_point": "颜色词汇与色彩感知",
+        "question": "I see ________. (我看见了绿色)",
+        "options": [],
+        "answer": "green",
+        "explanation": "根据'I see...'句型和颜色词回答。"
+      },
+      {
+        "id": 18,
+        "type": "fill_blank_text",
+        "score": 5,
+        "difficulty": 2,
+        "knowledge_point": "字母Aa至Dd的音形辨析",
+        "question": "A, B, C, ________.",
+        "options": [],
+        "answer": "d",
+        "explanation": "按顺序补全字母。"
+      },
+      {
+        "id": 19,
+        "type": "fill_blank_text",
+        "score": 5,
+        "difficulty": 3,
+        "knowledge_point": "介绍他人与社交礼仪",
+        "question": "Nice to ________ you.",
+        "options": [],
+        "answer": "meet",
+        "explanation": "社交口语固定搭配。"
+      },
+      {
+        "id": 20,
+        "type": "matching",
+        "score": 5,
+        "difficulty": 2,
+        "knowledge_point": "颜色词汇与色彩感知",
+        "question": "颜色与物品逻辑连线",
+        "options": [
+          "orange",
+          "red",
+          "blue",
+          "black",
+          "天空",
+          "头发",
+          "橙子",
+          "苹果"
+        ],
+        "answer": "A-3,B-4,C-1,D-2",
+        "explanation": "橙色-橙子, 红色-苹果, 蓝色-天空, 黑色-头发。"
+      },
+      {
+        "id": 21,
+        "type": "matching",
+        "score": 5,
+        "difficulty": 2,
+        "knowledge_point": "字母Aa至Dd的音形辨析",
+        "question": "请将单词的首字母进行匹配 (逻辑题)",
+        "options": [
+          "apple",
+          "book",
+          "cat",
+          "duck",
+          "B",
+          "C",
+          "D",
+          "A"
+        ],
+        "answer": "A-4,B-1,C-2,D-3",
+        "explanation": "匹配单词的首字母大小写。A-A, B-B..."
+      },
+      {
+        "id": 22,
+        "type": "word_order",
+        "score": 5,
+        "difficulty": 2,
+        "knowledge_point": "颜色词汇与色彩感知",
+        "question": "连词成句：see, I, green.",
+        "options": [
+          "see",
+          "I",
+          "green"
+        ],
+        "answer": "I,see,green",
+        "explanation": "主谓宾语序。"
+      },
+      {
+        "id": 23,
+        "type": "word_order",
+        "score": 5,
+        "difficulty": 3,
+        "knowledge_point": "介绍他人与社交礼仪",
+        "question": "连词成句：too, Nice, meet, to, you.",
+        "options": [
+          "too",
+          "Nice",
+          "meet",
+          "to",
+          "you"
+        ],
+        "answer": "Nice,to,meet,you,too",
+        "explanation": "回应问候语时too放在句末。"
+      }
+    ]
+  },
+  "knowledge_summary": [
+    {
+      "point": "介绍他人的基本句型",
+      "core_concept": "人际交往中向他人介绍第三方",
+      "key_formula": "This is + 姓名/身份. (注: This is 不能缩写为 This's)",
+      "common_mistakes": [
+        "错误使用 He is 代替 This is 进行正式介绍",
+        "忘记首字母大写"
+      ],
+      "tips": "介绍别人时可以用手势自然地指向对方以示礼貌。"
+    },
+    {
+      "point": "初次见面的社交礼仪",
+      "core_concept": "礼貌回应对方的问候",
+      "key_formula": "问: Nice to meet you. 答: Nice to meet you, too.",
+      "common_mistakes": [
+        "回答时漏掉 too",
+        "与问好词 Good morning 混淆"
+      ],
+      "tips": "Nice to meet you 侧重于'认识'带来的愉快，初次见面最常用。"
+    },
+    {
+      "point": "颜色词汇的识别",
+      "core_concept": "掌握8个核心颜色词的音形义",
+      "key_formula": "red, yellow, green, blue, black, white, orange, brown",
+      "common_mistakes": [
+        "blue 拼写成 bule",
+        "white 漏掉字母 h",
+        "分辨不清 brown 和 black"
+      ],
+      "tips": "通过生活中的水果（红苹果、黄香蕉、蓝天）进行联想记忆。"
+    },
+    {
+      "point": "字母Aa-Dd的规范书写与发音",
+      "core_concept": "英语字母体系的开端",
+      "key_formula": "Aa /æ/, Bb /b/, Cc /k/, Dd /d/",
+      "common_mistakes": [
+        "b 和 d 的方向写反",
+        "C 写成倒钩"
+      ],
+      "tips": "b 的半圆像肚子在前，d 的半圆像屁股在后。写 b 时先写一竖再画圆。"
+    },
+    {
+      "common_mistakes": [
+        "介绍第三方时把“This is...”误说成“He is...”；向别人介绍某人时可用“This is + 姓名或身份”。",
+        "把“Nice to meet you, too.”中的“too”漏掉，或把初次见面的问候和“Good morning.”混为一谈。",
+        "句首“This”要大写；介绍他人的“This is”不缩写为“This’s”。"
+      ],
+      "core_concept": "介绍第三方时使用“This is...”；初次见面听到“Nice to meet you.”，可以礼貌回应“Nice to meet you, too.”。",
+      "key_formula": "介绍：This is + 姓名或身份.；初次见面回应：Nice to meet you. — Nice to meet you, too.",
+      "point": "介绍他人与社交礼仪",
+      "tips": "先判断自己是在介绍身边的第三方，还是在回应初次见面的问候，再选择合适句型。介绍时可自然地示意被介绍的人。句子开头的第一个字母要大写。"
+    },
+    {
+      "common_mistakes": [
+        "把 blue（蓝色）和 green（绿色）混淆。",
+        "把 yellow（黄色）和 orange（橙色）混淆。",
+        "在元音音素开头的 orange 前漏用不定冠词 an。"
+      ],
+      "core_concept": "学习常见颜色的英文名称，理解颜色词可以用来描述物体的颜色，并通过观察生活中的事物练习辨认颜色。",
+      "key_formula": "颜色词：red 红色；blue 蓝色；yellow 黄色；green 绿色；orange 橙色；black 黑色；white 白色；brown 棕色。描述物体颜色时可说：It is + 颜色词.；描述某物时可说：a/an + 颜色词 + 名词。",
+      "point": "颜色词汇与色彩感知",
+      "tips": "观察物品时，先说出它的颜色，再用对应的英文词表达。记住 orange 既可以表示橙色，也可以表示橙子；它以元音音素开头，所以说“一个橙色的蜡笔”时用 an orange crayon。调色题以常见颜料混合的结果为准。"
+    },
+    {
+      "common_mistakes": [
+        "混淆容易看反的字母b和d。",
+        "把字母名称的读音和字母在单词中的发音混为一谈。",
+        "忘记大写字母与小写字母是一组对应形式。"
+      ],
+      "core_concept": "认识大写字母A、B、C、D及其对应的小写字母a、b、c、d，能辨认字母形状，并根据单词首字母识别简单词汇。",
+      "key_formula": "A— a — apple / ant；B— b — book / bag；C— c — cat；D— d — dog / duck。",
+      "point": "字母Aa至Dd的音形辨析",
+      "tips": "按大写、小写和代表词成组记忆：A— a— apple，B— b— book，C— c— cat，D— d— dog。书写和辨认时特别留意b与d的方向不同；读单词时关注首字母。"
+    }
+  ]
+}

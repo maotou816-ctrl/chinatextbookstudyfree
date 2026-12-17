@@ -1,0 +1,884 @@
+{
+  "textbook": "统编版小学语文一年级下册",
+  "unit": "习惯",
+  "unit_number": 7,
+  "unit_test": {
+    "title": "第七单元基础达标卷",
+    "total_score": 150,
+    "time_minutes": 40,
+    "questions": [
+      {
+        "id": 1,
+        "type": "true_false",
+        "score": 2,
+        "difficulty": 1,
+        "knowledge_point": "动作连贯词运用",
+        "question": "“掰玉米”中的“掰”字，通常是用手把东西分开或折断。",
+        "options": [],
+        "answer": "对",
+        "explanation": "“掰”字从手，意为两手合力分物。"
+      },
+      {
+        "id": 2,
+        "type": "true_false",
+        "score": 2,
+        "difficulty": 1,
+        "knowledge_point": "珍惜时间观念转化",
+        "question": "元元早起了一分钟，结果却没有迟到。",
+        "options": [],
+        "answer": "错",
+        "explanation": "根据课文《一分钟》，元元迟到了二十分钟。"
+      },
+      {
+        "answer": "给树浇水",
+        "difficulty": 1,
+        "explanation": "答案是“给树浇水”。通知中的“给树浇水”说明要做的事情；“校园”说明地点，“大家”说明参加人，“周四”说明时间。",
+        "knowledge_point": "通知要素提取与撰写",
+        "options": [
+          "到校园",
+          "给树浇水",
+          "大家",
+          "周四"
+        ],
+        "question": "读通知：“周四，请大家到校园给树浇水。”通知中要做的事情是什么？",
+        "score": 5,
+        "type": "choice",
+        "id": 3
+      },
+      {
+        "id": 4,
+        "type": "true_false",
+        "score": 2,
+        "difficulty": 1,
+        "knowledge_point": "动作连贯词运用",
+        "question": "“扛玉米”的“扛”字，部首是“扌”，表示和手的动作有关。",
+        "options": [],
+        "answer": "对",
+        "explanation": "“扛”是提手旁，表示用肩膀承担物品的一个动作。"
+      },
+      {
+        "id": 5,
+        "type": "true_false",
+        "score": 2,
+        "difficulty": 2,
+        "knowledge_point": "珍惜时间观念转化",
+        "question": "要是早一分钟，就能赶上绿灯了。这是一个表示后悔的句子。",
+        "options": [],
+        "answer": "对",
+        "explanation": "“要是……就……”表达了对由于差错而产生结果的遗憾。"
+      },
+      {
+        "id": 6,
+        "type": "choice",
+        "score": 5,
+        "difficulty": 1,
+        "knowledge_point": "动作连贯词运用",
+        "question": "猴子看见满地的西瓜，（ ）了一个大西瓜往回走。",
+        "options": [
+          "掰",
+          "摘",
+          "抱",
+          "扛"
+        ],
+        "answer": "抱",
+        "explanation": "西瓜圆且大，通常用两臂合拢的动作，即“抱”。"
+      },
+      {
+        "id": 7,
+        "type": "choice",
+        "score": 5,
+        "difficulty": 1,
+        "knowledge_point": "动作连贯词运用",
+        "question": "丁丁（ ）着书包跑向学校。",
+        "options": [
+          "扛",
+          "背",
+          "扔",
+          "掰"
+        ],
+        "answer": "背",
+        "explanation": "书包通常是用肩带挂在背上的，动作是“背”。"
+      },
+      {
+        "answer": "全体同学",
+        "difficulty": 1,
+        "explanation": "答案是“全体同学”。通知中的“请全体同学”说明参加人是全体同学；“明天早上八点”是时间，“操场”是地点，“集合”是事情。",
+        "knowledge_point": "通知要素提取与撰写",
+        "options": [
+          "老师",
+          "全体同学",
+          "家长",
+          "值日生"
+        ],
+        "question": "读通知：“明天早上八点，请全体同学到操场集合。”谁去集合？",
+        "score": 5,
+        "type": "choice",
+        "id": 8
+      },
+      {
+        "id": 9,
+        "type": "choice",
+        "score": 5,
+        "difficulty": 2,
+        "knowledge_point": "珍惜时间观念转化",
+        "question": "《一分钟》这篇课文告诉我们要（ ）。",
+        "options": [
+          "多睡觉",
+          "跑得快",
+          "珍惜时间",
+          "早起吃早饭"
+        ],
+        "answer": "珍惜时间",
+        "explanation": "课文通过元元迟到的故事教育我们要分秒必争。"
+      },
+      {
+        "id": 10,
+        "type": "choice",
+        "score": 5,
+        "difficulty": 1,
+        "knowledge_point": "动作连贯词运用",
+        "question": "下列哪个词语中“空”的读音与“天空”一致？",
+        "options": [
+          "空地",
+          "空白",
+          "空间",
+          "空手"
+        ],
+        "answer": "空间",
+        "explanation": "天空中的“空”读一声，空间也是一声；空地读四声。"
+      },
+      {
+        "answer": "空着手",
+        "difficulty": 1,
+        "explanation": "题干明确说小猴子把玉米、桃子和西瓜都放下了，随后只顾追兔子，没有再拿起这些东西。因此它回家时空着手。",
+        "knowledge_point": "习惯养成",
+        "options": [
+          "带着玉米",
+          "带着桃子",
+          "带着西瓜",
+          "空着手"
+        ],
+        "question": "读短文：小猴子先掰了玉米，又摘了桃子，后来捧着西瓜。看见兔子后，它把玉米、桃子和西瓜都放在地上，去追兔子，没有再拿起它们。小猴子最后怎样回家？",
+        "score": 5,
+        "type": "choice",
+        "id": 11
+      },
+      {
+        "id": 12,
+        "type": "choice",
+        "score": 5,
+        "difficulty": 2,
+        "knowledge_point": "珍惜时间观念转化",
+        "question": "“要是早一分钟就好了。”中“要是”可以换成（ ）。",
+        "options": [
+          "但是",
+          "如果",
+          "非常",
+          "虽然"
+        ],
+        "answer": "如果",
+        "explanation": "“要是”表示假设，与“如果”意思接近。"
+      },
+      {
+        "id": 13,
+        "type": "choice",
+        "score": 5,
+        "difficulty": 1,
+        "knowledge_point": "动作连贯词运用",
+        "question": "妈妈去果园（ ）苹果。",
+        "options": [
+          "捧",
+          "扔",
+          "摘",
+          "掰"
+        ],
+        "answer": "摘",
+        "explanation": "从树上取下果实习惯用“摘”。"
+      },
+      {
+        "answer": "错",
+        "difficulty": 1,
+        "explanation": "答案是“错”。通知写明周五这个日期和操场这个地点，但没有写出集合的具体时刻，所以没有同时写清地点和具体时刻。",
+        "knowledge_point": "通知要素提取与撰写",
+        "options": [],
+        "question": "通知写着：“请一年级同学周五到操场集合。”这则通知写清了集合地点和具体时刻。",
+        "score": 2,
+        "type": "true_false",
+        "id": 14
+      },
+      {
+        "answer": "经",
+        "difficulty": 1,
+        "explanation": "答案是“经”。“经”含有绞丝旁“纟”；“过”“这”“选”都不含“纟”。",
+        "knowledge_point": "字词积累",
+        "options": [
+          "经",
+          "过",
+          "这",
+          "选"
+        ],
+        "question": "下面哪个字含有“纟”？",
+        "score": 5,
+        "type": "choice",
+        "id": 15
+      },
+      {
+        "id": 16,
+        "type": "fill_blank_text",
+        "score": 5,
+        "difficulty": 1,
+        "knowledge_point": "动作连贯词运用",
+        "question": "小猴子（ ）玉米往家走。",
+        "options": [],
+        "answer": "扛",
+        "explanation": "根据课文内容，小猴子掰了玉米后是“扛”着的。"
+      },
+      {
+        "answer": "同学",
+        "difficulty": 1,
+        "explanation": "答案是“同学”。通知中的原词“请同学”说明参加人是同学；“星期四上午十点”是时间，“教室”是地点，“整理教室”是事情。",
+        "knowledge_point": "通知要素提取与撰写",
+        "options": [],
+        "question": "通知写着：“星期四上午十点，请同学到教室整理教室。”请照抄通知中表示参加人的原词。（填2个字）",
+        "score": 5,
+        "type": "fill_blank_text",
+        "id": 17
+      },
+      {
+        "id": 18,
+        "type": "fill_blank_text",
+        "score": 5,
+        "difficulty": 1,
+        "knowledge_point": "珍惜时间观念转化",
+        "question": "一分钟是（ ）秒。",
+        "options": [],
+        "answer": "六十",
+        "explanation": "常识填空，考察对时间单位的认识。"
+      },
+      {
+        "id": 19,
+        "type": "matching",
+        "score": 5,
+        "difficulty": 1,
+        "knowledge_point": "动作连贯词运用",
+        "question": "请将物品与对应的动作连接起来。",
+        "options": [
+          "玉米",
+          "桃子",
+          "西瓜",
+          "兔子",
+          "追",
+          "掰",
+          "摘",
+          "抱"
+        ],
+        "answer": "A-2,B-3,C-4,D-1",
+        "explanation": "掰玉米，摘桃子，抱西瓜，追兔子。"
+      },
+      {
+        "answer": "bāi",
+        "difficulty": 1,
+        "explanation": "答案是“bāi”。“掰”读 bāi，声母是 b，韵母是 ai，读第一声。",
+        "knowledge_point": "字词积累",
+        "options": [
+          "bāi",
+          "káng",
+          "rēng",
+          "pěng"
+        ],
+        "question": "“掰”的正确读音是哪个？",
+        "score": 5,
+        "type": "choice",
+        "id": 20
+      },
+      {
+        "id": 21,
+        "type": "matching",
+        "score": 5,
+        "difficulty": 2,
+        "knowledge_point": "珍惜时间观念转化",
+        "question": "请连接反义词。",
+        "options": [
+          "进",
+          "快",
+          "新",
+          "早",
+          "晚",
+          "出",
+          "慢",
+          "旧"
+        ],
+        "answer": "A-2,B-3,C-4,D-1",
+        "explanation": "进的反义词是出，快的反义词是慢，新的反义词是旧，早的反义词是晚。"
+      },
+      {
+        "answer": "要是我提前整理好明天要用的书本，早上就能按时出门。",
+        "difficulty": 2,
+        "explanation": "答案是“要是我提前整理好明天要用的书本，早上就能按时出门。”提前整理书本是条件，早上省去临时找书的时间是合理结果，前后意思连贯。",
+        "knowledge_point": "习惯养成",
+        "options": [
+          "要是我提前整理好明天要用的书本，早上就能按时出门。",
+          "要是我提前整理好明天要用的书本，早上就要再整理一次。",
+          "要是我提前整理好明天要用的书本，早上就会忘记书本。",
+          "要是我提前整理好明天要用的书本，早上就不需要带书本。"
+        ],
+        "question": "选择一句前后意思连贯、能说明提前准备好处的话。",
+        "score": 5,
+        "type": "choice",
+        "id": 22
+      },
+      {
+        "id": 23,
+        "type": "word_order",
+        "score": 5,
+        "difficulty": 2,
+        "knowledge_point": "珍惜时间观念转化",
+        "question": "连词成句：要是,不,我就,迟到了,早起,一分钟",
+        "options": [
+          "要是",
+          "不",
+          "我就",
+          "迟到了",
+          "早起",
+          "一分钟"
+        ],
+        "answer": "要是,早起,一分钟,我就,不,迟到了",
+        "explanation": "建立“要是……就……”的假设逻辑关系。"
+      },
+      {
+        "answer": "参加人",
+        "difficulty": 2,
+        "explanation": "答案是“参加人”。通知写了周二、教室和擦黑板，分别说明时间、地点和事情；没有说明谁去擦黑板，因此缺少参加人这一项。",
+        "knowledge_point": "通知要素提取与撰写",
+        "options": [
+          "时间",
+          "地点",
+          "参加人",
+          "事情"
+        ],
+        "question": "通知写着：“周二，请到教室擦黑板。”通知没有写清哪一项？",
+        "score": 5,
+        "type": "choice",
+        "id": 24
+      },
+      {
+        "answer": "通知",
+        "difficulty": 2,
+        "explanation": "答案是“通知”。给出的内容包括参加人“同学们”、时间“周三下午三点”、地点“教室”和事情“读书”。把这些信息写成完整的通知，可写为：“通知：请同学们周三下午三点到教室读书。”",
+        "knowledge_point": "通知要素提取与撰写",
+        "options": [],
+        "question": "根据给出的要素写一则通知：参加人是同学们，时间是周三下午三点，地点是教室，事情是读书。空格处填文体名称（2个字）：这是一则（　）。",
+        "score": 5,
+        "type": "fill_blank_text",
+        "id": 25
+      },
+      {
+        "answer": "错",
+        "difficulty": 1,
+        "explanation": "判断结果是“错”。通知写明星期四发出，但活动安排在星期五下午三点；星期四是通知发出的时间，不是活动时间。",
+        "knowledge_point": "习惯养成",
+        "options": [],
+        "question": "读通知：星期四发出通知。请一年级同学星期五下午三点到操场集合，参加跳绳活动。判断：活动时间是星期四。",
+        "score": 5,
+        "type": "true_false",
+        "id": 26
+      },
+      {
+        "answer": "操场",
+        "difficulty": 2,
+        "explanation": "答案是“操场”。通知写着“到操场参加跳绳活动”，其中“操场”说明活动地点。看清地点，才能按时到正确的地方参加活动。",
+        "knowledge_point": "习惯养成",
+        "options": [],
+        "question": "读通知：星期五下午三点，请一年级同学到操场参加跳绳活动。活动地点是____。（只填通知中的两个字）",
+        "score": 5,
+        "type": "fill_blank_text",
+        "id": 27
+      },
+      {
+        "answer": "摘",
+        "difficulty": 2,
+        "explanation": "答案是“摘”。从树枝上取下桃子通常说“摘桃子”；“掰”常用于把玉米从秆上取下来。",
+        "knowledge_point": "习惯养成",
+        "options": [],
+        "question": "从“掰、摘”中选一个字填空：从树枝上取下桃子，叫____桃子。（只填一个字）",
+        "score": 5,
+        "type": "fill_blank_text",
+        "id": 28
+      },
+      {
+        "answer": "把要带的东西写下来，出门前照着检查。",
+        "difficulty": 3,
+        "explanation": "答案是“把要带的东西写下来，出门前照着检查。”小明常忘带书本，先列出要带的东西，再出门前逐项检查，能帮助他确认物品是否带齐；其他做法没有检查，不能解决漏带问题。",
+        "knowledge_point": "习惯养成",
+        "options": [
+          "把要带的东西写下来，出门前照着检查。",
+          "出门时不看书包里有没有要带的东西。",
+          "看到别的事就放下正在做的准备。",
+          "等到了学校才想起要带什么。"
+        ],
+        "question": "小明常常忘带上课要用的书本。哪种做法最能帮助他养成出门前检查的习惯？",
+        "score": 5,
+        "type": "choice",
+        "id": 29
+      },
+      {
+        "answer": "周六上午",
+        "difficulty": 2,
+        "explanation": "答案是“周六上午”。通知写明活动时间是周六上午；“操场”是地点，“一年级同学”是参加人，“参加跳绳活动”是事情。",
+        "knowledge_point": "字词积累",
+        "options": [],
+        "question": "读通知：“通知：周六上午，请一年级同学到操场参加跳绳活动。”活动时间是什么？请从通知中抄写时间（四至六个字）。",
+        "score": 5,
+        "type": "fill_blank_text",
+        "id": 30
+      },
+      {
+        "answer": "对",
+        "difficulty": 2,
+        "explanation": "答案是“对”。题目明确说明小丽按约定时间出门，路上也没有耽误，按时到达；因此“要是按约定时间出门，就能按时到达”符合题目给出的条件。",
+        "knowledge_point": "字词积累",
+        "options": [],
+        "question": "判断：小丽和同学约好八点出门。她八点准时出门，路上没有耽误，并按时到达。说“要是小丽按约定时间出门，就能按时到达”，符合题目条件。（答案只写对或错）",
+        "score": 5,
+        "type": "true_false",
+        "id": 31
+      },
+      {
+        "answer": "通知",
+        "difficulty": 2,
+        "explanation": "答案是“通知”。通知要写清活动时间、地点、参加人和事情。题目给出的信息分别是“周三下午”“图书角”“一年级同学”和“整理图书”，所以开头应写“通知”。",
+        "knowledge_point": "字词积累",
+        "options": [
+          "日记",
+          "通知",
+          "儿歌",
+          "请假条"
+        ],
+        "question": "小林要告诉一年级同学：周三下午到图书角整理图书。他准备写一则告知大家这件事的文字，开头应写哪两个字？",
+        "score": 5,
+        "type": "choice",
+        "id": 32
+      },
+      {
+        "answer": "扛",
+        "difficulty": 2,
+        "explanation": "答案是“扛”。题目说明小明把长木棍放在肩上搬走；把东西放在肩上搬，适合用“扛”。“摘”是从枝头取下，“捧”是用手托着，“掰”常指把东西分开。",
+        "knowledge_point": "字词积累",
+        "options": [
+          "摘",
+          "扛",
+          "捧",
+          "掰"
+        ],
+        "question": "小明把一根长木棍放在肩上搬走。下面哪个词最合适？",
+        "score": 5,
+        "type": "choice",
+        "id": 33
+      }
+    ]
+  },
+  "exam": {
+    "title": "第七单元综合检测卷",
+    "total_score": 100,
+    "time_minutes": 60,
+    "questions": [
+      {
+        "id": 1,
+        "type": "true_false",
+        "score": 2,
+        "difficulty": 1,
+        "knowledge_point": "通知要素提取与撰写",
+        "question": "写通知的时候，要把时间、地点、参加人写清楚。",
+        "options": [],
+        "answer": "对",
+        "explanation": "这是通知的三大基本要素。"
+      },
+      {
+        "id": 2,
+        "type": "true_false",
+        "score": 2,
+        "difficulty": 1,
+        "knowledge_point": "动作连贯词运用",
+        "question": "“捧”这个动作需要两只手一起来完成。",
+        "options": [],
+        "answer": "对",
+        "explanation": "“捧”通常指两手托着。"
+      },
+      {
+        "id": 3,
+        "type": "true_false",
+        "score": 2,
+        "difficulty": 2,
+        "knowledge_point": "珍惜时间观念转化",
+        "question": "一分钟非常短，所以我们不需要在意它。",
+        "options": [],
+        "answer": "错",
+        "explanation": "一分钟虽短，但有时一分钟会决定很多事情，不可忽视。"
+      },
+      {
+        "id": 4,
+        "type": "true_false",
+        "score": 2,
+        "difficulty": 1,
+        "knowledge_point": "字词积累",
+        "question": "“仔细”的反义词是“马虎”。",
+        "options": [],
+        "answer": "对",
+        "explanation": "仔细指认真，马虎则是其反面含义。"
+      },
+      {
+        "id": 5,
+        "type": "true_false",
+        "score": 2,
+        "difficulty": 3,
+        "knowledge_point": "通知要素提取与撰写",
+        "question": "通知的题目“通知”两个字应该在纸的左边顶格写。",
+        "options": [],
+        "answer": "错",
+        "explanation": "“通知”标题通常居中书写。"
+      },
+      {
+        "id": 6,
+        "type": "choice",
+        "score": 5,
+        "difficulty": 1,
+        "knowledge_point": "动作连贯词运用",
+        "question": "老爷爷拿着棍子，慢慢（ ）着走。",
+        "options": [
+          "跑",
+          "跳",
+          "拄",
+          "掰"
+        ],
+        "answer": "拄",
+        "explanation": "使用棍子支撑走路的动作是“拄”。"
+      },
+      {
+        "id": 7,
+        "type": "choice",
+        "score": 5,
+        "difficulty": 2,
+        "knowledge_point": "珍惜时间观念转化",
+        "question": "早起一分钟，（ ）能赶上公共汽车。",
+        "options": [
+          "要是",
+          "因为",
+          "就",
+          "虽然"
+        ],
+        "answer": "就",
+        "explanation": "在“要是”后面引导结果时，常用“就”。"
+      },
+      {
+        "id": 8,
+        "type": "choice",
+        "score": 5,
+        "difficulty": 2,
+        "knowledge_point": "习惯养成",
+        "question": "文文总是不整理书包，导致东西经常丢。文文要把书包（ ）。",
+        "options": [
+          "扔掉",
+          "送人",
+          "整理好",
+          "放地上"
+        ],
+        "answer": "整理好",
+        "explanation": "本单元主题是习惯，整理书包是良好的卫生和学习习惯。"
+      },
+      {
+        "id": 9,
+        "type": "choice",
+        "score": 5,
+        "difficulty": 1,
+        "knowledge_point": "动作连贯词运用",
+        "question": "奶奶在院子里（ ）菜。",
+        "options": [
+          "摘",
+          "背",
+          "扔",
+          "扛"
+        ],
+        "answer": "摘",
+        "explanation": "采收蔬菜常用“摘”。"
+      },
+      {
+        "id": 10,
+        "type": "choice",
+        "score": 5,
+        "difficulty": 3,
+        "knowledge_point": "通知要素提取与撰写",
+        "question": "通知：‘各班班长请于周三下午三点到校医室领消毒液。’通知里谁去？",
+        "options": [
+          "全体同学",
+          "班长",
+          "老师",
+          "校医"
+        ],
+        "answer": "班长",
+        "explanation": "参加人为“各班班长”。"
+      },
+      {
+        "id": 11,
+        "type": "choice",
+        "score": 5,
+        "difficulty": 2,
+        "knowledge_point": "字词积累",
+        "question": "“非常”的近义词是（ ）。",
+        "options": [
+          "平常",
+          "十分",
+          "只是",
+          "为了"
+        ],
+        "answer": "十分",
+        "explanation": "两个词都表示程度很深。"
+      },
+      {
+        "id": 12,
+        "type": "choice",
+        "score": 5,
+        "difficulty": 1,
+        "knowledge_point": "动作连贯词运用",
+        "question": "选出读音正确的一项：掰（ ）。",
+        "options": [
+          "bān",
+          "bāi",
+          "bié",
+          "bái"
+        ],
+        "answer": "bāi",
+        "explanation": "掰的读音是bāi。"
+      },
+      {
+        "id": 13,
+        "type": "choice",
+        "score": 5,
+        "difficulty": 3,
+        "knowledge_point": "修辞方法识别",
+        "question": "“荷叶圆圆的，绿绿的。”这句话描写了荷叶的（ ）。",
+        "options": [
+          "颜色和味道",
+          "形状和高度",
+          "形状和颜色",
+          "大小和长短"
+        ],
+        "answer": "形状和颜色",
+        "explanation": "“圆圆的”是形状，“绿绿的”是颜色。"
+      },
+      {
+        "id": 14,
+        "type": "choice",
+        "score": 5,
+        "difficulty": 2,
+        "knowledge_point": "珍惜时间观念转化",
+        "question": "元元感到最后悔的事情是（ ）。",
+        "options": [
+          "没吃早饭",
+          "没拿书包",
+          "迟到了",
+          "多睡了一分钟"
+        ],
+        "answer": "多睡了一分钟",
+        "explanation": "正是因为多睡了这一分钟，导致了后续的一系列迟到。"
+      },
+      {
+        "id": 15,
+        "type": "choice",
+        "score": 5,
+        "difficulty": 1,
+        "knowledge_point": "动作连贯词运用",
+        "question": "小猴子扔了玉米去（ ）桃子。",
+        "options": [
+          "捧",
+          "抱",
+          "摘",
+          "掰"
+        ],
+        "answer": "摘",
+        "explanation": "桃子结在树上，动作是“摘”。"
+      },
+      {
+        "id": 16,
+        "type": "fill_blank_text",
+        "score": 5,
+        "difficulty": 1,
+        "knowledge_point": "动作连贯词运用",
+        "question": "把手里的东西丢掉，叫作（ ）。",
+        "options": [],
+        "answer": "扔",
+        "explanation": "“扔”是提手旁，意为抛弃。"
+      },
+      {
+        "id": 17,
+        "type": "fill_blank_text",
+        "score": 5,
+        "difficulty": 2,
+        "knowledge_point": "文字填空",
+        "question": "元元要是早起一分钟，（ ）能赶上公共汽车。",
+        "options": [],
+        "answer": "就",
+        "explanation": "连接关联词语。"
+      },
+      {
+        "id": 18,
+        "type": "fill_blank_text",
+        "score": 5,
+        "difficulty": 1,
+        "knowledge_point": "字词积累",
+        "question": "“已”字的第三笔是（ ）。",
+        "options": [],
+        "answer": "竖弯钩",
+        "explanation": "已的笔顺是：横折、横、竖弯钩。"
+      },
+      {
+        "id": 19,
+        "type": "matching",
+        "score": 5,
+        "difficulty": 2,
+        "knowledge_point": "习惯养成",
+        "question": "请将物品与该放的位置连接。",
+        "options": [
+          "垃圾",
+          "书籍",
+          "衣服",
+          "饭碗",
+          "餐桌",
+          "桶里",
+          "书架",
+          "衣柜"
+        ],
+        "answer": "A-2,B-3,C-4,D-1",
+        "explanation": "垃圾放桶里，书籍放书架，衣服放衣柜，饭碗放餐桌。"
+      },
+      {
+        "id": 20,
+        "type": "matching",
+        "score": 5,
+        "difficulty": 1,
+        "knowledge_point": "字词积累",
+        "question": "请将生字与偏旁连接。",
+        "options": [
+          "迟",
+          "叹",
+          "钟",
+          "掰",
+          "手部",
+          "走之儿",
+          "口字旁",
+          "金字旁"
+        ],
+        "answer": "A-2,B-3,C-4,D-1",
+        "explanation": "迟-走之儿，叹-口字旁，钟-金字旁，掰-手部。"
+      },
+      {
+        "id": 21,
+        "type": "matching",
+        "score": 5,
+        "difficulty": 3,
+        "knowledge_point": "动作连贯词运用",
+        "question": "请连线词语搭配。",
+        "options": [
+          "扛着",
+          "扔了",
+          "抱着",
+          "捧着",
+          "西瓜",
+          "玉米",
+          "桃子",
+          "小鱼"
+        ],
+        "answer": "A-2,B-3,C-1,D-4",
+        "explanation": "扛玉米，扔桃子，抱西瓜，捧小鱼。"
+      },
+      {
+        "id": 22,
+        "type": "word_order",
+        "score": 5,
+        "difficulty": 3,
+        "knowledge_point": "通知要素提取与撰写",
+        "question": "连词成句：请大家,操场,到,集合,明天早上",
+        "options": [
+          "请大家",
+          "操场",
+          "到",
+          "集合",
+          "明天早上"
+        ],
+        "answer": "明天早上,请大家,到,操场,集合",
+        "explanation": "时间在前，动词短语在后。"
+      },
+      {
+        "id": 23,
+        "type": "word_order",
+        "score": 5,
+        "difficulty": 1,
+        "knowledge_point": "习惯养成",
+        "question": "连词成句：好习惯,我们,爱劳动的,要有",
+        "options": [
+          "好习惯",
+          "我们",
+          "爱劳动的",
+          "要有"
+        ],
+        "answer": "我们,要有,爱劳动的,好习惯",
+        "explanation": "主+谓+宾结构。"
+      }
+    ]
+  },
+  "knowledge_summary": [
+    {
+      "common_mistakes": [
+        "把活动日期和具体时刻混为一谈；“周五”说明哪一天，不一定说明几点。",
+        "把地点和事情混为一项；“在教室”说地点，“擦黑板”说事情。",
+        "读通知时漏看参加人；写通知时漏掉已给出的要素，或自行添加没有提供的信息。"
+      ],
+      "core_concept": "读通知时，找出什么时候、在哪里、谁参加、做什么。写通知时，按给出的信息写清参加人、时间、地点和事情。例如，通知可以写“请同学们周三下午三点到教室读书。”",
+      "key_formula": "读通知：什么时候？在哪里？谁参加？做什么？写通知：请谁在什么时候到哪里做什么。",
+      "point": "通知要素提取与撰写",
+      "tips": "先读完整则通知，再逐项寻找时间、地点、参加人和事情。写通知前核对题目给出的信息，不要自行添加。注意：“周五”是日期，不一定是具体时刻；“到花园”是地点，“给花浇水”是事情。"
+    },
+    {
+      "point": "珍惜时间观念转化",
+      "core_concept": "通过《一分钟》等课文的学习，让学生理解“量变引起质变”的逻辑。掌握“要是……就……”这一假设关系句式，能够通过这一句式反思过去的行为结果。教学重点在于培养学生的契约精神和严格的时间观念，明白每一秒钟的重要性。",
+      "key_formula": "要是 + 早做/做好了某事，就 + 不会产生坏结果",
+      "common_mistakes": [
+        "使用“要是”造句时，前后逻辑不连贯",
+        "不理解元元明明只耽误了一分钟，为什么会迟到二十分钟"
+      ],
+      "tips": "可以尝试在生活中记录一分钟能做什么（如跳绳多少个、写多少个字），让抽象的一分钟变具体。"
+    },
+    {
+      "point": "动作连贯词运用",
+      "core_concept": "掌握描写手部或身体动作的高频动词，如“掰、扛、扔、摘、捧、抱”等。这些动词虽然都暗示动手，但在动作幅度、力度及所对客体种类上存在细微差别。通过观察图片或实际操作动作，感受“扌”部首汉字的生动感。",
+      "key_formula": "动词（选精准） + 物品（相对应）",
+      "common_mistakes": [
+        "“掰”和“摘”运用对象混淆，如说“掰苹果”",
+        "将“扛（肩挑）”和“背（后背）”的动作场景弄错"
+      ],
+      "tips": "通过肢体游戏“我说你做”来练习：指明一个动作，让学生快速做出并说出对应的生字。"
+    },
+    {
+      "common_mistakes": [
+        "读通知时把通知发出的时间当成活动时间；还要找清活动时间、地点、参加人和事情。",
+        "用“要是……就……”时，前面的条件和后面的结果要意思连贯，不能只把两句话接起来。",
+        "动作词要和动作、物品相合：从玉米秆上取玉米常说“掰玉米”，从树枝上取桃子常说“摘桃子”。"
+      ],
+      "core_concept": "养成按时、提前准备和认真做事的习惯。读通知时找出时间、地点、参加人和要做的事；用“要是……就……”说清条件和结果；根据动作和物品选用合适的动词。",
+      "key_formula": "读通知：找什么时候、在哪里、谁参加、做什么。表达条件和结果：要是……，就……。动作词要和动作、物品相合，例如掰玉米、摘桃子。",
+      "point": "习惯养成",
+      "tips": "读通知时，先找活动时间，再找地点、参加人和事情；安排好后，提前准备并按时参加。造句时检查“要是”后面的条件能否带来“就”后面的结果。易错点：通知发出的时间不一定是活动时间；“掰”和“摘”不能随意互换。"
+    },
+    {
+      "common_mistakes": [
+        "“经”含有绞丝旁“纟”；“过、这、选”都不含“纟”。",
+        "读通知时，别把通知发布的时间当成活动时间；要分别找清时间、地点、参加人和事情。",
+        "“要是……就……”前后要意思连贯；不能只凭“晚了一分钟”就断定一定迟到。",
+        "“掰”常指把东西分开，“摘”常指从枝头取下果实；“扛”是把东西放在肩上，“捧”是用手托着。"
+      ],
+      "core_concept": "积累字词，可以认偏旁、读准字音、辨清动作词的用法。读通知时，找出时间、地点、参加人和事情；用“要是……就……”说清条件与结果。例如，看到“经”能认出它有绞丝旁“纟”；读到通知“周五下午在教室举行读书会，请一年级同学参加”，能找到时间、地点、事情和参加人。",
+      "key_formula": "读通知：找时间、地点、参加人、事情。说条件和结果：要是……就……。选动作词：看清动作和物品，再选合适的词。",
+      "point": "字词积累",
+      "tips": "读字时看清偏旁和声调；读通知时依次问“什么时候、在哪里、谁参加、做什么”；写通知时把活动时间、地点、参加人和事情写清楚；选动词时先想动作是分开、取下、抛出、肩扛还是用手托。"
+    }
+  ]
+}

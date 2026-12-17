@@ -1,0 +1,771 @@
+{
+  "textbook": "人教版小学数学二年级下册",
+  "unit": "表内除法（一）",
+  "unit_number": 2,
+  "unit_test": {
+    "title": "第2单元「表内除法（一）」基础过关测验",
+    "total_score": 120,
+    "time_minutes": 40,
+    "questions": [
+      {
+        "type": "true_false",
+        "score": 2,
+        "difficulty": 1,
+        "knowledge_point": "平均分的含义与判断",
+        "question": "把6个苹果分给2个小朋友，每个小朋友一定分得3个。",
+        "options": [],
+        "answer": "错",
+        "explanation": "题目只说把苹果分给2个小朋友，没有说要平均分。比如可以一个小朋友分2个，另一个分4个，所以每人不一定分得3个。只有平均分时，两人分得的数量才相同。",
+        "id": 1
+      },
+      {
+        "type": "true_false",
+        "score": 2,
+        "difficulty": 1,
+        "knowledge_point": "除法算式的意义与读写",
+        "question": "算式 12 ÷ 3 = 4 读作：12除以4等于3。",
+        "options": [],
+        "answer": "错",
+        "explanation": "除号前的12是被除数，除号后的3是除数，结果4是商。按算式顺序应读作“12除以3等于4”，题目中的读法把除数和商说错了。",
+        "id": 2
+      },
+      {
+        "type": "true_false",
+        "score": 2,
+        "difficulty": 1,
+        "knowledge_point": "除法各部分名称",
+        "question": "在算式15÷5=3中，5是商。",
+        "options": [],
+        "answer": "错",
+        "explanation": "15在除号前，是被除数；5在除号后，是除数；计算结果3是商。因此，5是商的说法错误。",
+        "id": 3
+      },
+      {
+        "id": 4,
+        "type": "true_false",
+        "score": 2,
+        "difficulty": 2,
+        "knowledge_point": "用2~6的乘法口诀求商",
+        "question": "计算 $8 \\div 2$ 和 $8 \\div 4$ 时，用的是同一句乘法口诀。",
+        "options": [],
+        "answer": "对",
+        "explanation": "$8 \\div 2 = 4$ 想：二四得八；$8 \\div 4 = 2$ 想：二四得八。口诀相同。验算正确。"
+      },
+      {
+        "type": "true_false",
+        "score": 2,
+        "difficulty": 2,
+        "knowledge_point": "平均分的含义与判断",
+        "question": "将10个饼干平均分给5个同学，每人分得2个。",
+        "options": [],
+        "answer": "对",
+        "explanation": "题目要求平均分给5个同学，也就是分成5份且每份一样多。10÷5=2，所以每人分得2个；5份各2个，合起来正好是10个。",
+        "id": 5
+      },
+      {
+        "type": "choice",
+        "score": 5,
+        "difficulty": 1,
+        "knowledge_point": "平均分的含义与判断",
+        "question": "下面哪种分法是平均分？",
+        "options": [
+          "将8个圆圈分成3个和5个",
+          "将9个星星分成3个、3个和3个",
+          "将6个桃子分成2个和4个",
+          "将10个梨分给5个人，分别分到1、1、2、2、4个"
+        ],
+        "answer": "将9个星星分成3个、3个和3个",
+        "explanation": "平均分要求每份数量相同。第二种分法分成3份，每份都是3个。第一种和第三种分法的各份数量不同；第四种分法中5个人得到的数量也不相同，所以只有第二种是平均分。",
+        "id": 6
+      },
+      {
+        "type": "choice",
+        "score": 5,
+        "difficulty": 1,
+        "knowledge_point": "除法算式的意义与读写",
+        "question": "把12个羽毛球平均装在2个筒子里，每个筒子装几个？正确的算式是：",
+        "options": [
+          "12 + 2",
+          "12 - 2",
+          "12 × 2",
+          "12 ÷ 2"
+        ],
+        "answer": "12 ÷ 2",
+        "explanation": "题目给出12个羽毛球，并要求平均装进2个筒子，求每个筒子的数量。平均分成2份求每份多少，用总数除以份数，算式是12 ÷ 2。",
+        "id": 7
+      },
+      {
+        "type": "choice",
+        "score": 5,
+        "difficulty": 1,
+        "knowledge_point": "除法各部分名称",
+        "question": "在除法算式中，除号前面的数叫做：",
+        "options": [
+          "除数",
+          "商",
+          "被除数",
+          "积"
+        ],
+        "answer": "被除数",
+        "explanation": "除法算式中，除号前面的数叫被除数，除号后面的数叫除数。积是乘法的结果，不是除号前面数的名称。",
+        "id": 8
+      },
+      {
+        "id": 9,
+        "type": "choice",
+        "score": 5,
+        "difficulty": 1,
+        "knowledge_point": "用2~6的乘法口诀求商",
+        "question": "$20 \\div 4 = ?$",
+        "options": [
+          "4",
+          "5",
+          "6",
+          "20"
+        ],
+        "answer": "5",
+        "explanation": "想：四（五）二十，所以商是5。验算：$5 \\times 4 = 20$。"
+      },
+      {
+        "type": "choice",
+        "score": 5,
+        "difficulty": 1,
+        "knowledge_point": "除法算式的意义与读写",
+        "question": "“18除以6等于3”的算式是：",
+        "options": [
+          "6 ÷ 18 = 3",
+          "18 - 6 = 12",
+          "18 ÷ 6 = 3",
+          "18 ÷ 3 = 6"
+        ],
+        "answer": "18 ÷ 6 = 3",
+        "explanation": "“18除以6等于3”按顺序对应被除数18、除号、除数6、等号和商3，所以写作18 ÷ 6 = 3。",
+        "id": 10
+      },
+      {
+        "id": 11,
+        "type": "choice",
+        "score": 5,
+        "difficulty": 1,
+        "knowledge_point": "用2~6的乘法口诀求商",
+        "question": "根据口诀“三六十八”可以写出的除法算式是：",
+        "options": [
+          "$18 \\div 9 = 2$",
+          "$18 \\div 6 = 3$",
+          "$3 + 6 = 9$",
+          "$18 - 6 = 12$"
+        ],
+        "answer": "$18 \\div 6 = 3$",
+        "explanation": "三六十八对应的除法算式有 $18 \\div 3 = 6$ 和 $18 \\div 6 = 3$。选项中符合的是B。"
+      },
+      {
+        "type": "choice",
+        "score": 5,
+        "difficulty": 2,
+        "knowledge_point": "平均分的含义与判断",
+        "question": "把15根骨头平均分给3只小狗，每只小狗分到几根？",
+        "options": [
+          "3",
+          "12",
+          "5",
+          "18"
+        ],
+        "answer": "5",
+        "explanation": "把15根骨头平均分给3只小狗，就是把15平均分成3份。15÷3=5，因此每只小狗分到5根；3份各5根，合起来正好是15根。",
+        "id": 12
+      },
+      {
+        "type": "choice",
+        "score": 5,
+        "difficulty": 2,
+        "knowledge_point": "除法算式的意义与读写",
+        "question": "有12个小朋友打乒乓球，每4人一组，可以分成几组？",
+        "options": [
+          "2",
+          "3",
+          "48",
+          "4"
+        ],
+        "answer": "3",
+        "explanation": "一共有12人，每组4人，要求能分成几组，也就是求12里面有几个4。列式为12 ÷ 4 = 3，因此可以分成3组；4 × 3 = 12可以验证结果。",
+        "id": 13
+      },
+      {
+        "id": 14,
+        "type": "choice",
+        "score": 5,
+        "difficulty": 2,
+        "knowledge_point": "用2~6的乘法口诀求商",
+        "question": "哪个算式的商最大？",
+        "options": [
+          "$6 \\div 3$",
+          "$10 \\div 2$",
+          "$12 \\div 4$",
+          "$8 \\div 4$"
+        ],
+        "answer": "$10 \\div 2$",
+        "explanation": "A=2, B=5, C=3, D=2。5最大，故选B。"
+      },
+      {
+        "type": "choice",
+        "score": 5,
+        "difficulty": 2,
+        "knowledge_point": "除法各部分名称",
+        "question": "被除数是30，除数是5，商是几？",
+        "options": [
+          "6",
+          "25",
+          "35",
+          "150"
+        ],
+        "answer": "6",
+        "explanation": "被除数是30，除数是5，应计算30÷5。因为5×6=30，所以商是6；验算时用除数5乘商6，结果应等于被除数30。",
+        "id": 15
+      },
+      {
+        "id": 16,
+        "type": "choice",
+        "score": 5,
+        "difficulty": 3,
+        "knowledge_point": "用2~6的乘法口诀求商",
+        "question": "两棵树上共有12只鸟，如果从第一棵树飞2只到第二棵树，两棵树上的鸟就一样多。原来每棵树上有几只？（平均分的应用）",
+        "options": [
+          "6",
+          "5和7",
+          "4和8",
+          "3和9"
+        ],
+        "answer": "4和8",
+        "explanation": "一样多时每棵树有 $12 \\div 2 = 6$ 只。第一棵树给了2只后剩6只，原来是 $6 + 2 = 8$ 只；第二棵树收了2只后变6只，原来是 $6 - 2 = 4$ 只。"
+      },
+      {
+        "type": "choice",
+        "score": 5,
+        "difficulty": 1,
+        "knowledge_point": "除法各部分名称",
+        "question": "在除法算式中，等号后面的数叫做：",
+        "options": [
+          "和",
+          "差",
+          "积",
+          "商"
+        ],
+        "answer": "商",
+        "explanation": "除法算式中，等号后面的数是计算结果，叫商；和、差、积分别是加法、减法、乘法的结果名称。",
+        "id": 17
+      },
+      {
+        "id": 18,
+        "type": "choice",
+        "score": 5,
+        "difficulty": 2,
+        "knowledge_point": "用2~6的乘法口诀求商",
+        "question": "小明有18个球，每3个装一盒，可以装几盒？",
+        "options": [
+          "5",
+          "6",
+          "7",
+          "21"
+        ],
+        "answer": "6",
+        "explanation": "列式：$18 \\div 3 = 6$。想：三（六）十八。验算：$6 \\times 3 = 18$。"
+      },
+      {
+        "type": "fill_blank",
+        "score": 5,
+        "difficulty": 1,
+        "knowledge_point": "除法算式的意义与读写",
+        "question": "把10个心形饼干平均分成5份，每份有 ___ 个。",
+        "options": [],
+        "answer": "2",
+        "explanation": "题目要求把10个饼干平均分成5份，求每份的个数。用总数除以份数：10 ÷ 5 = 2，所以每份有2个。",
+        "id": 19
+      },
+      {
+        "id": 20,
+        "type": "fill_blank",
+        "score": 5,
+        "difficulty": 2,
+        "knowledge_point": "用2~6的乘法口诀求商",
+        "question": "教室里有12张课桌，每2张课桌拼成一个小组，一共可以拼成 ___ 个小组。",
+        "options": [],
+        "answer": "6",
+        "explanation": "列式：$12 \\div 2 = 6$。想：二（六）十二。验算：$6 \\times 2 = 12$ ✓。"
+      },
+      {
+        "id": 21,
+        "type": "fill_blank",
+        "score": 5,
+        "difficulty": 3,
+        "knowledge_point": "用2~6的乘法口诀求商",
+        "question": "一根绳子长16米，对折再对折，每段绳子长 ___ 米。",
+        "options": [],
+        "answer": "4",
+        "explanation": "对折一次是分成2段，对折两次是分成4段（$2 \\times 2 = 4$）。列式：$16 \\div 4 = 4$（米）。验算：$4 \\times 4 = 16$ ✓。"
+      },
+      {
+        "id": 22,
+        "type": "calculation",
+        "score": 5,
+        "difficulty": 1,
+        "knowledge_point": "用2~6的乘法口诀求商",
+        "question": "$24 \\div 6 = ?$",
+        "options": [],
+        "answer": "4",
+        "explanation": "想：四六二十四。计算得4。验算：$4 \\times 6 = 24$ ✓。"
+      },
+      {
+        "id": 23,
+        "type": "calculation",
+        "score": 5,
+        "difficulty": 1,
+        "knowledge_point": "用2~6的乘法口诀求商",
+        "question": "$30 \\div 6 = ?$",
+        "options": [],
+        "answer": "5",
+        "explanation": "想：五六三十。计算得5。验算：$5 \\times 6 = 30$ ✓。"
+      },
+      {
+        "type": "calculation",
+        "score": 4,
+        "difficulty": 2,
+        "knowledge_point": "平均分的含义与判断",
+        "question": "把18粒种子平均放进3个盒子，每个盒子放（ ）粒。",
+        "options": [],
+        "answer": "6",
+        "explanation": "题目要求把18粒种子平均放进3个盒子，所以每个盒子里的种子数量相同。18÷3=6，每个盒子放6粒；3个盒子各6粒，合起来正好是18粒。",
+        "id": 24
+      },
+      {
+        "type": "choice",
+        "score": 4,
+        "difficulty": 2,
+        "knowledge_point": "平均分的含义与判断",
+        "question": "小明把20个积木分成4份，每份5个；小红把20个积木分成4份，每份4个，还剩4个。谁把20个积木平均分成了4份？",
+        "options": [
+          "只有小明",
+          "只有小红",
+          "小明和小红都做到了",
+          "两人都没有做到"
+        ],
+        "answer": "只有小明",
+        "explanation": "平均分成4份，要求每份数量相同；题目中的20个积木也都要分完。小明每份分5个，4份共20个，满足这两个条件。小红虽然每份都是4个，但还剩4个没有分进4份，所以没有把20个积木全部平均分成4份。",
+        "id": 25
+      },
+      {
+        "type": "choice",
+        "score": 5,
+        "difficulty": 2,
+        "knowledge_point": "除法算式的意义与读写",
+        "question": "把16张卡片平均放进4个信封，算式16 ÷ 4中的“4”表示什么？",
+        "options": [
+          "信封的个数，也就是平均分成的份数",
+          "卡片的总数",
+          "每个信封里卡片的张数",
+          "装满的信封个数"
+        ],
+        "answer": "信封的个数，也就是平均分成的份数",
+        "explanation": "题目说明16张卡片平均放进4个信封，求每个信封里有多少张。算式16 ÷ 4中的4表示平均分成的份数，也就是信封的个数；它不是卡片总数，也不是每份的张数。",
+        "id": 26
+      },
+      {
+        "type": "fill_blank",
+        "score": 3,
+        "difficulty": 2,
+        "knowledge_point": "除法各部分名称",
+        "question": "算式24÷4=□中，商是几？",
+        "options": [],
+        "answer": "6",
+        "explanation": "24÷4表示把24平均分成4份，每份是6。因为4×6=24，所以商是6。",
+        "id": 27
+      },
+      {
+        "type": "choice",
+        "score": 4,
+        "difficulty": 2,
+        "knowledge_point": "除法各部分名称",
+        "question": "下面两种分书的方法都可以用算式12÷3=4表示。甲：12本书平均放到3个书架上，每个书架放4本。乙：12本书，每3本放一摞，可以放4摞。哪句话正确？",
+        "options": [
+          "甲、乙中的3都是被除数。",
+          "甲、乙中的3都是除数；甲中3表示书架数，乙中3表示每摞的本数。",
+          "甲、乙中的4都是除数。",
+          "甲中3表示每个书架上的本数，乙中3表示书架数。"
+        ],
+        "answer": "甲、乙中的3都是除数；甲中3表示书架数，乙中3表示每摞的本数。",
+        "explanation": "两种分书方法都用12÷3=4表示，所以3都在除号后，是除数。甲是把书平均放到3个书架上，3表示书架数；乙是每3本放一摞，3表示每摞的本数。两种情况下，结果4都是商。",
+        "id": 28
+      }
+    ]
+  },
+  "exam": {
+    "title": "二年级下册第2单元「表内除法（一）」综合素养测试",
+    "total_score": 100,
+    "time_minutes": 60,
+    "questions": [
+      {
+        "id": 1,
+        "type": "true_false",
+        "score": 2,
+        "difficulty": 1,
+        "knowledge_point": "平均分的含义与判断",
+        "question": "把12个圆圈分成3份，每份一定是4个。",
+        "options": [],
+        "answer": "错",
+        "explanation": "没有说明是“平均分”，分成的3份可能是2、2、8，不一定是4。"
+      },
+      {
+        "id": 2,
+        "type": "true_false",
+        "score": 2,
+        "difficulty": 1,
+        "knowledge_point": "除法算式的意义与读写",
+        "question": "$10 \\div 2 = 5$ 表示把10平均分成2份，每份是5。",
+        "options": [],
+        "answer": "对",
+        "explanation": "这是除法算式中“等分”含义的正确表述。验算：$2 \\times 5 = 10$。"
+      },
+      {
+        "id": 3,
+        "type": "true_false",
+        "score": 2,
+        "difficulty": 1,
+        "knowledge_point": "除法各部分名称",
+        "question": "在 $20 \\div 4 = 5$ 中，被除数是20。",
+        "options": [],
+        "answer": "对",
+        "explanation": "除号前的数是被除数，20处于该位置。正确。"
+      },
+      {
+        "id": 4,
+        "type": "true_false",
+        "score": 2,
+        "difficulty": 2,
+        "knowledge_point": "用2~6的乘法口诀求商",
+        "question": "所有的乘法口诀都可以写出两个除法算式。",
+        "options": [],
+        "answer": "错",
+        "explanation": "像“二二得四”、“三三得九”等两个乘数相同的口诀只能写出一个除法算式。"
+      },
+      {
+        "id": 5,
+        "type": "true_false",
+        "score": 2,
+        "difficulty": 2,
+        "knowledge_point": "除法算式的意义与读写",
+        "question": "$6 \\div 3 = 2$ 可以表示6里面有2个3。",
+        "options": [],
+        "answer": "对",
+        "explanation": "除法可以表示一个数里包含几个另一个数。$6 \\div 3 = 2$ 表示6里有2个3。"
+      },
+      {
+        "id": 6,
+        "type": "choice",
+        "score": 5,
+        "difficulty": 1,
+        "knowledge_point": "平均分的含义与判断",
+        "question": "把8个果子平均分给4只小松鼠，哪种分法正确？",
+        "options": [
+          "每只1个",
+          "每只2个",
+          "每只3个",
+          "每只4个"
+        ],
+        "answer": "每只2个",
+        "explanation": "列式：$8 \\div 4 = 2$。每只应分到2个。验算：$2 \\times 4 = 8$。"
+      },
+      {
+        "id": 7,
+        "type": "choice",
+        "score": 5,
+        "difficulty": 1,
+        "knowledge_point": "除法各部分名称",
+        "question": "除数是2，商是6，被除数是：",
+        "options": [
+          "3",
+          "8",
+          "12",
+          "4"
+        ],
+        "answer": "12",
+        "explanation": "被除数 = 商 $\\times$ 除数。$6 \\times 2 = 12$。验算：$12 \\div 2 = 6$。"
+      },
+      {
+        "id": 8,
+        "type": "choice",
+        "score": 5,
+        "difficulty": 1,
+        "knowledge_point": "除法算式的意义与读写",
+        "question": "把15平均分成3份，每份是多少？列式为：",
+        "options": [
+          "$15-3$",
+          "$15 \\div 3$",
+          "$15 \\times 3$",
+          "$15+3$"
+        ],
+        "answer": "$15 \\div 3$",
+        "explanation": "考查平均分的除法算式表示方法。求每份是多少用除号。"
+      },
+      {
+        "id": 9,
+        "type": "choice",
+        "score": 5,
+        "difficulty": 2,
+        "knowledge_point": "用2~6的乘法口诀求商",
+        "question": "$36 \\div 6$ 的商和下面哪个算式的商相等？",
+        "options": [
+          "$12 \\div 2$",
+          "$10 \\div 5$",
+          "$15 \\div 3$",
+          "$8 \\div 2$"
+        ],
+        "answer": "$12 \\div 2$",
+        "explanation": "$36 \\div 6 = 6$。选项中 $12 \\div 2 = 6$，所以相等。"
+      },
+      {
+        "id": 10,
+        "type": "choice",
+        "score": 5,
+        "difficulty": 2,
+        "knowledge_point": "用2~6的乘法口诀求商",
+        "question": "商店有24个气球，每4个扎成一束，可以扎成几束？",
+        "options": [
+          "4",
+          "5",
+          "6",
+          "8"
+        ],
+        "answer": "6",
+        "explanation": "求24里面有几个4：$24 \\div 4 = 6$。验算：$6 \\times 4 = 24$。"
+      },
+      {
+        "id": 11,
+        "type": "choice",
+        "score": 5,
+        "difficulty": 2,
+        "knowledge_point": "除法算式的意义与读写",
+        "question": "1个小桶可以装5升水，25升水需要几个这样的小桶？",
+        "options": [
+          "3",
+          "4",
+          "5",
+          "6"
+        ],
+        "answer": "5",
+        "explanation": "列式：$25 \\div 5 = 5$。验算：$5 \\times 5 = 25$。"
+      },
+      {
+        "id": 12,
+        "type": "choice",
+        "score": 5,
+        "difficulty": 2,
+        "knowledge_point": "用2~6的乘法口诀求商",
+        "question": "小红和2个好朋友平分9个卷笔刀，平均每个人分到几个？",
+        "options": [
+          "3",
+          "4",
+          "5",
+          "2"
+        ],
+        "answer": "3",
+        "explanation": "注意人数：小红 + 2位朋友 = 3人。列式：$9 \\div 3 = 3$。验算：$3 \\times 3 = 9$。"
+      },
+      {
+        "id": 13,
+        "type": "choice",
+        "score": 5,
+        "difficulty": 3,
+        "knowledge_point": "用2~6的乘法口诀求商",
+        "question": "已知 $\\triangle + \\triangle + \\triangle = 12$，且 $\\triangle \\times \\Box = 20$，那么 $\\Box$ 是几？",
+        "options": [
+          "3",
+          "4",
+          "5",
+          "6"
+        ],
+        "answer": "5",
+        "explanation": "由3个三角形相加等于12知 $\\triangle = 12 \\div 3 = 4$。代入第二个算式 $4 \\times \\Box = 20$，则 $\\Box = 20 \\div 4 = 5$。"
+      },
+      {
+        "id": 14,
+        "type": "choice",
+        "score": 5,
+        "difficulty": 3,
+        "knowledge_point": "平均分的含义与判断",
+        "question": "一叠纸不到20张，平均分给3个孩子或平均分给5个孩子，都正好分完。这叠纸有多少张？",
+        "options": [
+          "12",
+          "15",
+          "18",
+          "10"
+        ],
+        "answer": "15",
+        "explanation": "数量既是3的倍数又是5的倍数且小于20。只有15满足 condition。验算：$15 \\div 3 = 5$, $15 \\div 5 = 3$。"
+      },
+      {
+        "id": 15,
+        "type": "choice",
+        "score": 5,
+        "difficulty": 2,
+        "knowledge_point": "除法各部分名称",
+        "question": "算式 $18 \\div 3 = 6$ 中，3被称为：",
+        "options": [
+          "被除数",
+          "除数",
+          "商",
+          "乘数"
+        ],
+        "answer": "除数",
+        "explanation": "除号后面的数是除数。"
+      },
+      {
+        "id": 16,
+        "type": "choice",
+        "score": 5,
+        "difficulty": 2,
+        "knowledge_point": "用2~6的乘法口诀求商",
+        "question": "把20个苹果分给小明和他的4个同学，平均每人分几个？",
+        "options": [
+          "5",
+          "4",
+          "6",
+          "10"
+        ],
+        "answer": "4",
+        "explanation": "总人数是 $1 + 4 = 5$ 人。列式：$20 \\div 5 = 4$。验算：$4 \\times 5 = 20$。"
+      },
+      {
+        "id": 17,
+        "type": "choice",
+        "score": 5,
+        "difficulty": 3,
+        "knowledge_point": "用2~6的乘法口诀求商",
+        "question": "计算 $4 \\times \\Box = 24$ 时，$\\Box$ 应该是：",
+        "options": [
+          "4",
+          "5",
+          "6",
+          "24"
+        ],
+        "answer": "6",
+        "explanation": "求乘法中的一个因数用除法：$24 \\div 4 = 6$。想：四六二十四。验算正确。"
+      },
+      {
+        "id": 18,
+        "type": "choice",
+        "score": 5,
+        "difficulty": 3,
+        "knowledge_point": "平均分的含义与判断",
+        "question": "小华有30本课外书，最少拿出几本，剩下的就可以平均分给6个小朋友且正好分完？",
+        "options": [
+          "0",
+          "1",
+          "2",
+          "6"
+        ],
+        "answer": "0",
+        "explanation": "$30 \\div 6 = 5$，正好整除，说明现在就可以平均分，最少拿出0本。验算：$5 \\times 6 = 30$。"
+      },
+      {
+        "id": 19,
+        "type": "fill_blank",
+        "score": 5,
+        "difficulty": 1,
+        "knowledge_point": "除法算式的意义与读写",
+        "question": "一根跳绳长3米，12米长的绳子可以剪成 ___ 根跳绳。",
+        "options": [],
+        "answer": "4",
+        "explanation": "列式：$12 \\div 3 = 4$。验算：$4 \\times 3 = 12$ ✓。"
+      },
+      {
+        "id": 20,
+        "type": "fill_blank",
+        "score": 5,
+        "difficulty": 2,
+        "knowledge_point": "用2~6的乘法口诀求商",
+        "question": "老师有18个练习本，平均分给一些小朋友，每个小朋友分3本，可以分给 ___ 个小朋友。",
+        "options": [],
+        "answer": "6",
+        "explanation": "列式：$18 \\div 3 = 6$。验算：$6 \\times 3 = 18$ ✓。"
+      },
+      {
+        "id": 21,
+        "type": "fill_blank",
+        "score": 5,
+        "difficulty": 3,
+        "knowledge_point": "用2~6的乘法口诀求商",
+        "question": "每行种6棵树，种了4行。如果改为种8行，平均每行种 ___ 棵树。",
+        "options": [],
+        "answer": "3",
+        "explanation": "先求总数：$6 \\times 4 = 24$ 棵。再求每行：$24 \\div 8 = 3$ 棵。验算：$3 \\times 8 = 24$ ✓。"
+      },
+      {
+        "id": 22,
+        "type": "calculation",
+        "score": 5,
+        "difficulty": 1,
+        "knowledge_point": "用2~6的乘法口诀求商",
+        "question": "$16 \\div 2 = ?$",
+        "options": [],
+        "answer": "8",
+        "explanation": "想：二八十六。商为8。验算：$8 \\times 2 = 16$ ✓。"
+      },
+      {
+        "id": 23,
+        "type": "calculation",
+        "score": 5,
+        "difficulty": 2,
+        "knowledge_point": "用2~6的乘法口诀求商",
+        "question": "$25 \\div 5 = ?$",
+        "options": [],
+        "answer": "5",
+        "explanation": "想：五五二十五。商为5。验算：$5 \\times 5 = 25$ ✓。"
+      }
+    ]
+  },
+  "knowledge_summary": [
+    {
+      "point": "平均分的含义与判断",
+      "core_concept": "把一些物品分成几份，每份分得同样多，叫作平均分。判断时要检查每一份的数量是否相同；题目要求全部分完时，还要检查有没有剩余。例如，把8枚棋子分成2份，每份4枚，就是平均分。",
+      "key_formula": "平均分成几份且全部分完时：每份的数量 = 物品总数 ÷ 份数。",
+      "tips": "先弄清要分成几份，再把物品逐个分到各份中。分完后数一数每份有多少，比较各份数量；如果要求全部分完，也要确认没有物品剩下。",
+      "common_mistakes": [
+        "只看到物品被分成了几份，就认为是平均分；其实还要看每份数量是否相同。",
+        "题目要求把物品全部分完，却漏看剩下的物品，误以为已经平均分完。",
+        "题目只说把物品分给几个人，没有说平均分，就断定每个人分得一样多。"
+      ]
+    },
+    {
+      "point": "除法算式的意义与读写",
+      "core_concept": "除法可以表示两种分法：把一些物品平均分成几份，求每份有多少；或按每份几个来分，求能分成几份。例如，18颗珠子平均分给3个人，每人6颗，可写成18 ÷ 3 = 6；18支铅笔每3支装一盒，可装6盒，也可写成18 ÷ 3 = 6。除号“÷”读作“除以”，算式从左往右读。",
+      "key_formula": "平均分求每份数：总数 ÷ 份数 = 每份数；按每份数求份数：总数 ÷ 每份数 = 份数。A ÷ B = C读作“A除以B等于C”。",
+      "tips": "先找出总数，再看要求的是“每份多少”还是“能分几份”，把总数写在除号前。除号后面的数表示平均分的份数，或每份的数量，要根据题意判断。读算式时从左往右读；可以用“除数 × 商 = 被除数”检查结果。",
+      "common_mistakes": [
+        "把被除数和除数的位置写反；除号前是被除数，通常表示要分的总数。",
+        "把“平均分成几份”和“每份几个”混为一谈，忽略除号后面的数在题目中表示什么。",
+        "把除号读成“除”，或读算式时调换数的顺序；应读作“被除数除以除数”。",
+        "把除法的结果叫作“积”或“差”；除法的结果叫作“商”。"
+      ]
+    },
+    {
+      "point": "除法各部分名称",
+      "core_concept": "除法算式中，除号前面的数叫被除数，除号后面的数叫除数，等号后面的结果叫商。例如，18÷3=6中，18是被除数，3是除数，6是商。在平均分的情境里，除数可以表示分成几份，也可以表示每份的数量。",
+      "key_formula": "被除数 ÷ 除数 = 商",
+      "tips": "按算式从左往右看：除号前是被除数，除号后是除数，等号后是商。再联系情境判断除数表示什么。可以用“除数 × 商 = 被除数”检查算得对不对。",
+      "common_mistakes": [
+        "把除号后面的除数和除号前面的被除数调换位置。",
+        "把除法的结果叫作积或差；除法的结果叫商。",
+        "认为除数在所有情境中都表示份数；它也可能表示每份的数量。"
+      ]
+    },
+    {
+      "point": "用2~6的乘法口诀求商",
+      "core_concept": "利用乘法和除法的互逆关系。求商时，看除数和几相乘得被除数，就想哪句口诀。例如 $12 \\div 3$，想‘三（四）十二’，商就是4。",
+      "key_formula": "除数 $\\times$ 商 = 被除数",
+      "common_mistakes": [
+        "口诀记错或背得不熟导致看错行。",
+        "不知道该看哪个数来对口诀，比如 $15 \\div 5$ 却去背三的口诀。"
+      ],
+      "tips": "‘看除数，想口诀’是法宝。除数是几，就背几的口诀，非常快速高效。"
+    }
+  ]
+}

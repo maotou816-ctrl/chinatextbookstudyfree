@@ -1,0 +1,731 @@
+{
+  "textbook": "人教版小学数学五年级下册",
+  "unit": "分数的加法和减法",
+  "unit_number": 6,
+  "unit_test": {
+    "title": "第6单元「分数的加法和减法」基础达标测验",
+    "total_score": 110,
+    "time_minutes": 40,
+    "questions": [
+      {
+        "id": 1,
+        "type": "true_false",
+        "score": 2,
+        "difficulty": 1,
+        "knowledge_point": "同分母分数加、减法",
+        "question": "分数单位相同的分数可以直接相加减。",
+        "options": [],
+        "answer": "对",
+        "explanation": "分数单位相同即分母相同，根据算理，可以直接将分子相加减，分母不变。"
+      },
+      {
+        "id": 2,
+        "type": "true_false",
+        "score": 2,
+        "difficulty": 1,
+        "knowledge_point": "异分母分数加、减法",
+        "question": "两个异分母分数相加，必须先通分再计算。",
+        "options": [],
+        "answer": "对",
+        "explanation": "异分母分数的分数单位不同，不能直接相加，必须通分化成同分母分数后再计算。"
+      },
+      {
+        "answer": "错",
+        "difficulty": 2,
+        "explanation": "答案是“错”。没有括号时，加减混合运算要从左到右计算。题中的算式应先算1/4+1/4，再减去1/3；小林先算后面的1/4-1/3，不符合运算顺序。即使改变顺序后碰巧得到相同结果，也不能说明这种运算顺序正确。",
+        "knowledge_point": "分数加减混合运算",
+        "options": [],
+        "question": "判断：计算1/4+1/4-1/3时，小林先算1/4-1/3，再加另一个1/4。他选择的运算顺序符合分数加减混合运算规则吗？",
+        "score": 2,
+        "type": "true_false",
+        "id": 3
+      },
+      {
+        "answer": "错",
+        "difficulty": 2,
+        "explanation": "答案是“错”。加法交换律只说明交换两个加数的位置后和不变，不能把这一规则用于交换减法中的被减数和减数。3/5−1/5=2/5，而1/5−3/5不等于2/5，所以题中的等式不成立。",
+        "knowledge_point": "加法运算律在分数中的应用",
+        "options": [],
+        "question": "判断：3/5+1/5=1/5+3/5，因为加法交换律适用于分数加法；但3/5−1/5不等于1/5−3/5。",
+        "score": 2,
+        "type": "true_false",
+        "id": 4
+      },
+      {
+        "id": 5,
+        "type": "true_false",
+        "score": 2,
+        "difficulty": 1,
+        "knowledge_point": "同分母分数加、减法",
+        "question": "$1 - \\frac{3}{7}$ 的结果是 $\\frac{4}{7}$。",
+        "options": [],
+        "answer": "对",
+        "explanation": "$1$ 可以看作是 $\\frac{7}{7}$，$\\frac{7}{7} - \\frac{3}{7} = \\frac{4}{7}$。"
+      },
+      {
+        "id": 6,
+        "type": "choice",
+        "score": 5,
+        "difficulty": 1,
+        "knowledge_point": "同分母分数加、减法",
+        "question": "$\\frac{3}{8} + \\frac{1}{8}$ 的结果化成最简分数是：",
+        "options": [
+          "\\frac{4}{8}",
+          "\\frac{1}{2}",
+          "\\frac{1}{4}",
+          "\\frac{4}{16}"
+        ],
+        "answer": "\\frac{1}{2}",
+        "explanation": "$\\frac{3}{8} + \\frac{1}{8} = \\frac{4}{8}$，约分后为 $\\frac{1}{2}$。"
+      },
+      {
+        "id": 7,
+        "type": "choice",
+        "score": 5,
+        "difficulty": 2,
+        "knowledge_point": "异分母分数加、减法",
+        "question": "$\\frac{1}{2} + \\frac{1}{3}$ 的结果是多少？",
+        "options": [
+          "\\frac{2}{5}",
+          "\\frac{5}{6}",
+          "\\frac{1}{6}",
+          "\\frac{2}{6}"
+        ],
+        "answer": "\\frac{5}{6}",
+        "explanation": "通分母为6，$\\frac{3}{6} + \\frac{2}{6} = \\frac{5}{6}$。"
+      },
+      {
+        "id": 8,
+        "type": "choice",
+        "score": 5,
+        "difficulty": 2,
+        "knowledge_point": "异分母分数加、减法",
+        "question": "$\\frac{3}{4}$ 减去 $\\frac{1}{6}$，结果是：",
+        "options": [
+          "\\frac{7}{12}",
+          "\\frac{2}{2}",
+          "\\frac{5}{12}",
+          "\\frac{1}{2}"
+        ],
+        "answer": "\\frac{7}{12}",
+        "explanation": "通分：$\\frac{9}{12} - \\frac{2}{12} = \\frac{7}{12}$。"
+      },
+      {
+        "answer": "\\frac{1}{4}",
+        "difficulty": 2,
+        "explanation": "答案是\\(\\frac{1}{4}\\)。先把\\(\\frac{1}{2}\\)通分成\\(\\frac{2}{4}\\)，再从左到右计算：\\(1-\\frac{1}{4}-\\frac{2}{4}=\\frac{3}{4}-\\frac{2}{4}=\\frac{1}{4}\\)。",
+        "knowledge_point": "分数加减混合运算",
+        "options": [
+          "\\frac{1}{2}",
+          "\\frac{1}{4}",
+          "\\frac{3}{4}",
+          "0"
+        ],
+        "question": "$1 - \\frac{1}{4} - \\frac{1}{2}$ 的计算结果是：",
+        "score": 5,
+        "type": "choice",
+        "id": 9
+      },
+      {
+        "answer": "先算5/9和4/9",
+        "difficulty": 2,
+        "explanation": "答案是“先算5/9和4/9”。这两个加数的分母都是9，分子之和为5+4=9，所以5/9+4/9=9/9=1。用交换律和结合律把它们放在一起先算，可以简化原式。",
+        "knowledge_point": "加法运算律在分数中的应用",
+        "options": [
+          "先算5/9和3/7",
+          "先算3/7和4/9",
+          "先算5/9和4/9",
+          "三个加数放在一起都不能先算出1"
+        ],
+        "question": "在5/9+3/7+4/9中，哪两个加数可以先相加得到1？",
+        "score": 5,
+        "type": "choice",
+        "id": 10
+      },
+      {
+        "id": 11,
+        "type": "choice",
+        "score": 5,
+        "difficulty": 2,
+        "knowledge_point": "异分母分数加、减法",
+        "question": "一根绳子长 1 米，用去了 $\\frac{3}{10}$ 米，还剩多少米？",
+        "options": [
+          "\\frac{7}{10} 米",
+          "\\frac{3}{10} 米",
+          "\\frac{1}{10} 米",
+          "7 米"
+        ],
+        "answer": "\\frac{7}{10} 米",
+        "explanation": "$1 - \\frac{3}{10} = \\frac{7}{10}$（米）。"
+      },
+      {
+        "answer": "\\frac{5}{12}",
+        "difficulty": 3,
+        "explanation": "答案是\\(\\frac{5}{12}\\)，表示第三个角占三角形内角和的\\(\\frac{5}{12}\\)。三个内角合起来占内角和的1；前两个角共占\\(\\frac{1}{3}+\\frac{1}{4}=\\frac{4}{12}+\\frac{3}{12}=\\frac{7}{12}\\)，所以第三个角占\\(1-\\frac{7}{12}=\\frac{5}{12}\\)。",
+        "knowledge_point": "分数加减混合运算",
+        "options": [
+          "\\frac{7}{12}",
+          "\\frac{1}{12}",
+          "\\frac{5}{12}",
+          "\\frac{2}{7}"
+        ],
+        "question": "在一个三角形中，两个角分别占三角形内角和的 $\\frac{1}{3}$ 和 $\\frac{1}{4}$。第三个角占三角形内角和的几分之几？",
+        "score": 5,
+        "type": "choice",
+        "id": 12
+      },
+      {
+        "id": 13,
+        "type": "choice",
+        "score": 5,
+        "difficulty": 1,
+        "knowledge_point": "同分母分数加、减法",
+        "question": "$\\frac{1}{5} + \\frac{1}{5} + \\frac{1}{5}$ 的结果是：",
+        "options": [
+          "\\frac{3}{15}",
+          "\\frac{3}{5}",
+          "\\frac{1}{15}",
+          "\\frac{1}{5}"
+        ],
+        "answer": "\\frac{3}{5}",
+        "explanation": "分母不变，分子1+1+1=3，结果为 $\\frac{3}{5}$。"
+      },
+      {
+        "answer": "(2/7+5/7)+1/6",
+        "difficulty": 2,
+        "explanation": "答案是“(2/7+5/7)+1/6”。原式的三个加数是2/7、1/6和5/7。该写法恰好保留了这三个加数，并先把分母相同的2/7和5/7相加，得到7/7=1。选项“(2/7+1/6)+5/7”也保留三个加数，但没有先把2/7与5/7放在同一组；其余选项则重复或替换了加数。",
+        "knowledge_point": "加法运算律在分数中的应用",
+        "options": [
+          "(2/7+5/7)+1/6",
+          "(2/7+1/6)+2/7",
+          "(2/7+1/6)+5/7",
+          "(1/6+5/7)+1/6"
+        ],
+        "question": "计算2/7+1/6+5/7，哪种写法保留原来的三个加数，并把2/7与5/7放在同一组先算？",
+        "score": 5,
+        "type": "choice",
+        "id": 14
+      },
+      {
+        "id": 15,
+        "type": "choice",
+        "score": 5,
+        "difficulty": 2,
+        "knowledge_point": "异分母分数加、减法",
+        "question": "$\\frac{2}{3}$ 和 $\\frac{3}{4}$ 相比，哪个更大？",
+        "options": [
+          "\\frac{2}{3} 大",
+          "\\frac{3}{4} 大",
+          "一样大",
+          "无法比较"
+        ],
+        "answer": "\\frac{3}{4} 大",
+        "explanation": "通分：$\\frac{2}{3}=\\frac{8}{12}$，$\\frac{3}{4}=\\frac{9}{12}$。因为 $9>8$，所以 $\\frac{3}{4}$ 大。"
+      },
+      {
+        "id": 16,
+        "type": "choice",
+        "score": 5,
+        "difficulty": 1,
+        "knowledge_point": "同分母分数加、减法",
+        "question": "$\\frac{11}{12} - \\frac{5}{12}$ 的最简结果是：",
+        "options": [
+          "\\frac{6}{12}",
+          "\\frac{1}{2}",
+          "\\frac{2}{3}",
+          "\\frac{1}{6}"
+        ],
+        "answer": "\\frac{1}{2}",
+        "explanation": "$\\frac{11}{12} - \\frac{5}{12} = \\frac{6}{12} = \\frac{1}{2}$。"
+      },
+      {
+        "answer": "\\frac{3}{4} 杯",
+        "difficulty": 3,
+        "explanation": "答案是\\(\\frac{3}{4}\\)杯纯牛奶。第一次喝掉\\(\\frac{1}{2}\\)杯纯牛奶后，杯中剩下\\(\\frac{1}{2}\\)杯纯牛奶。加水至混合液共1杯，全部搅匀且没有洒漏后，半杯混合液含纯牛奶\\(\\frac{1}{2}\\times\\frac{1}{2}=\\frac{1}{4}\\)杯。因此两次共喝掉\\(\\frac{1}{2}+\\frac{1}{4}=\\frac{3}{4}\\)杯纯牛奶。",
+        "knowledge_point": "分数加减混合运算",
+        "options": [
+          "1 杯",
+          "\\frac{3}{4} 杯",
+          "\\frac{1}{2} 杯",
+          "\\frac{1}{4} 杯"
+        ],
+        "question": "一杯纯牛奶共1杯。小明喝了 $\\frac{1}{2}$ 杯后，杯中剩下的纯牛奶为 $\\frac{1}{2}$ 杯；他加水至混合液共1杯，全部搅匀且没有洒漏，再喝掉其中半杯混合液。两次一共喝了多少杯纯牛奶？",
+        "score": 5,
+        "type": "choice",
+        "id": 17
+      },
+      {
+        "answer": "(3/8+5/8)+5/12",
+        "difficulty": 2,
+        "explanation": "答案是“(3/8+5/8)+5/12”。原式的三个加数是3/8、5/12和5/8。该写法保留了每个加数，并把3/8和5/8结合；二者分母相同，分子之和为8，所以括号内的和是8/8=1。其他选项改变或重复了原来的加数，或没有把3/8与5/8放在同一组。",
+        "knowledge_point": "加法运算律在分数中的应用",
+        "options": [
+          "(3/8+5/12)+3/8",
+          "(3/8+5/8)+5/12",
+          "(5/12+5/8)+5/12",
+          "3/8+(5/12+3/8)"
+        ],
+        "question": "计算3/8+5/12+5/8，哪种写法保留原来的三个加数，并先把3/8与5/8放在同一组？",
+        "score": 5,
+        "type": "choice",
+        "id": 18
+      },
+      {
+        "id": 19,
+        "type": "fill_blank",
+        "score": 5,
+        "difficulty": 1,
+        "knowledge_point": "同分母分数加、减法",
+        "question": "小红做作业用了 $\\frac{1}{4}$ 小时，画画用了 $\\frac{3}{4}$ 小时，一共用了 ___ 小时。",
+        "options": [],
+        "answer": "1",
+        "explanation": "已知时间分别为 $\\frac{1}{4}$ 和 $\\frac{3}{4}$。列式：$\\frac{1}{4} + \\frac{3}{4} = \\frac{4}{4} = 1$（小时）。验算：$1 - \\frac{1}{4} = \\frac{3}{4}$ ✓。"
+      },
+      {
+        "id": 20,
+        "type": "fill_blank",
+        "score": 5,
+        "difficulty": 2,
+        "knowledge_point": "异分母分数加、减法",
+        "question": "妈妈买了一个西瓜，爸爸吃了 $\\frac{1}{5}$，小明吃了 $\\frac{2}{5}$，还剩下这个西瓜的几分之几？（填分子的数字，已知分母为 5）结果的分子是 ___。",
+        "options": [],
+        "answer": "2",
+        "explanation": "西瓜总数为1。列式：$1 - \\frac{1}{5} - \\frac{2}{5} = \\frac{2}{5}$。所以结果的分子是 2。验算：$2/5 + 1/5 + 2/5 = 5/5 = 1$ ✓。"
+      },
+      {
+        "answer": "1",
+        "difficulty": 3,
+        "explanation": "答案是1米。两次各剪去\\(\\frac{1}{2}\\)米，共剪去\\(\\frac{1}{2}+\\frac{1}{2}=1\\)米。原来有2米，所以还剩\\(2-1=1\\)米。",
+        "knowledge_point": "分数加减混合运算",
+        "options": [],
+        "question": "一根2米长的铁丝，先剪去 $\\frac{1}{2}$ 米，再剪去 $\\frac{1}{2}$ 米，还剩 ___ 米。",
+        "score": 5,
+        "type": "fill_blank",
+        "id": 21
+      },
+      {
+        "id": 22,
+        "type": "calculation",
+        "score": 5,
+        "difficulty": 1,
+        "knowledge_point": "同分母分数加、减法",
+        "question": "计算（填整数）：$15 - \\frac{7}{7} = ?$",
+        "options": [],
+        "answer": "14",
+        "explanation": "$15 - \\frac{7}{7} = 15 - 1 = 14$。验算：$14 + 1 = 15$ ✓。"
+      },
+      {
+        "answer": "2",
+        "difficulty": 2,
+        "explanation": "答案是2。用加法交换律和结合律，将原式重组为(2/3+1/3)+(1/7+6/7)。第一组的分子之和为3、分母是3，和为3/3=1；第二组的分子之和为7、分母是7，和为7/7=1。因此总和为1+1=2。",
+        "knowledge_point": "加法运算律在分数中的应用",
+        "options": [],
+        "question": "计算（填一个整数）：(2/3+1/7)+1/3+6/7=？",
+        "score": 5,
+        "type": "calculation",
+        "id": 23
+      },
+      {
+        "answer": "小林的结果不正确，正确结果是\\(\\frac{1}{12}\\)。",
+        "difficulty": 3,
+        "explanation": "正确判断是“小林的结果不正确，正确结果是\\(\\frac{1}{12}\\)”。没有括号时按从左到右计算：先把\\(\\frac{1}{6}\\)通分成\\(\\frac{2}{12}\\)，得到\\(\\frac{1}{4}+\\frac{1}{6}=\\frac{3}{12}+\\frac{2}{12}=\\frac{5}{12}\\)；再把\\(\\frac{1}{3}\\)通分成\\(\\frac{4}{12}\\)，计算\\(\\frac{5}{12}-\\frac{4}{12}=\\frac{1}{12}\\)。因此，小林算出的\\(\\frac{1}{6}\\)不正确。",
+        "knowledge_point": "分数加减混合运算",
+        "options": [
+          "小林的结果正确，结果是\\(\\frac{1}{6}\\)。",
+          "小林的结果不正确，正确结果是\\(\\frac{1}{12}\\)。",
+          "小林的结果不正确，正确结果是\\(\\frac{1}{3}\\)。",
+          "小林的结果不正确，正确结果是\\(\\frac{5}{12}\\)。"
+        ],
+        "question": "小林计算 $\\frac{1}{4}+\\frac{1}{6}-\\frac{1}{3}$，得到 $\\frac{1}{6}$。下面哪项判断正确？",
+        "score": 5,
+        "type": "choice",
+        "id": 24
+      },
+      {
+        "answer": "甲的写法保留了三个原加数并把4/11和7/11凑成1；乙重复了4/11并漏掉7/11",
+        "difficulty": 2,
+        "explanation": "答案是“甲的写法保留了三个原加数并把4/11和7/11凑成1；乙重复了4/11并漏掉7/11”。甲只调整了原式4/11、2/9、7/11三个加数的顺序和结合方式；4/11+7/11=11/11=1。乙的写法包含两个4/11，却没有7/11，因此不是对原式的等值重组。",
+        "knowledge_point": "加法运算律在分数中的应用",
+        "options": [
+          "甲的写法保留了三个原加数并把4/11和7/11凑成1；乙重复了4/11并漏掉7/11",
+          "甲和乙都保留了原来的三个加数，只是结合方式不同",
+          "甲漏掉了7/11；乙保留原加数并把两个分数凑成1",
+          "甲和乙都把4/11与7/11相加，结果相同"
+        ],
+        "question": "甲把4/11+2/9+7/11写成(4/11+7/11)+2/9；乙把它写成(4/11+2/9)+4/11。哪项准确说明两种写法的区别？",
+        "score": 5,
+        "type": "choice",
+        "id": 25
+      }
+    ]
+  },
+  "exam": {
+    "title": "五年级下册第六单元「分数的加法和减法」综合质量检测",
+    "total_score": 100,
+    "time_minutes": 60,
+    "questions": [
+      {
+        "id": 1,
+        "type": "true_false",
+        "score": 2,
+        "difficulty": 1,
+        "knowledge_point": "同分母分数加、减法",
+        "question": "$\\frac{5}{11} + \\frac{2}{11}$ 的结果是 $\\frac{7}{22}$。",
+        "options": [],
+        "answer": "错",
+        "explanation": "同分母分数相加，分母不变，分子相加，结果应该是 $\\frac{7}{11}$。"
+      },
+      {
+        "id": 2,
+        "type": "true_false",
+        "score": 2,
+        "difficulty": 2,
+        "knowledge_point": "异分母分数加、减法",
+        "question": "因为 $\\frac{1}{2} > \\frac{1}{4}$，所以 $\\frac{1}{2}$ 的分数单位比 $\\frac{1}{4}$ 的分数单位大。",
+        "options": [],
+        "answer": "对",
+        "explanation": "$\\frac{1}{2}$ 的分数单位是 $\\frac{1}{2}$，$\\frac{1}{4}$ 的分数单位是 $\\frac{1}{4}$，$\\frac{1}{2} > \\frac{1}{4}$。"
+      },
+      {
+        "id": 3,
+        "type": "true_false",
+        "score": 2,
+        "difficulty": 1,
+        "knowledge_point": "分数加减混合运算",
+        "question": "分数加减混合运算中，有括号的要先算括号里面的。",
+        "options": [],
+        "answer": "对",
+        "explanation": "这是分数混合运算的基本顺序规定。"
+      },
+      {
+        "id": 4,
+        "type": "true_false",
+        "score": 2,
+        "difficulty": 3,
+        "knowledge_point": "加法运算律在分数中的应用",
+        "question": "$\\frac{3}{5} - \\frac{1}{4} + \\frac{1}{5} = \\frac{3}{5} - (\\frac{1}{4} + \\frac{1}{5})$。",
+        "options": [],
+        "answer": "错",
+        "explanation": "左边是先减再加，变为简便运算应该是 $\\frac{3}{5} + \\frac{1}{5} - \\frac{1}{4}$；而右边减法性质使用错误，减号后面加括号，括号内符号要变号。"
+      },
+      {
+        "id": 5,
+        "type": "true_false",
+        "score": 2,
+        "difficulty": 2,
+        "knowledge_point": "异分母分数加、减法",
+        "question": "两个分数的分母不同，它们的分数单位就不同。",
+        "options": [],
+        "answer": "对",
+        "explanation": "分数单位是由分母决定的，分母是多少，分数单位就是几分之一。"
+      },
+      {
+        "id": 6,
+        "type": "choice",
+        "score": 5,
+        "difficulty": 1,
+        "knowledge_point": "异分母分数加、减法",
+        "question": "$\\frac{1}{3} + \\frac{1}{2}$ 通分时，公分母选哪个最合适？",
+        "options": [
+          "3",
+          "2",
+          "6",
+          "5"
+        ],
+        "answer": "6",
+        "explanation": "通分应选择分母3和2的最小公倍数 6。"
+      },
+      {
+        "id": 7,
+        "type": "choice",
+        "score": 5,
+        "difficulty": 2,
+        "knowledge_point": "同分母分数加、减法",
+        "question": "$\\frac{10}{11}$ 减去 5 个 $\\frac{1}{11}$，结果是：",
+        "options": [
+          "\\frac{15}{11}",
+          "\\frac{5}{11}",
+          "\\frac{5}{22}",
+          "\\frac{1}{11}"
+        ],
+        "answer": "\\frac{5}{11}",
+        "explanation": "$\\frac{10}{11} - \\frac{5}{11} = \\frac{5}{11}$。"
+      },
+      {
+        "id": 8,
+        "type": "choice",
+        "score": 5,
+        "difficulty": 1,
+        "knowledge_point": "加法运算律在分数中的应用",
+        "question": "$\\frac{1}{4} + \\frac{3}{5} + \\frac{3}{4} = (\\frac{1}{4} + \\frac{3}{4}) + \\frac{3}{5}$ 运用了：",
+        "options": [
+          "加法交换律",
+          "加法结合律",
+          "加法交换律和结合律",
+          "减法性质"
+        ],
+        "answer": "加法交换律和结合律",
+        "explanation": "既交换了 $\\frac{3}{5}$ 和 $\\frac{3}{4}$ 的位置，又把前两项结合了。"
+      },
+      {
+        "id": 9,
+        "type": "choice",
+        "score": 5,
+        "difficulty": 2,
+        "knowledge_point": "分数加减混合运算",
+        "question": "一块地 $\\frac{3}{8}$ 种茄子，$\\frac{1}{4}$ 种辣椒，剩下的种青菜。种青菜的部分占这块地的几分之几？",
+        "options": [
+          "\\frac{3}{8}",
+          "\\frac{5}{8}",
+          "\\frac{1}{2}",
+          "\\frac{1}{8}"
+        ],
+        "answer": "\\frac{3}{8}",
+        "explanation": "$1 - \\frac{3}{8} - \\frac{2}{8} = \\frac{3}{8}$。"
+      },
+      {
+        "id": 10,
+        "type": "choice",
+        "score": 5,
+        "difficulty": 3,
+        "knowledge_point": "异分母分数加、减法",
+        "question": "如果 $\\frac{a}{b} + \\frac{1}{4} = \\frac{5}{8}$，那么 $\\frac{a}{b}$ 是多少？",
+        "options": [
+          "\\frac{3}{8}",
+          "\\frac{4}{4}",
+          "\\frac{1}{2}",
+          "\\frac{1}{8}"
+        ],
+        "answer": "\\frac{3}{8}",
+        "explanation": "$\\frac{5}{8} - \\frac{1}{4} = \\frac{5}{8} - \\frac{2}{8} = \\frac{3}{8}$。"
+      },
+      {
+        "id": 11,
+        "type": "choice",
+        "score": 5,
+        "difficulty": 2,
+        "knowledge_point": "分数加减混合运算",
+        "question": "下面的算式中，结果最接近 1 的是：",
+        "options": [
+          "\\frac{1}{2} + \\frac{1}{3}",
+          "\\frac{1}{9} + \\frac{8}{9}",
+          "\\frac{2}{3} + \\frac{3}{4}",
+          "\\frac{1}{5} + \\frac{2}{5}"
+        ],
+        "answer": "\\frac{1}{9} + \\frac{8}{9}",
+        "explanation": "$\\frac{1}{9} + \\frac{8}{9} = 1$，结果就是1，最接近1。"
+      },
+      {
+        "id": 12,
+        "type": "choice",
+        "score": 5,
+        "difficulty": 2,
+        "knowledge_point": "加法运算律在分数中的应用",
+        "question": "$\\frac{7}{10} - \\frac{1}{3} + \\frac{3}{10}$ 的简便算法是：",
+        "options": [
+          "(\\frac{7}{10} + \\frac{3}{10}) - \\frac{1}{3}",
+          "(\\frac{7}{10} - \\frac{3}{10}) - \\frac{1}{3}",
+          "\\frac{7}{10} - (\\frac{1}{3} + \\frac{3}{10})",
+          "无法简便算法"
+        ],
+        "answer": "(\\7/10 + 3/10) - 1/3",
+        "explanation": "利用交换律先将同分母分数相加。"
+      },
+      {
+        "id": 13,
+        "type": "choice",
+        "score": 5,
+        "difficulty": 3,
+        "knowledge_point": "分数加减混合运算",
+        "question": "甲仓库有粮食 $\\frac{4}{5}$ 吨，乙仓库比甲仓库少 $\\frac{1}{2}$ 吨，两个仓库一共有多少吨？",
+        "options": [
+          "\\frac{3}{10} 吨",
+          "\\frac{11}{10} 吨",
+          "\\frac{13}{10} 吨",
+          "2 吨"
+        ],
+        "answer": "\\frac{11}{10} 吨",
+        "explanation": "乙：$\\frac{4}{5} - \\frac{1}{2} = \\frac{8}{10} - \\frac{5}{10} = \\frac{3}{10}$；总共：$\\frac{8}{10} + \\frac{3}{10} = \\frac{11}{10}$。"
+      },
+      {
+        "id": 14,
+        "type": "choice",
+        "score": 5,
+        "difficulty": 1,
+        "knowledge_point": "同分母分数加、减法",
+        "question": "五个 $\\frac{1}{5}$ 减去两个 $\\frac{1}{5}$ 是：",
+        "options": [
+          "\\frac{3}{5}",
+          "\\frac{1}{5}",
+          "3",
+          "\\frac{7}{5}"
+        ],
+        "answer": "\\frac{3}{5}",
+        "explanation": "$5/5 - 2/5 = 3/5$。"
+      },
+      {
+        "id": 15,
+        "type": "choice",
+        "score": 5,
+        "difficulty": 2,
+        "knowledge_point": "异分母分数加、减法",
+        "question": "比 $\\frac{2}{3}$ 多 $\\frac{1}{6}$ 的数是：",
+        "options": [
+          "\\frac{1}{2}",
+          "\\frac{5}{6}",
+          "\\frac{3}{9}",
+          "\\frac{1}{3}"
+        ],
+        "answer": "\\frac{5}{6}",
+        "explanation": "$\\frac{4}{6} + \\frac{1}{6} = \\frac{5}{6}$。"
+      },
+      {
+        "id": 16,
+        "type": "choice",
+        "score": 5,
+        "difficulty": 3,
+        "knowledge_point": "分数加减混合运算",
+        "question": "一根绳子剪去 $\\frac{1}{4}$ 米，还剩 $\\frac{3}{4}$ 米。这根绳子原来长多少米？",
+        "options": [
+          "0.5 米",
+          "1 米",
+          "1.5 米",
+          "0.25 米"
+        ],
+        "answer": "1 米",
+        "explanation": "$\\frac{1}{4} + \\frac{3}{4} = 1$（米）。"
+      },
+      {
+        "id": 17,
+        "type": "choice",
+        "score": 5,
+        "difficulty": 2,
+        "knowledge_point": "加法运算律在分数中的应用",
+        "question": "下面的等式成立的是：",
+        "options": [
+          "\\frac{1}{2} + \\frac{1}{3} = \\frac{2}{5}",
+          "\\frac{5}{6} - \\frac{1}{2} = \\frac{1}{3}",
+          "\\frac{4}{5} - \\frac{1}{5} = \\frac{3}{10}",
+          "1 - \\frac{1}{2} = \\frac{1}{4}"
+        ],
+        "answer": "\\frac{5}{6} - \\frac{1}{2} = \\frac{1}{3}",
+        "explanation": "$\\frac{5}{6} - \\frac{3}{6} = \\frac{2}{6} = \\frac{1}{3}$。其他选项计算均有误。"
+      },
+      {
+        "id": 18,
+        "type": "choice",
+        "score": 5,
+        "difficulty": 1,
+        "knowledge_point": "异分母分数加、减法",
+        "question": "将 $\\frac{1}{2}$ 和 $\\frac{2}{5}$ 通分，结果正确的是：",
+        "options": [
+          "\\frac{5}{10} 和 \\frac{4}{10}",
+          "\\frac{1}{10} 和 \\frac{2}{10}",
+          "\\frac{2}{5} 和 \\frac{2}{5}",
+          "\\frac{5}{7} 和 \\frac{4}{7}"
+        ],
+        "answer": "\\frac{5}{10} 和 \\frac{4}{10}",
+        "explanation": "$\\frac{1\\times5}{2\\times5}=\\frac{5}{10}$，$\\frac{2\\times2}{5\\times2}=\\frac{4}{10}$。"
+      },
+      {
+        "id": 19,
+        "type": "fill_blank",
+        "score": 5,
+        "difficulty": 1,
+        "knowledge_point": "同分母分数加、减法",
+        "question": "一个蛋糕平均分成 8 块，小明吃了 3 块，小红吃了 2 块，一共吃了这个蛋糕的几分之几？（填分数分子，分母已知为 8）分子是 ___。",
+        "options": [],
+        "answer": "5",
+        "explanation": "列式：$\\frac{3}{8} + \\frac{2}{8} = \\frac{5}{8}$。分子是 5。$5 - 2 = 3$ ✓。"
+      },
+      {
+        "id": 20,
+        "type": "fill_blank",
+        "score": 5,
+        "difficulty": 2,
+        "knowledge_point": "异分母分数加、减法",
+        "question": "小明身高 $\\frac{3}{2}$ 米，弟弟比他矮 $\\frac{1}{5}$ 米。弟弟身高多少？（结果化成分母为10的分数，填分子）计算结果的分子是 ___。",
+        "options": [],
+        "answer": "13",
+        "explanation": "$\\frac{3}{2} - \\frac{1}{5} = \\frac{15}{10} - \\frac{2}{10} = \\frac{13}{10}$。分子是 13。验算：$13/10 + 2/10 = 15/10 = 3/2$ ✓。"
+      },
+      {
+        "id": 21,
+        "type": "fill_blank",
+        "score": 5,
+        "difficulty": 3,
+        "knowledge_point": "分数加减混合运算",
+        "question": "修路队要修一条 10 千米的路，第一天修了 $\\frac{7}{2}$ 千米，第二天修了 $\\frac{5}{2}$ 千米，还剩 ___ 千米没有修。",
+        "options": [],
+        "answer": "4",
+        "explanation": "列式：$10 - (\\frac{7}{2} + \\frac{5}{2}) = 10 - \\frac{12}{2} = 10 - 6 = 4$（千米）。验算：$4 + 3.5 + 2.5 = 10$ ✓。"
+      },
+      {
+        "id": 22,
+        "type": "calculation",
+        "score": 5,
+        "difficulty": 2,
+        "knowledge_point": "同分母分数加、减法",
+        "question": "计算：$20 - \\frac{24}{8} = ?$",
+        "options": [],
+        "answer": "17",
+        "explanation": "$20 - \\frac{24}{8} = 20 - 3 = 17$。验算：$17 + 3 = 20$ ✓。"
+      },
+      {
+        "id": 23,
+        "type": "calculation",
+        "score": 5,
+        "difficulty": 3,
+        "knowledge_point": "分数加减混合运算",
+        "question": "计算：$(2 - \\frac{1}{2}) - (1 - \\frac{1}{2}) = ?$",
+        "options": [],
+        "answer": "1",
+        "explanation": "原式 $= 1.5 - 0.5 = 1$。或利用去括号性质：$2 - \\frac{1}{2} - 1 + \\frac{1}{2} = 2 - 1 = 1$。验算：$1.5-0.5=1$ ✓。"
+      }
+    ]
+  },
+  "knowledge_summary": [
+    {
+      "point": "同分母分数加、减法",
+      "core_concept": "同分母分数相加减，因为它们的计数单位（分数单位）相同，所以可以直接进行计算。只要把分子相加减，作为结果的分子，而分母保持不变。计算结果如果不是最简分数，通常需要约分成最简分数。",
+      "key_formula": "$\\frac{a}{c} \\pm \\frac{b}{c} = \\frac{a \\pm b}{c}$ ($c \\neq 0$)",
+      "common_mistakes": [
+        "计算时将分子相加的同时也把分母相加，如 $\\frac{1}{4} + \\frac{1}{4} = \\frac{2}{8}$。",
+        "计算结果忘记约分，没有化成最简分数。"
+      ],
+      "tips": "牢记“分母不变，分子加减”，计算完后一定要看一看能不能约分。"
+    },
+    {
+      "point": "异分母分数加、减法",
+      "core_concept": "异分母分数的分母不同，意味着它们的分数单位不同。就像“3个苹果”和“2个梨”不能直接说成“5个苹果”一样，必须先通过通分，把它们转化成相同分母（即相同分数单位）的分数，然后再按照同分母分数的规则计算。",
+      "key_formula": "$\\frac{a}{b} \\pm \\frac{c}{d} = \\frac{ad \\pm bc}{bd}$",
+      "common_mistakes": [
+        "不通分直接把分子加分子，分母加分母。",
+        "通分时只把分母扩大倍数，分子忘记对应扩大倍数。"
+      ],
+      "tips": "找公分母时，通常找分母们的最小公倍数，这样计算量最小。"
+    },
+    {
+      "common_mistakes": [
+        "没有括号时，加减同级运算要从左到右计算，不能擅自改变运算顺序。",
+        "异分母分数相加减，要先通分；通分时分子和分母必须同时乘相同的数。",
+        "计算后检查结果能否约分，并根据题意核对数量和单位。"
+      ],
+      "core_concept": "分数加减混合运算的顺序与整数加减混合运算相同：没有括号时，从左到右依次计算；有括号时，先算括号里面。遇到异分母分数，先通分成同分母分数再计算。例如，计算1/2+1/3-1/4，先通分为6/12+4/12-3/12，再从左到右计算，结果为7/12。",
+      "key_formula": "无括号时，同级加减从左到右计算；有括号时先算括号内。异分母分数加减，先通分成同分母分数再计算。",
+      "point": "分数加减混合运算",
+      "tips": "先看有没有括号，再看分母是否相同；需要时先通分。按运算顺序逐步计算，结果能约分时要约分，最后根据题意检查单位和数量。"
+    },
+    {
+      "common_mistakes": [
+        "把加法交换律误用于减法，认为交换被减数和减数后差不变。",
+        "改变加数顺序或结合方式时，漏掉或重复加数；重组前后必须保留同一组加数。",
+        "认为同分母分数相加总能凑成1；只有分子之和等于分母时，和才是1。"
+      ],
+      "core_concept": "分数加法也适用交换律和结合律：交换加数的位置，或改变加数的结合方式，和不变。观察分数的分母与分子，可以把便于计算的加数放在一起。例如，3/10+2/7+7/10可重组为(3/10+7/10)+2/7，先算出1。运算律适用于加法，不能据此交换减法中的被减数和减数。",
+      "key_formula": "加法交换律：a+b=b+a；加法结合律：(a+b)+c=a+(b+c)。同分母分数相加时分母不变、分子相加；分子之和等于分母时，和为1。",
+      "point": "加法运算律在分数中的应用",
+      "tips": "先看分母，找出适合先算的加数；再用交换律调整加数顺序、用结合律调整结合方式；最后计算并核对原有加数一个不少、一个不多。判断等式时还要确认用的是加法还是减法。"
+    }
+  ]
+}

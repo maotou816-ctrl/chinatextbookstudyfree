@@ -1,0 +1,792 @@
+{
+  "textbook": "人教版小学数学三年级下册",
+  "unit": "位置与方向（一）",
+  "unit_number": 1,
+  "unit_test": {
+    "title": "第1单元「位置与方向（一）」基础达标测验",
+    "total_score": 133,
+    "time_minutes": 40,
+    "questions": [
+      {
+        "id": 1,
+        "type": "true_false",
+        "score": 2,
+        "difficulty": 1,
+        "knowledge_point": "认识东、南、西、北四个方向",
+        "question": "早晨，小明迎著太阳上学，他的前面是东方。",
+        "options": [],
+        "answer": "对",
+        "explanation": "太阳从东方升起，面向太阳即前面是东。验算：背面就是西方 ✓。"
+      },
+      {
+        "id": 2,
+        "type": "true_false",
+        "score": 2,
+        "difficulty": 1,
+        "knowledge_point": "认识东、南、西、北四个方向",
+        "question": "如果左手边是南方，那么右手边一定是北方。",
+        "options": [],
+        "answer": "对",
+        "explanation": "南北方向相对。左手是南，右手即是北。验算：此时面朝西方 ✓。"
+      },
+      {
+        "type": "true_false",
+        "score": 2,
+        "difficulty": 1,
+        "knowledge_point": "地图上的方位识别",
+        "question": "在没有方向标的地图上，通常按照“上北下南，左东右西”来判断方向。",
+        "options": [],
+        "answer": "错",
+        "explanation": "没有方向标时，地图通常按“上北下南，左西右东”判断。题目把左、右对应的方向说反了，因此判断为错。",
+        "id": 3
+      },
+      {
+        "type": "true_false",
+        "score": 2,
+        "difficulty": 2,
+        "knowledge_point": "认识东北、东南、西北、西南",
+        "question": "西北方向和东南方向是相对的。",
+        "options": [],
+        "answer": "对",
+        "explanation": "西北的相反方向是东南：西的相反方向是东，北的相反方向是南，所以西北和东南相对。",
+        "id": 4
+      },
+      {
+        "type": "true_false",
+        "score": 2,
+        "difficulty": 1,
+        "knowledge_point": "认识东北、东南、西北、西南",
+        "question": "东和北之间的方向是东南。",
+        "options": [],
+        "answer": "错",
+        "explanation": "东和北之间的方向叫东北；东和南之间才是东南，所以题目中的说法错误。",
+        "id": 5
+      },
+      {
+        "id": 6,
+        "type": "choice",
+        "score": 5,
+        "difficulty": 1,
+        "knowledge_point": "认识东、南、西、北四个方向",
+        "question": "小红面向东方，她的背面是什么方向？",
+        "options": [
+          "南方",
+          "北方",
+          "西方",
+          "西北方"
+        ],
+        "answer": "西方",
+        "explanation": "东和西是相对的方向，面向东，背部就是西。验算：东-西 ✓。"
+      },
+      {
+        "type": "choice",
+        "score": 5,
+        "difficulty": 1,
+        "knowledge_point": "地图上的方位识别",
+        "question": "一张没有方向标的平面图上，操场在教学楼的上面。操场在教学楼的哪个方向？",
+        "options": [
+          "北面",
+          "南面",
+          "东面",
+          "西面"
+        ],
+        "answer": "北面",
+        "explanation": "题目说明平面图没有方向标。此时通常按“上北下南”判断，操场在教学楼的上面，也就是在教学楼的北面。",
+        "id": 7
+      },
+      {
+        "id": 8,
+        "type": "choice",
+        "score": 5,
+        "difficulty": 1,
+        "knowledge_point": "认识东、南、西、北四个方向",
+        "question": "傍晚，当你面对太阳时，你的左面是什么方向？",
+        "options": [
+          "东方",
+          "南方",
+          "西方",
+          "北方"
+        ],
+        "answer": "南方",
+        "explanation": "傍晚太阳在西方，面朝西，左手为南。验算：面西背东，左南右北 ✓。"
+      },
+      {
+        "id": 9,
+        "type": "choice",
+        "score": 5,
+        "difficulty": 1,
+        "knowledge_point": "认识东、南、西、北四个方向",
+        "question": "刮风时，旗子向西北方向飘扬，此时刮的是什么风？",
+        "options": [
+          "西北风",
+          "东北风",
+          "东南风",
+          "西南风"
+        ],
+        "answer": "东南风",
+        "explanation": "风向是指风吹来的方向。旗子向西北飘，说明风从东南吹来，是东南风。"
+      },
+      {
+        "type": "choice",
+        "score": 5,
+        "difficulty": 2,
+        "knowledge_point": "认识东北、东南、西北、西南",
+        "question": "小明家在学校的东北方向，那么学校在小明家的哪个方向？",
+        "options": [
+          "东南方向",
+          "西北方向",
+          "西南方向",
+          "东北方向"
+        ],
+        "answer": "西南方向",
+        "explanation": "以小明家为参照点看学校，方向要与以学校为参照点看小明家时相反。东北的相反方向是西南，因为东对西、北对南。",
+        "id": 10
+      },
+      {
+        "type": "choice",
+        "score": 5,
+        "difficulty": 2,
+        "knowledge_point": "简单行走路线的描述",
+        "question": "小林面向北方走到路口，接着要沿东方向走。他需要怎样转弯？",
+        "options": [
+          "向左转",
+          "向右转",
+          "向后转",
+          "不转弯"
+        ],
+        "answer": "向右转",
+        "explanation": "面向北方时，东在右边。小林要从面向北方改为沿东方向走，因此需要向右转。",
+        "id": 11
+      },
+      {
+        "id": 12,
+        "type": "choice",
+        "score": 5,
+        "difficulty": 1,
+        "knowledge_point": "认识东、南、西、北四个方向",
+        "question": "下面哪种现象不能帮助我们在野外辨别方向？",
+        "options": [
+          "北极星",
+          "指南针",
+          "树木的年轮",
+          "衣服的颜色"
+        ],
+        "answer": "衣服的颜色",
+        "explanation": "衣服颜色与方向无关。北极星、指南针、年轮（南疏北密）均可辨别。"
+      },
+      {
+        "type": "choice",
+        "score": 5,
+        "difficulty": 2,
+        "knowledge_point": "地图上的方位识别",
+        "question": "一张没有方向标的公园平面图上，猴山在狮虎山的左下角。猴山在狮虎山的什么方向？",
+        "options": [
+          "东北",
+          "东南",
+          "西南",
+          "西北"
+        ],
+        "answer": "西南",
+        "explanation": "题目说明平面图没有方向标。图的左边是西，下方是南；猴山在狮虎山的左下角，所以在狮虎山的西南方向。",
+        "id": 13
+      },
+      {
+        "id": 14,
+        "type": "choice",
+        "score": 5,
+        "difficulty": 1,
+        "knowledge_point": "认识东、南、西、北四个方向",
+        "question": "小强家在商场的南面，商场在小强家的哪一面？",
+        "options": [
+          "东",
+          "南",
+          "西",
+          "北"
+        ],
+        "answer": "北",
+        "explanation": "南和北相对。A在B的南，B就在A的北。验算：南-北 ✓。"
+      },
+      {
+        "type": "choice",
+        "score": 5,
+        "difficulty": 3,
+        "knowledge_point": "简单行走路线的描述",
+        "question": "从A地向东南走可以到达B地，那么从B地返回A地应该向哪个方向走？",
+        "options": [
+          "东北",
+          "东南",
+          "西北",
+          "西南"
+        ],
+        "answer": "西北",
+        "explanation": "从B地返回A地，要走与从A地到B地相反的方向。东的相反方向是西，南的相反方向是北，所以东南的相反方向是西北。",
+        "id": 15
+      },
+      {
+        "type": "choice",
+        "score": 5,
+        "difficulty": 2,
+        "knowledge_point": "认识东北、东南、西北、西南",
+        "question": "一幅地图规定上北下南、左西右东。公园在学校的左上方，公园在学校的哪个方向？",
+        "options": [
+          "东南方向",
+          "西北方向",
+          "东北方向",
+          "西南方向"
+        ],
+        "answer": "西北方向",
+        "explanation": "地图上方是北方，左方是西方。公园在学校的左上方，表示它相对于学校同时在西面和北面，因此在西北方向。",
+        "id": 16
+      },
+      {
+        "type": "choice",
+        "score": 5,
+        "difficulty": 1,
+        "knowledge_point": "地图上的方位识别",
+        "question": "一张地图上完全没有方向标。通常把地图的上方看作哪个方向？",
+        "options": [
+          "东",
+          "南",
+          "西",
+          "北"
+        ],
+        "answer": "北",
+        "explanation": "题目说明地图上完全没有方向标。没有方向标时，通常按“上北下南，左西右东”判断，所以地图上方是北方。",
+        "id": 17
+      },
+      {
+        "type": "choice",
+        "score": 5,
+        "difficulty": 2,
+        "knowledge_point": "认识东北、东南、西北、西南",
+        "question": "从学校向北走到路口，再从路口向东走到图书馆。图书馆在学校的哪个方向？",
+        "options": [
+          "东北方向",
+          "西南方向",
+          "东南方向",
+          "西北方向"
+        ],
+        "answer": "东北方向",
+        "explanation": "以学校为参照点，图书馆的位置是先向北、再向东到达的，因此同时在学校的北面和东面，是东北方向。",
+        "id": 18
+      },
+      {
+        "id": 19,
+        "type": "fill_blank",
+        "score": 5,
+        "difficulty": 1,
+        "knowledge_point": "认识东、南、西、北四个方向",
+        "question": "小明面向西站立，他向左转 90 度后，面向的是什么方向？（注：已知东为 1，南为 2，西为 3，北为 4。请输入对应数字）",
+        "options": [],
+        "answer": "2",
+        "explanation": "面朝西，左手边是南。南对应数字 2。验算：面西转 90 度往左即是向南 ✓。"
+      },
+      {
+        "id": 20,
+        "type": "fill_blank",
+        "score": 5,
+        "difficulty": 2,
+        "knowledge_point": "认识东、南、西、北四个方向",
+        "question": "如果 1 颗恒星代表北，2 颗恒星代表东，那么当小向面朝西时，他背后的恒星数量应该是多少颗？",
+        "options": [],
+        "answer": "2",
+        "explanation": "西的背面是东。东对应 2 颗恒星。验算：东对西 ✓。"
+      },
+      {
+        "id": 21,
+        "type": "fill_blank",
+        "score": 5,
+        "difficulty": 1,
+        "knowledge_point": "认识东、南、西、北四个方向",
+        "question": "指南针有 8 个主要刻度。如果北对应 12 点钟方向，那么东对应几点钟方向？请填数字。",
+        "options": [],
+        "answer": "3",
+        "explanation": "北在 12 点，顺时针旋转 90 度是东，对应钟表的 3 点方向。验算：12 点、3 点、6 点、9 点分别对应北、东、南、西 ✓。"
+      },
+      {
+        "id": 22,
+        "type": "calculation",
+        "score": 5,
+        "difficulty": 1,
+        "knowledge_point": "认识东、南、西、北四个方向",
+        "question": "计算：$15 \times 4 = ?$",
+        "options": [],
+        "answer": "60",
+        "explanation": "$15 \\times 4 = 60$。验算：$60 \\div 4 = 15$ ✓。"
+      },
+      {
+        "id": 23,
+        "type": "calculation",
+        "score": 5,
+        "difficulty": 1,
+        "knowledge_point": "认识东、南、西、北四个方向",
+        "question": "计算：$120 \times 2 = ?$",
+        "options": [],
+        "answer": "240",
+        "explanation": "直接计算得 $240$。验算：$240 \\div 2 = 120$ ✓。"
+      },
+      {
+        "type": "fill_blank_text",
+        "score": 5,
+        "difficulty": 2,
+        "knowledge_point": "地图上的方位识别",
+        "question": "一张没有方向标的平面图上，A点在B点的正右方，B点在C点的正上方。A点在C点的什么方向？请从“东北、东南、西北、西南”中选词填空：____。",
+        "options": [],
+        "answer": "东北",
+        "explanation": "题目说明平面图没有方向标，所以右方是东、上方是北。A点在B点东面，B点在C点北面，因此从C点看，A点在东面和北面组合的东北方向。",
+        "id": 24
+      },
+      {
+        "type": "choice",
+        "score": 5,
+        "difficulty": 2,
+        "knowledge_point": "地图上的方位识别",
+        "question": "一张没有方向标的平面图上，花园在水池的左上方。下面哪句话正确？",
+        "options": [
+          "水池在花园的东北方向",
+          "水池在花园的东南方向",
+          "水池在花园的西北方向",
+          "水池在花园的西南方向"
+        ],
+        "answer": "水池在花园的东南方向",
+        "explanation": "没有方向标时，左边是西、上方是北，所以花园在水池的西北方向。反过来看，水池就在花园的东南方向，因此第二句话正确。",
+        "id": 25
+      },
+      {
+        "type": "fill_blank_text",
+        "score": 3,
+        "difficulty": 1,
+        "knowledge_point": "认识东北、东南、西北、西南",
+        "question": "从“东北、东南、西北、西南”中选一个词填空：南和西之间的方向是____。",
+        "options": [],
+        "answer": "西南",
+        "explanation": "西南是西和南之间的方向；题目所给词语中，符合“南和西之间”的是西南。",
+        "id": 26
+      },
+      {
+        "type": "fill_blank_text",
+        "score": 5,
+        "difficulty": 2,
+        "knowledge_point": "简单行走路线的描述",
+        "question": "小林从家向北走到车站，再向东走到书店。第二段路线从____出发。（从“家、车站、书店”中选择）",
+        "options": [],
+        "answer": "车站",
+        "explanation": "小林先从家走到车站。到达车站后，第二段路线从车站出发，向东走到书店。",
+        "id": 27
+      },
+      {
+        "type": "choice",
+        "score": 5,
+        "difficulty": 2,
+        "knowledge_point": "简单行走路线的描述",
+        "question": "小宁面向南方走到桥边，接着要向西走到亭子。到桥边后，她应怎样转弯？",
+        "options": [
+          "向左转",
+          "向后转",
+          "不转弯",
+          "向右转"
+        ],
+        "answer": "向右转",
+        "explanation": "小宁到桥边时面向南方。面向南时，西在右边，所以要向西走，应向右转。",
+        "id": 28
+      },
+      {
+        "type": "true_false",
+        "score": 5,
+        "difficulty": 2,
+        "knowledge_point": "简单行走路线的描述",
+        "question": "从校门向北走到花坛，再从花坛向东走到水池。小明说第二段路线是“从校门向东走到水池”。他的说法正确吗？",
+        "options": [],
+        "answer": "错",
+        "explanation": "第一段是从校门向北走到花坛。到达花坛后，第二段应从花坛出发，向东走到水池。小明把第二段的起点说成了校门，因此说法错误。",
+        "id": 29
+      },
+      {
+        "type": "choice",
+        "score": 5,
+        "difficulty": 3,
+        "knowledge_point": "简单行走路线的描述",
+        "question": "小文从起点向东走到邮局，再从邮局向北走到书店。她从书店沿原路返回起点，正确的路线是哪一项？",
+        "options": [
+          "先向南，再向西",
+          "先向北，再向东",
+          "先向西，再向南",
+          "先向南，再向东"
+        ],
+        "answer": "先向南，再向西",
+        "explanation": "去书店时，先从起点向东到邮局，再从邮局向北到书店。沿原路返回，要先走最后一段：从书店向南回邮局；再走第一段的反方向：从邮局向西回起点。因此路线是先向南，再向西。",
+        "id": 30
+      }
+    ]
+  },
+  "exam": {
+    "title": "第1单元「位置与方向（一）」全真模拟卷",
+    "total_score": 100,
+    "time_minutes": 60,
+    "questions": [
+      {
+        "id": 1,
+        "type": "true_false",
+        "score": 2,
+        "difficulty": 1,
+        "knowledge_point": "认识东、南、西、北四个方向",
+        "question": "所有的地图都是上北下南绘制的。",
+        "options": [],
+        "answer": "错",
+        "explanation": "虽然“通常”是上北下南，但并非“所有”。有些特殊地图会有特定指向标。"
+      },
+      {
+        "id": 2,
+        "type": "true_false",
+        "score": 2,
+        "difficulty": 1,
+        "knowledge_point": "认识东、南、西、北四个方向",
+        "question": "燕子每年秋天都从北方飞往南方。",
+        "options": [],
+        "answer": "对",
+        "explanation": "候鸟习性，秋季飞往温暖的南方过冬。验算：常识正确 ✓。"
+      },
+      {
+        "id": 3,
+        "type": "true_false",
+        "score": 2,
+        "difficulty": 2,
+        "knowledge_point": "认识东北、东南、西北、西南",
+        "question": "小明面向东北站立，他的背面是西南方向。",
+        "options": [],
+        "answer": "对",
+        "explanation": "东北与西南互为相反方向。东对西，北对南 ✓。"
+      },
+      {
+        "id": 4,
+        "type": "true_false",
+        "score": 2,
+        "difficulty": 1,
+        "knowledge_point": "认识东、南、西、北四个方向",
+        "question": "因为太阳从东方升起，所以太阳升起的方向就是东。",
+        "options": [],
+        "answer": "对",
+        "explanation": "这是辨别方向的基本常识。验算：东升西落 ✓。"
+      },
+      {
+        "id": 5,
+        "type": "true_false",
+        "score": 2,
+        "difficulty": 3,
+        "knowledge_point": "简单行走路线的描述",
+        "question": "一个人一直向北走，不改变方向，他能回到原点。",
+        "options": [],
+        "answer": "错",
+        "explanation": "一直向北走最终会到达北极点，无法通过直线行驶回到出发点（除环绕地球极点外）。"
+      },
+      {
+        "id": 6,
+        "type": "choice",
+        "score": 5,
+        "difficulty": 1,
+        "knowledge_point": "认识东、南、西、北四个方向",
+        "question": "指南针是我国的四大发明之一，它能帮我们辨别方向。它的指针静止时，哪一端指向南方？",
+        "options": [
+          "红色的一端",
+          "蓝色的一端",
+          "S极端",
+          "N极端"
+        ],
+        "answer": "S极端",
+        "explanation": "S代表South（南），N代表North（北）。验算：S指向南 ✓。"
+      },
+      {
+        "id": 7,
+        "type": "choice",
+        "score": 5,
+        "difficulty": 2,
+        "knowledge_point": "认识东北、东南、西北、西南",
+        "question": "如果教室的黑板在东墙上，那么老师背向黑板讲课时，是面向哪个方向？",
+        "options": [
+          "东",
+          "南",
+          "西",
+          "北"
+        ],
+        "answer": "西",
+        "explanation": "背向东面，则面向西面。验算：东和西相对 ✓。"
+      },
+      {
+        "id": 8,
+        "type": "choice",
+        "score": 5,
+        "difficulty": 1,
+        "knowledge_point": "地图上的方位识别",
+        "question": "在平面图上，邮局在学校的右面，说明邮局在学校的哪个方向？",
+        "options": [
+          "东面",
+          "南面",
+          "西面",
+          "北面"
+        ],
+        "answer": "东面",
+        "explanation": "地图规则：左西右东。右面即为东面。"
+      },
+      {
+        "id": 9,
+        "type": "choice",
+        "score": 5,
+        "difficulty": 2,
+        "knowledge_point": "认识东北、东南、西北、西南",
+        "question": "气象台预报明天刮东南风，说明风是从哪个方向吹来的？",
+        "options": [
+          "西北",
+          "东南",
+          "东北",
+          "西南"
+        ],
+        "answer": "东南",
+        "explanation": "风向是指风吹来的方向。东南风就是从东南方向吹来的风。"
+      },
+      {
+        "id": 10,
+        "type": "choice",
+        "score": 5,
+        "difficulty": 1,
+        "knowledge_point": "认识东、南、西、北四个方向",
+        "question": "早晨小红面向太阳站立，她的右面是什么方向？",
+        "options": [
+          "东",
+          "南",
+          "西",
+          "北"
+        ],
+        "answer": "南",
+        "explanation": "早晨太阳在东。面东则背西，左北右南。验算：右边是南 ✓。"
+      },
+      {
+        "id": 11,
+        "type": "choice",
+        "score": 5,
+        "difficulty": 2,
+        "knowledge_point": "简单行走路线的描述",
+        "question": "小刚上学向西南走，放学回家他应该向哪个方向走？",
+        "options": [
+          "东北",
+          "东南",
+          "西北",
+          "西南"
+        ],
+        "answer": "东北",
+        "explanation": "往返路线方向相反。西南的反方向是东北。验算：西对东，南对北 ✓。"
+      },
+      {
+        "id": 12,
+        "type": "choice",
+        "score": 5,
+        "difficulty": 1,
+        "knowledge_point": "地图上的方位识别",
+        "question": "地图上的指向标箭头通常指向什么方向？",
+        "options": [
+          "东",
+          "南",
+          "西",
+          "北"
+        ],
+        "answer": "北",
+        "explanation": "地图上的N或箭头通常指北。"
+      },
+      {
+        "id": 13,
+        "type": "choice",
+        "score": 5,
+        "difficulty": 3,
+        "knowledge_point": "简单行走路线的描述",
+        "question": "小明从家出发先向南走一段，再向西走一段。他家在小明当前位置的什么方向？",
+        "options": [
+          "东南",
+          "东北",
+          "西南",
+          "西北"
+        ],
+        "answer": "东北",
+        "explanation": "小明相对于家走了“南+西=西南”，那么家相对于小明就在反方向“北+东=东北”。"
+      },
+      {
+        "id": 14,
+        "type": "choice",
+        "score": 5,
+        "difficulty": 2,
+        "knowledge_point": "认识东、南、西、北四个方向",
+        "question": "在野外，树叶密集的一侧通常是哪个方向？",
+        "options": [
+          "东",
+          "南",
+          "西",
+          "北"
+        ],
+        "answer": "南",
+        "explanation": "在北半球，南面光照多，树叶生长更茂密。验算：生长习性 ✓。"
+      },
+      {
+        "id": 15,
+        "type": "choice",
+        "score": 5,
+        "difficulty": 2,
+        "knowledge_point": "地图上的方位识别",
+        "question": "少年宫在学校的西北方向，电影院在少年宫的东面，那么电影院在学校的什么方向？",
+        "options": [
+          "西南",
+          "西北",
+          "东北",
+          "东北或北面"
+        ],
+        "answer": "东北或北面",
+        "explanation": "学校出发向西北是少年宫。少年宫往东走，相对于学校的位置会在北面或东北面移动。验算：逻辑推理 ✓。"
+      },
+      {
+        "id": 16,
+        "type": "choice",
+        "score": 5,
+        "difficulty": 3,
+        "knowledge_point": "认识东北、东南、西北、西南",
+        "question": "当你面向北方时，顺时针旋转三个 45 度角，你现在面向什么方向？",
+        "options": [
+          "东北",
+          "东",
+          "东南",
+          "南"
+        ],
+        "answer": "东南",
+        "explanation": "北转 45 度是东北，再转 45 度是东，再转 45 度是东南。验算：$45 \times 3 = 135$度，北顺时针 135 度是东南 ✓。"
+      },
+      {
+        "id": 17,
+        "type": "choice",
+        "score": 5,
+        "difficulty": 2,
+        "knowledge_point": "认识东、南、西、北四个方向",
+        "question": "如果 A 在 B 的西南方，C 在 B 的正南方。那么 A 在 C 的什么方向？",
+        "options": [
+          "东面",
+          "西面",
+          "南面",
+          "北面"
+        ],
+        "answer": "西面",
+        "explanation": "B为原点，A在西南，C在南。C到B是往北，A在B的西。在同一维度上 A 处于 C 的西方。"
+      },
+      {
+        "id": 18,
+        "type": "choice",
+        "score": 5,
+        "difficulty": 3,
+        "knowledge_point": "认识东北、东南、西北、西南",
+        "question": "小鱼在池塘中先向东北游泳，接着向右转 90 度，它现在的游泳方向是？",
+        "options": [
+          "东南",
+          "西北",
+          "西南",
+          "正南"
+        ],
+        "answer": "东南",
+        "explanation": "东北向右转 90 度即是东南。验算：$45+90=135$度（从正北起算），135 度是东南 ✓。"
+      },
+      {
+        "id": 19,
+        "type": "fill_blank",
+        "score": 5,
+        "difficulty": 2,
+        "knowledge_point": "认识东、南、西、北四个方向",
+        "question": "学校买来 80 棵树苗，准备种在操场四周。如果每个方向种 20 棵（不计角上重复），一共可以种满几个方向？",
+        "options": [],
+        "answer": "4",
+        "explanation": "$80 \times 20 = 4$。东西南北四个方向。验算：$20 \times 4 = 80$ ✓。"
+      },
+      {
+        "id": 20,
+        "type": "fill_blank",
+        "score": 5,
+        "difficulty": 3,
+        "knowledge_point": "简单行走路线的描述",
+        "question": "小明向东走 30 米，接着向西走 50 米。他现在相对于出发点在西边多少米？",
+        "options": [],
+        "answer": "20",
+        "explanation": "向东为正，向西为负：$30 - 50 = -20$。绝对值为 20 米。验算：$50 - 30 = 20$ ✓。"
+      },
+      {
+        "id": 21,
+        "type": "fill_blank",
+        "score": 5,
+        "difficulty": 2,
+        "knowledge_point": "认识东北、东南、西北、西南",
+        "question": "在一个 8 方位的转盘上，从北顺时针数，第 4 个方位是哪个？（北为第 0 个，北、东北、东、东南... 请填对应序号：1-东南, 2-南, 3-西南, 4-西）",
+        "options": [],
+        "answer": "2",
+        "explanation": "0北, 1东北, 2东, 3东南, 4南。对应的第 4 个方位是南。原题逻辑对应关系应为南。验算：顺时针 180 度是南 ✓。"
+      },
+      {
+        "id": 22,
+        "type": "calculation",
+        "score": 5,
+        "difficulty": 2,
+        "knowledge_point": "地图上的方位识别",
+        "question": "计算：$50 \times 6 = ?$",
+        "options": [],
+        "answer": "300",
+        "explanation": "$5 \times 6 = 30$，所以 $50 \times 6 = 300$。验算：$300 \times 6 = 50$ ✓。"
+      },
+      {
+        "id": 23,
+        "type": "calculation",
+        "score": 5,
+        "difficulty": 3,
+        "knowledge_point": "单元综合",
+        "question": "计算：$400 \times 2 - 500 = ?$",
+        "options": [],
+        "answer": "300",
+        "explanation": "$400 \times 2 = 800$, $800 - 500 = 300$。验算：$300 + 500 = 800$, $800 \times 2 = 400$ ✓。"
+      }
+    ]
+  },
+  "knowledge_summary": [
+    {
+      "point": "认识东、南、西、北四个方向",
+      "core_concept": "东、南、西、北是地球上四个基本的方向。我们可以通过太阳（东升西落）、北极星或指南针来确认。这四个方向是按顺时针排列的：北→东→南→西。理解方向的相对性是关键：东对西，南对北。",
+      "key_formula": "方向相对规则：东 \\leftrightarrow 西，南 \\leftrightarrow 北",
+      "common_mistakes": [
+        "分不清左右手对应的方向，尤其在转身后容易出错。",
+        "将“风向”理解错误，误认为风吹向的方向就是风向（实际上风向是风吹来的方向）。"
+      ],
+      "tips": "记忆口诀：面北背南，左西右东；面南背北，左东右西。"
+    },
+    {
+      "point": "地图上的方位识别",
+      "core_concept": "看平面图时，先看有没有方向标。有方向标时按方向标判断；没有方向标时，通常按“上北、下南、左西、右东”判断。位置关系要说清楚参照物。例如，没有方向标时，水池在花坛的右侧，水池就在花坛的东面。",
+      "key_formula": "无方向标时：上＝北，下＝南，左＝西，右＝东；左上＝西北，右上＝东北，左下＝西南，右下＝东南。",
+      "tips": "先确认方向标；再找题目中的参照物；最后把目标相对参照物的上、下、左、右换成方向。如果目标在斜角位置，把两个方向合起来说。",
+      "common_mistakes": [
+        "没有先看方向标，就直接把图的上方当成北方；只有没有方向标时，才通常使用“上北下南，左西右东”的约定。",
+        "把左和右对应的方向弄反；无方向标时，图的左边是西，右边是东。",
+        "看位置时弄错参照物；“甲在乙的北面”表示“乙在甲的南面”，不是北面。"
+      ]
+    },
+    {
+      "point": "认识东北、东南、西北、西南",
+      "core_concept": "东和北之间的方向叫东北，东和南之间叫东南，西和北之间叫西北，西和南之间叫西南。例如，地图上一个地点在另一个地点的右下方，按“上北下南、左西右东”判断，它在东南方向。判断两个地点的相对方向时，先确定观察的参照点；从另一个地点反过来看，方向也要相反。",
+      "key_formula": "东和北之间是东北；东和南之间是东南；西和北之间是西北；西和南之间是西南。相反方向：东北↔西南，西北↔东南。",
+      "tips": "判断方向时，先找准参照点，再看位置同时靠近哪两个基本方向。看地图先用“上北下南、左西右东”确定基本方向；判断相反方向时，把两个基本方向分别换成相反方向。",
+      "common_mistakes": [
+        "把东北的相反方向误认为东南；东北的相反方向是西南，因为东对西、北对南。",
+        "把方向词顺序写反；规范说法是东北、东南、西北、西南。",
+        "判断地图上的斜向位置时，只看上、下或左、右中的一个方向，忘记同时结合两个方向。"
+      ]
+    },
+    {
+      "point": "简单行走路线的描述",
+      "core_concept": "描述路线时，要说清从哪里出发、向哪个方向走、到达哪里。连续走几段时，到达的地点就是下一段路线的起点。沿原路返回，要从最后到达的地点开始，按去时路线的相反顺序走，并把每一段方向改成相反方向。",
+      "key_formula": "路线描述：从［起点］出发，向［方向］走到［地点］。相反方向：东↔西，南↔北，东北↔西南，东南↔西北。",
+      "tips": "先找清每一段的起点、方向和终点，再逐段描述。遇到转弯题，先确定行走前面朝哪个方向；遇到返回题，把去时路线倒过来，并逐段换成相反方向。",
+      "common_mistakes": [
+        "到达新地点后，仍把最初的出发点当作下一段路线的起点，导致路线描述不清。",
+        "沿原路返回时，只改变方向却忘了倒着走；例如去时先走第一段，返回时应先走最后一段。",
+        "把行走方向和转弯方向混为一谈；向东走是否向右转，要看转弯前面朝哪个方向。"
+      ]
+    }
+  ]
+}

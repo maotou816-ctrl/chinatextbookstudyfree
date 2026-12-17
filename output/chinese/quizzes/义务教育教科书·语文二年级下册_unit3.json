@@ -1,0 +1,789 @@
+{
+  "textbook": "统编版小学语文二年级下册",
+  "unit": "第三单元：传统文化与识字",
+  "unit_number": 3,
+  "unit_test": {
+    "title": "第三单元：传统文化基础过关测验",
+    "total_score": 118,
+    "time_minutes": 40,
+    "questions": [
+      {
+        "id": 1,
+        "type": "true_false",
+        "score": 2,
+        "difficulty": 1,
+        "knowledge_point": "中国地理版图与民族概念识记",
+        "question": "黄河和长江都是我们国家的“母亲河”。",
+        "options": [],
+        "answer": "对",
+        "explanation": "《神州谣》中提到了黄河奔、长江涌，它们是中华民族的象征。"
+      },
+      {
+        "id": 2,
+        "type": "true_false",
+        "score": 2,
+        "difficulty": 1,
+        "knowledge_point": "中国地理版图与民族概念识记",
+        "question": "我国一共有65个民族，大家共同生活在一起。",
+        "options": [],
+        "answer": "错",
+        "explanation": "我国一共有56个民族，统称为中华民族。"
+      },
+      {
+        "answer": "对",
+        "difficulty": 1,
+        "explanation": "“赚”字含有“贝”字旁；古时候贝壳曾作货币，所以“赚”可能与钱财有关。题目说的是可能有关，判断为对。",
+        "knowledge_point": "“贝”字旁与汉字造字意图",
+        "options": [],
+        "question": "“赚”字的偏旁是“贝”，说明这个字的意思可能和钱财有关。",
+        "score": 2,
+        "type": "true_false",
+        "id": 3
+      },
+      {
+        "id": 4,
+        "type": "true_false",
+        "score": 2,
+        "difficulty": 1,
+        "knowledge_point": "传统节日习俗与时间排序",
+        "question": "重阳节是在农历九月初九，有登高看菊的习俗。",
+        "options": [],
+        "answer": "对",
+        "explanation": "《传统节日》文中明确交代了重阳节的时间和登高习俗。"
+      },
+      {
+        "answer": "错",
+        "difficulty": 1,
+        "explanation": "答案是“错”。蒸馒头主要靠水蒸气加热，炸油条通常是在热油中加热，两种制作方法不同。",
+        "knowledge_point": "烹饪动作动词的分类与应用",
+        "options": [],
+        "question": "“蒸”馒头和“炸”油条所使用的烹饪方法是一样的。",
+        "score": 2,
+        "type": "true_false",
+        "id": 5
+      },
+      {
+        "id": 6,
+        "type": "choice",
+        "score": 5,
+        "difficulty": 1,
+        "knowledge_point": "中国地理版图与民族概念识记",
+        "question": "《神州谣》中形容台湾岛和大陆关系紧密的词语是：",
+        "options": [
+          "隔海峡",
+          "一家人",
+          "长又长",
+          "情谊深"
+        ],
+        "answer": "一家人",
+        "explanation": "全文传达了台湾同胞和大陆同胞是一家人的民族情感。"
+      },
+      {
+        "answer": "财、赚、赔",
+        "difficulty": 1,
+        "explanation": "“财、赚、赔”这三个字都含有“贝”字旁。其他各组的字分别含有“饣”“足”或“冫”等偏旁，不是全部带“贝”字旁。",
+        "knowledge_point": "“贝”字旁与汉字造字意图",
+        "options": [
+          "财、赚、赔",
+          "饭、饮、饱",
+          "跑、跳、踢",
+          "冷、冰、冻"
+        ],
+        "question": "下列哪组汉字全部带有“贝”字旁？",
+        "score": 5,
+        "type": "choice",
+        "id": 7
+      },
+      {
+        "id": 8,
+        "type": "choice",
+        "score": 5,
+        "difficulty": 2,
+        "knowledge_point": "传统节日习俗与时间排序",
+        "question": "如果你想看赛龙舟，你应该在哪个节日去？",
+        "options": [
+          "春节",
+          "清明节",
+          "端午节",
+          "中秋节"
+        ],
+        "answer": "端午节",
+        "explanation": "赛龙舟、吃粽子是端午节的传统习俗。"
+      },
+      {
+        "answer": "拌",
+        "difficulty": 1,
+        "explanation": "答案是“拌”。凉拌菜主要是把食材和调料混合，不需要用水或热油加热。",
+        "knowledge_point": "烹饪动作动词的分类与应用",
+        "options": [
+          "煮",
+          "拌",
+          "烤",
+          "炸"
+        ],
+        "question": "制作凉拌菜时，把蔬菜和调料混合，主要用到哪个动作？",
+        "score": 5,
+        "type": "choice",
+        "id": 9
+      },
+      {
+        "id": 10,
+        "type": "choice",
+        "score": 5,
+        "difficulty": 2,
+        "knowledge_point": "中国地理版图与民族概念识记",
+        "question": "阅读：神州大地，山川壮美。黄河奔，长江涌，长城长，珠峰耸。文中“耸”的意思是：",
+        "options": [
+          "害怕",
+          "发抖",
+          "高厚地向上直立",
+          "左右摇晃"
+        ],
+        "answer": "高厚地向上直立",
+        "explanation": "形容山峰高峻挺拔。"
+      },
+      {
+        "id": 11,
+        "type": "choice",
+        "score": 5,
+        "difficulty": 2,
+        "knowledge_point": "传统节日习俗与时间排序",
+        "question": "中秋节的月亮圆又圆，这一天家家户户要：",
+        "options": [
+          "去踏青",
+          "吃月饼",
+          "贴对联",
+          "转风车"
+        ],
+        "answer": "吃月饼",
+        "explanation": "吃月饼、赏月是中秋节的标志性活动。"
+      },
+      {
+        "answer": "贝壳的形状",
+        "difficulty": 2,
+        "explanation": "“贝”最初是象形字，字形与贝壳有关。古人曾用贝壳作货币，后来“贝”也成为一些与钱财有关的字的偏旁线索。",
+        "knowledge_point": "“贝”字旁与汉字造字意图",
+        "options": [
+          "贝壳的形状",
+          "圆形的硬币",
+          "张开的嘴巴",
+          "一只小鸟"
+        ],
+        "question": "“贝”这个字最初的字形与什么有关？",
+        "score": 5,
+        "type": "choice",
+        "id": 12
+      },
+      {
+        "answer": "炒",
+        "difficulty": 2,
+        "explanation": "答案是“炒”。题目说明在锅里快速翻动食材并加热，这符合“炒”的主要动作；“炖”通常需要较长时间加热，“蒸”靠水蒸气加热，“煮”是食物在水中加热。",
+        "knowledge_point": "烹饪动作动词的分类与应用",
+        "options": [
+          "蒸",
+          "炖",
+          "炒",
+          "煮"
+        ],
+        "question": "做菜时，厨师在锅里快速翻动食材并加热。最合适的动作词是：",
+        "score": 5,
+        "type": "choice",
+        "id": 13
+      },
+      {
+        "id": 14,
+        "type": "choice",
+        "score": 5,
+        "difficulty": 3,
+        "knowledge_point": "传统节日习俗与时间排序",
+        "question": "如果你正在阅读《传统节日》，你会发现这些节日的排序规律是：",
+        "options": [
+          "按气温高低",
+          "按名字笔画数量",
+          "按农历时间的先后",
+          "按喜欢的程度"
+        ],
+        "answer": "按农历时间的先后",
+        "explanation": "课文从正月初一春节一直讲到腊月二十三。依据的是农历时间轴。"
+      },
+      {
+        "id": 15,
+        "type": "choice",
+        "score": 5,
+        "difficulty": 1,
+        "knowledge_point": "中国地理版图与民族概念识记",
+        "question": "“华夏子孙”指的是：",
+        "options": [
+          "姓华的人",
+          "住在夏朝的人",
+          "中华民族的后代",
+          "喜欢夏天的孩子"
+        ],
+        "answer": "中华民族的后代",
+        "explanation": "华夏是中国的古称，华夏子孙即中国人。"
+      },
+      {
+        "answer": "贝",
+        "difficulty": 1,
+        "explanation": "“购”表示购买，字中左边的偏旁是“贝”。古代贝壳曾作货币，所以“购”与买卖、钱财有关。",
+        "knowledge_point": "“贝”字旁与汉字造字意图",
+        "options": [],
+        "question": "用一个汉字填写：汉字“购”的偏旁是（___）。",
+        "score": 5,
+        "type": "fill_blank_text",
+        "id": 16
+      },
+      {
+        "id": 17,
+        "type": "fill_blank_text",
+        "score": 5,
+        "difficulty": 2,
+        "knowledge_point": "中国地理版图与民族概念识记",
+        "question": "《神州谣》中提到，各民族要（___），情谊深，共繁荣。",
+        "options": [],
+        "answer": "齐奋发",
+        "explanation": "考察课文原文填空：齐奋发，情谊深。"
+      },
+      {
+        "id": 18,
+        "type": "fill_blank_text",
+        "score": 5,
+        "difficulty": 2,
+        "knowledge_point": "传统节日习俗与时间排序",
+        "question": "元宵节主要的习俗是看花灯和（___）。",
+        "options": [],
+        "answer": "吃汤圆",
+        "explanation": "元宵节习俗包括看花灯、吃汤圆（或元宵）。"
+      },
+      {
+        "id": 19,
+        "type": "matching",
+        "score": 5,
+        "difficulty": 1,
+        "knowledge_point": "传统节日习俗与时间排序",
+        "question": "请将传统节日与对应的日期连线。",
+        "options": [
+          "春节",
+          "端午节",
+          "中秋节",
+          "七夕节",
+          "农历八月十五",
+          "农历正月初一",
+          "农历七月初七",
+          "农历五月初五"
+        ],
+        "answer": "A-2,B-4,C-1,D-3",
+        "explanation": "春节-初一；端午-五月初五；中秋-八月十五；七夕-七月初七。"
+      },
+      {
+        "answer": "油炸",
+        "difficulty": 2,
+        "explanation": "答案是“油炸”。薯条是在热油中加热，红薯可放在火上或烤箱里烤，馒头常用蒸的方法，黄瓜和调料混合是凉拌。",
+        "knowledge_point": "烹饪动作动词的分类与应用",
+        "options": [
+          "油炸",
+          "水蒸",
+          "凉拌",
+          "火烤"
+        ],
+        "question": "小明把切好的薯条放进热油中加热。最合适的制作方式是：",
+        "score": 5,
+        "type": "choice",
+        "id": 20
+      },
+      {
+        "id": 21,
+        "type": "matching",
+        "score": 5,
+        "difficulty": 2,
+        "knowledge_point": "中国地理版图与民族概念识记",
+        "question": "请将地理景观与文中修饰它的动词连线。",
+        "options": [
+          "黄河",
+          "长江",
+          "珠峰",
+          "岛屿",
+          "耸",
+          "奔",
+          "隔",
+          "涌"
+        ],
+        "answer": "A-2,B-4,C-1,D-3",
+        "explanation": "黄河奔，长江涌，珠峰耸，隔海峡。"
+      },
+      {
+        "id": 22,
+        "type": "word_order",
+        "score": 5,
+        "difficulty": 2,
+        "knowledge_point": "中国地理版图与民族概念识记",
+        "question": "根据课文内容排列句子：",
+        "options": [
+          "各民族",
+          "情谊深",
+          "齐奋发",
+          "中华"
+        ],
+        "answer": "中华,各民族,齐奋发,情谊深",
+        "explanation": "考察《神州谣》最后一句的逻辑顺序。"
+      },
+      {
+        "id": 23,
+        "type": "word_order",
+        "score": 5,
+        "difficulty": 2,
+        "knowledge_point": "传统节日习俗与时间排序",
+        "question": "请把传统节日的描写排成通顺的句子：",
+        "options": [
+          "大街小巷",
+          "春节到",
+          "好热闹",
+          "看社火"
+        ],
+        "answer": "春节到,看社火,大街小巷,好热闹",
+        "explanation": "原文出自《传统节日》第一节。"
+      },
+      {
+        "answer": "钅",
+        "difficulty": 2,
+        "explanation": "“钱”与钱财有关，但它的偏旁是“钅”，不是“贝”。偏旁能提供理解字义的线索，却不能据此认为所有与钱财有关的字都带“贝”字旁。",
+        "knowledge_point": "“贝”字旁与汉字造字意图",
+        "options": [],
+        "question": "用一个汉字填写：“钱”字的偏旁是（___）。",
+        "score": 3,
+        "type": "fill_blank_text",
+        "id": 24
+      },
+      {
+        "answer": "购、赚",
+        "difficulty": 2,
+        "explanation": "“购”表示购买，“赚”表示获得利润，这两个字都含有“贝”字旁，且都与买卖或钱财有关。“跳”不含“贝”字旁，也不是钱财、买卖用语。",
+        "knowledge_point": "“贝”字旁与汉字造字意图",
+        "options": [
+          "购、赚",
+          "购、跳",
+          "跳、跑",
+          "赚、跑"
+        ],
+        "question": "小林要找出含有“贝”字旁、又和钱财或买卖有关的两个字。下列哪一组符合要求？",
+        "score": 5,
+        "type": "choice",
+        "id": 25
+      },
+      {
+        "answer": "水蒸气",
+        "difficulty": 2,
+        "explanation": "答案是“水蒸气”。蒸食物主要靠水蒸气加热；食物不需要放在水里煮，也不是放进热油中炸。",
+        "knowledge_point": "烹饪动作动词的分类与应用",
+        "options": [],
+        "question": "食物放在蒸笼里，靠水产生的热气加热。请用2个字填空：蒸食物主要靠（　　）加热。",
+        "score": 5,
+        "type": "fill_blank_text",
+        "id": 26
+      },
+      {
+        "answer": "煮",
+        "difficulty": 2,
+        "explanation": "答案是“煮”。题目说明食材浸在水中加热，所以用“煮”最合适；隔着蒸笼靠水蒸气加热通常叫“蒸”，用热油加热则是“炸”或“煎”等做法。",
+        "knowledge_point": "烹饪动作动词的分类与应用",
+        "options": [],
+        "question": "食材浸在锅里的水中，加热到熟。请用1个字填空：这种做法叫（　）。",
+        "score": 5,
+        "type": "fill_blank_text",
+        "id": 27
+      }
+    ]
+  },
+  "exam": {
+    "title": "二下第三单元识字与传统文化综合测评",
+    "total_score": 100,
+    "time_minutes": 60,
+    "questions": [
+      {
+        "id": 1,
+        "type": "true_false",
+        "score": 2,
+        "difficulty": 1,
+        "knowledge_point": "“贝”字旁与汉字造字意图",
+        "question": "在造纸术发明前，贝壳曾被当作货币使用。",
+        "options": [],
+        "answer": "对",
+        "explanation": "课文《“贝”的故事》中提到古人把贝壳作为钱币。"
+      },
+      {
+        "id": 2,
+        "type": "true_false",
+        "score": 2,
+        "difficulty": 1,
+        "knowledge_point": "传统节日习俗与时间排序",
+        "question": "端午节是为了纪念屈原而设立的，习俗有划龙舟。",
+        "options": [],
+        "answer": "对",
+        "explanation": "常识与课文内容结合，说法正确。"
+      },
+      {
+        "id": 3,
+        "type": "true_false",
+        "score": 2,
+        "difficulty": 2,
+        "knowledge_point": "烹饪动作动词的分类与应用",
+        "question": "“炖”这种烹饪方式通常需要较长的时间。",
+        "options": [],
+        "answer": "对",
+        "explanation": "炖是指用文火长时间熬煮。"
+      },
+      {
+        "id": 4,
+        "type": "true_false",
+        "score": 2,
+        "difficulty": 1,
+        "knowledge_point": "中国地理版图与民族概念识记",
+        "question": "长江是我们国家长度第一的长河。",
+        "options": [],
+        "answer": "对",
+        "explanation": "长江是亚洲第一、中国第一长河。"
+      },
+      {
+        "id": 5,
+        "type": "true_false",
+        "score": 2,
+        "difficulty": 2,
+        "knowledge_point": "传统节日习俗与时间排序",
+        "question": "中秋节过完之后，下一个紧接着的传统节日是春节。",
+        "options": [],
+        "answer": "错",
+        "explanation": "中秋（八月十五）后还有重阳（九月初九）。"
+      },
+      {
+        "id": 6,
+        "type": "choice",
+        "score": 5,
+        "difficulty": 2,
+        "knowledge_point": "中国地理版图与民族概念识记",
+        "question": "下列哪一项不属于《神州谣》中赞美的壮丽景观？",
+        "options": [
+          "长城",
+          "黄河",
+          "泰山",
+          "珠峰"
+        ],
+        "answer": "泰山",
+        "explanation": "课文中提到了黄河、长江、长城、珠峰，未提及泰山。"
+      },
+      {
+        "id": 7,
+        "type": "choice",
+        "score": 5,
+        "difficulty": 1,
+        "knowledge_point": "“贝”字旁与汉字造字意图",
+        "question": "看到部首“火”，我能想到这个字多与火有关；看到“贝”，我能想到这个字多与（）有关。",
+        "options": [
+          "大海",
+          "钱财",
+          "甲壳动物",
+          "心情"
+        ],
+        "answer": "钱财",
+        "explanation": "根据形声字和象形字的演变，贝字旁多表示钱财。"
+      },
+      {
+        "id": 8,
+        "type": "choice",
+        "score": 5,
+        "difficulty": 2,
+        "knowledge_point": "传统节日习俗与时间排序",
+        "question": "“人团圆，吃月饼”描写的节日是：",
+        "options": [
+          "中秋节",
+          "元宵节",
+          "清明节",
+          "七夕节"
+        ],
+        "answer": "中秋节",
+        "explanation": "中秋节的特点是赏月、团圆、吃月饼。"
+      },
+      {
+        "id": 9,
+        "type": "choice",
+        "score": 5,
+        "difficulty": 1,
+        "knowledge_point": "烹饪动作动词的分类与应用",
+        "question": "妈妈在做红烧肉之前要先把肉放在水里煮，“煮”的部首是：",
+        "options": [
+          "水",
+          "灬",
+          "目",
+          "者"
+        ],
+        "answer": "灬",
+        "explanation": "“煮”的偏旁是底下的四点底，代表火。"
+      },
+      {
+        "id": 10,
+        "type": "choice",
+        "score": 5,
+        "difficulty": 2,
+        "knowledge_point": "中国地理版图与民族概念识记",
+        "question": "阅读《神州谣》片段：“各民族，情谊深，齐奋发，共繁荣。”这里体现了什么精神？",
+        "options": [
+          "民族团结",
+          "热爱劳动",
+          "诚实守信",
+          "刻苦学习"
+        ],
+        "answer": "民族团结",
+        "explanation": "情谊深、齐奋发描述了民族之间的紧密关系。"
+      },
+      {
+        "id": 11,
+        "type": "choice",
+        "score": 5,
+        "difficulty": 3,
+        "knowledge_point": "传统节日习俗与时间排序",
+        "question": "按照一年的先后顺序，在“端午节”之前的是哪个节日？",
+        "options": [
+          "中秋节",
+          "清明节",
+          "重阳节",
+          "元宵节"
+        ],
+        "answer": "清明节",
+        "explanation": "顺序：元宵-清明-端午-中秋。端午之前是清明。"
+      },
+      {
+        "id": 12,
+        "type": "choice",
+        "score": 5,
+        "difficulty": 2,
+        "knowledge_point": "“贝”字旁与汉字造字意图",
+        "question": "“赔”字在“赔本赚吆喝”中的意思最可能与什么相关？",
+        "options": [
+          "行走",
+          "货币损失",
+          "人的身体",
+          "房屋建筑"
+        ],
+        "answer": "货币损失",
+        "explanation": "带贝字旁，指金钱上的亏损。"
+      },
+      {
+        "id": 13,
+        "type": "choice",
+        "score": 5,
+        "difficulty": 1,
+        "knowledge_point": "烹饪动作动词的分类与应用",
+        "question": "下列美食中，哪一种主要是通过“炸”来制作的？",
+        "options": [
+          "烤鸭",
+          "油条",
+          "清蒸鱼",
+          "红烧肉"
+        ],
+        "answer": "油条",
+        "explanation": "油条是典型的油炸食品。"
+      },
+      {
+        "id": 14,
+        "type": "choice",
+        "score": 5,
+        "difficulty": 3,
+        "knowledge_point": "中国地理版图与民族概念识记",
+        "question": "“华夏”一词中，“华”字在这里的意思最接近：",
+        "options": [
+          "花朵",
+          "光彩",
+          "繁盛、美",
+          "姓氏"
+        ],
+        "answer": "繁盛、美",
+        "explanation": "中国古称华夏，意为衣冠之美、礼仪之大。"
+      },
+      {
+        "id": 15,
+        "type": "choice",
+        "score": 5,
+        "difficulty": 3,
+        "knowledge_point": "“贝”字旁与汉字造字意图",
+        "question": "在古代，“贫”字的意思是一个人把财物“分”了，显得少了。它的部首是：",
+        "options": [
+          "八",
+          "刀",
+          "分",
+          "贝"
+        ],
+        "answer": "贝",
+        "explanation": "“贫”是上下结构，底下的“贝”是部首，表示财物。"
+      },
+      {
+        "id": 16,
+        "type": "fill_blank_text",
+        "score": 5,
+        "difficulty": 2,
+        "knowledge_point": "中国地理版图与民族概念识记",
+        "question": "我们通常把长江和（___）称为中华民族的摇篮。",
+        "options": [],
+        "answer": "黄河",
+        "explanation": "黄河和长江是我们的两条母亲河。"
+      },
+      {
+        "id": 17,
+        "type": "fill_blank_text",
+        "score": 5,
+        "difficulty": 2,
+        "knowledge_point": "传统节日习俗与时间排序",
+        "question": "端午节人们除了赛龙舟，还要吃（___）。",
+        "options": [],
+        "answer": "粽子",
+        "explanation": "端午吃粽子是核心习俗。"
+      },
+      {
+        "id": 18,
+        "type": "fill_blank_text",
+        "score": 5,
+        "difficulty": 3,
+        "knowledge_point": "烹饪动作动词的分类与应用",
+        "question": "“水煮鱼”和“红烧茄子”，烹饪动作分别是煮和（___）。",
+        "options": [],
+        "answer": "烧",
+        "explanation": "红烧茄子的主要动作是烧。"
+      },
+      {
+        "id": 19,
+        "type": "matching",
+        "score": 5,
+        "difficulty": 1,
+        "knowledge_point": "“贝”字旁与汉字造字意图",
+        "question": "请将含有相同部首的生字进行连线归类。",
+        "options": [
+          "财",
+          "烧",
+          "辣",
+          "鹅",
+          "火",
+          "贝",
+          "鸟",
+          "辛"
+        ],
+        "answer": "A-2,B-1,C-4,D-3",
+        "explanation": "财-贝；烧-火；辣-辛；鹅-鸟。"
+      },
+      {
+        "id": 20,
+        "type": "matching",
+        "score": 5,
+        "difficulty": 2,
+        "knowledge_point": "传统节日习俗与时间排序",
+        "question": "请将节日与其描述的诗句/民俗对应。",
+        "options": [
+          "清明",
+          "七夕",
+          "中秋",
+          "重阳",
+          "赏月",
+          "祭祖",
+          "登高",
+          "乞巧"
+        ],
+        "answer": "A-2,B-4,C-1,D-3",
+        "explanation": "清明祭祖，七夕乞巧，中秋赏月，重阳登高。"
+      },
+      {
+        "id": 21,
+        "type": "matching",
+        "score": 5,
+        "difficulty": 3,
+        "knowledge_point": "烹饪动作动词的分类与应用",
+        "question": "请根据烹饪时“火候”和“水/油”的关系连线。",
+        "options": [
+          "蒸",
+          "炸",
+          "炒",
+          "煮",
+          "热油快翻",
+          "隔水加热",
+          "多水慢滚",
+          "热油宽锅"
+        ],
+        "answer": "A-2,B-4,C-1,D-3",
+        "explanation": "蒸是隔水，炸是热油宽锅，炒是热油快翻，煮是多水。"
+      },
+      {
+        "id": 22,
+        "type": "word_order",
+        "score": 5,
+        "difficulty": 2,
+        "knowledge_point": "传统节日习俗与时间排序",
+        "question": "连词成句，描述中秋节：",
+        "options": [
+          "月儿圆",
+          "吃月饼",
+          "中秋到",
+          "人团圆"
+        ],
+        "answer": "中秋到,月儿圆,人团圆,吃月饼",
+        "explanation": "按照课文中的对仗结构排序。"
+      },
+      {
+        "id": 23,
+        "type": "word_order",
+        "score": 5,
+        "difficulty": 2,
+        "knowledge_point": "“贝”字旁与汉字造字意图",
+        "question": "请根据造字规律连接成句：",
+        "options": [
+          "大多",
+          "带贝字旁的字",
+          "与钱财",
+          "有关"
+        ],
+        "answer": "带贝字旁的字,大多,与钱财,有关",
+        "explanation": "这是本单元最重要的识字规律。"
+      }
+    ]
+  },
+  "knowledge_summary": [
+    {
+      "point": "中国地理版图与民族概念识记",
+      "core_concept": "通过《神州谣》的学习，学生需要识别祖国版图的主要特征。长江、黄河被视为中华文明的摇篮。神州是指中国，台湾是祖国不可分割的一部分。强调56个民族团结一心的重要性。",
+      "key_formula": "神州=中国；华夏=中华。",
+      "common_mistakes": [
+        "容易将“民族”的“族”读成平舌音",
+        "分不清黄河和长江的地理特点描述词"
+      ],
+      "tips": "可以通过背诵三字经形式的《神州谣》来记忆，注意“奔”和“涌”的动词应用。"
+    },
+    {
+      "point": "传统节日习俗与时间排序",
+      "core_concept": "本单元要求掌握春节、元宵、清明、端午、七夕、中秋、重阳等节日的名称、农历时间和习俗。重点在于了解每个节日的文化内涵和时间先后顺序。",
+      "key_formula": "传统节日 = 农历日期 + 对应习俗。",
+      "common_mistakes": [
+        "混淆中秋节（八月）和重阳节（九月）的先后次序",
+        "将元宵节写成阳历的一月一日"
+      ],
+      "tips": "画一条时间轴，把节日像挂灯笼一样挂在轴上，再配上简单的插图。"
+    },
+    {
+      "common_mistakes": [
+        "“贝”字旁的字大多与钱财有关，但不能据此说所有带“贝”字旁的字意思都完全相同。",
+        "不是所有与钱财有关的字都带“贝”字旁，例如“钱”带“钅”字旁。",
+        "“购”表示购买，字中有“贝”字旁；不要把“贝”字旁误认成“见”字旁。"
+      ],
+      "core_concept": "古时候，人们曾用贝壳作货币，因此一些与钱财、买卖有关的汉字带有“贝”字旁。比如“财、赚、赔、购”。这是帮助理解汉字意思的线索；“大多有关”不等于每个字的意思都相同，也不能只凭偏旁猜出全部字义。",
+      "key_formula": "识字线索：看到“贝”字旁，可以想一想这个字是否与钱财或买卖有关。例如：购——购买；赚——获得利润。",
+      "point": "“贝”字旁与汉字造字意图",
+      "tips": "先圈出字里的“贝”，再读一读整个字，想想它和钱财或买卖有什么联系。解释时说“多与……有关”或“可能与……有关”，不要把偏旁线索说成绝对规则。"
+    },
+    {
+      "common_mistakes": [
+        "把“蒸”和“煮”混为一谈：蒸主要靠水蒸气加热，煮是食物在水中加热。",
+        "把“炸”和“煎”混为一谈：炸通常用较多热油，煎通常用少量油。",
+        "以为所有表示烹饪的词都只靠字形就能判断做法；还要看动作和食物怎样受热。",
+        "“拌”是把食材和调料混合，不表示用水或油把食物加热。"
+      ],
+      "core_concept": "烹饪动作动词表示制作食物时采用的动作或加热方法。比如，“拌”是把食材和调料混合；“煎”常用少量油加热食物；“蒸”主要靠水蒸气加热；“炸”通常用较多热油；“炖”是加水等液体，较长时间加热；“炒”是在锅中翻动食材并加热。辨别时要看食物与水、油、热气的关系，以及实际动作。",
+      "key_formula": "看动作和加热方式：混合调料多用“拌”；水蒸气加热多用“蒸”；食物在水中加热多用“煮”；用油加热时，再按用油多少和动作辨别“煎”“炸”或“炒”。",
+      "point": "烹饪动作动词的分类与应用",
+      "tips": "先找句子中食物的制作过程，再看主要动作：有没有翻动、是否在水中、是否靠水蒸气、用了多少油。最后选择最贴切的动词。字形可以帮助记忆，但要结合实际做法理解。"
+    }
+  ]
+}

@@ -1,0 +1,809 @@
+{
+  "textbook": "人教版小学数学六年级上册",
+  "unit": "分数乘法",
+  "unit_number": 1,
+  "unit_test": {
+    "title": "分数乘法单元过关检测",
+    "total_score": 132,
+    "time_minutes": 40,
+    "questions": [
+      {
+        "id": 1,
+        "type": "true_false",
+        "score": 2,
+        "difficulty": 1,
+        "knowledge_point": "分数乘整数的意义与计算",
+        "question": "3个 $\\frac{1}{5}$ 的和与 $\\frac{1}{5}$ 的 3 倍相等。",
+        "options": [],
+        "answer": "对",
+        "explanation": "因为 $\\frac{1}{5} + \\frac{1}{5} + \\frac{1}{5} = \\frac{1}{5} \\times 3$，根据分数乘整数的意义，二者完全一致。所以结果是对的。"
+      },
+      {
+        "type": "true_false",
+        "score": 2,
+        "difficulty": 1,
+        "knowledge_point": "分数乘分数的计算法则",
+        "question": "两个真分数相乘，积一定小于 1。",
+        "options": [],
+        "answer": "对",
+        "explanation": "真分数大于0且小于1。两个真分数相乘，积小于其中任意一个真分数，因此积一定小于1。判断正确。",
+        "id": 2
+      },
+      {
+        "type": "true_false",
+        "score": 2,
+        "difficulty": 2,
+        "knowledge_point": "分数乘法混合运算与简便计算",
+        "question": "$\\frac{1}{2}-\\frac{1}{2}\\times\\frac{1}{3}=0$。",
+        "options": [],
+        "answer": "错",
+        "explanation": "乘法和减法同时出现时，先算乘法：$\\frac{1}{2}\\times\\frac{1}{3}=\\frac{1}{6}$。再算减法：$\\frac{1}{2}-\\frac{1}{6}=\\frac{1}{3}$，不等于0，所以判断为错。",
+        "id": 3
+      },
+      {
+        "type": "true_false",
+        "score": 2,
+        "difficulty": 2,
+        "knowledge_point": "比一个数多/少几分之几的问题",
+        "question": "某仓库原有3/4吨面粉，后来增加了原有量的1/3。增加后面粉正好有1吨。",
+        "options": [],
+        "answer": "对",
+        "explanation": "增加后是原有量的1＋1/3＝4/3。3/4×4/3＝1（吨），所以增加后正好有1吨，判断为对。",
+        "id": 4
+      },
+      {
+        "id": 5,
+        "type": "true_false",
+        "score": 2,
+        "difficulty": 1,
+        "knowledge_point": "分数乘整数的意义与计算",
+        "question": "整数乘法的交换律对于分数乘法同样适用。",
+        "options": [],
+        "answer": "对",
+        "explanation": "根据教材定义，乘法交换律、结合律、分配律在分数乘法中同样适用。"
+      },
+      {
+        "type": "choice",
+        "score": 5,
+        "difficulty": 1,
+        "knowledge_point": "分数乘分数的计算法则",
+        "question": "5/6 × 3/10 的计算结果是：",
+        "options": [
+          "1/4",
+          "1/2",
+          "15/16",
+          "8/16"
+        ],
+        "answer": "1/4",
+        "explanation": "分子相乘、分母相乘，得(5 × 3)/(6 × 10) = 15/60。分子和分母同时除以15，化成最简分数1/4。",
+        "id": 6
+      },
+      {
+        "type": "choice",
+        "score": 5,
+        "difficulty": 1,
+        "knowledge_point": "求一个数的几分之几是多少",
+        "question": "一根绳子长 20 米，用去了它的 $\\frac{3}{4}$，用去了多少米？",
+        "options": [
+          "5 米",
+          "15 米",
+          "10 米",
+          "12 米"
+        ],
+        "answer": "15 米",
+        "explanation": "绳子的总长是20米，用去的长度是总长的3/4。求20的3/4，用20×3/4=15，所以用去了15米。",
+        "id": 7
+      },
+      {
+        "type": "choice",
+        "score": 5,
+        "difficulty": 2,
+        "knowledge_point": "分数乘法混合运算与简便计算",
+        "question": "将 $48\\times(\\frac{1}{6}+\\frac{1}{8})$ 按乘法分配律展开，正确的是：",
+        "options": [
+          "$48\\times\\frac{1}{6}+48\\times\\frac{1}{8}$",
+          "$(48\\times\\frac{1}{6})\\times(48\\times\\frac{1}{8})$",
+          "$48\\times(\\frac{1}{6}\\times\\frac{1}{8})$",
+          "$48\\times\\frac{1}{6}+\\frac{1}{8}$"
+        ],
+        "answer": "$48\\times\\frac{1}{6}+48\\times\\frac{1}{8}$",
+        "explanation": "乘法分配律要求括号外的因数分别乘括号内的每一项，再把两个积相加。因此展开为 $48\\times\\frac{1}{6}+48\\times\\frac{1}{8}$。其他式子分别改变了运算关系、漏乘了括号外的因数，或没有将因数分配到每一项。",
+        "id": 8
+      },
+      {
+        "type": "choice",
+        "score": 5,
+        "difficulty": 2,
+        "knowledge_point": "分数乘分数的计算法则",
+        "question": "已知正数 a、b 满足 a × 1/2 = b × 1/3，那么 a 与 b 的关系是：",
+        "options": [
+          "a > b",
+          "a < b",
+          "a = b",
+          "无法比较"
+        ],
+        "answer": "a < b",
+        "explanation": "等式两边同乘6，得3a = 2b，所以a = 2/3 × b。因为b是正数，2/3 × b小于b，所以a < b。",
+        "id": 9
+      },
+      {
+        "id": 10,
+        "type": "choice",
+        "score": 5,
+        "difficulty": 1,
+        "knowledge_point": "分数乘整数的意义与计算",
+        "question": "下列哪个算式能表示“3 个 $\\frac{4}{9}$ 是多少”？",
+        "options": [
+          "$\\frac{4}{9} \\times 3$",
+          "$\\frac{4}{9} + 3$",
+          "$3 + \\frac{4}{9}$",
+          "$3 - \\frac{4}{9}$"
+        ],
+        "answer": "$\\frac{4}{9} \\times 3$",
+        "explanation": "分数乘整数的意义是求几个相同加数和的简便运算。"
+      },
+      {
+        "type": "choice",
+        "score": 5,
+        "difficulty": 3,
+        "knowledge_point": "比一个数多/少几分之几的问题",
+        "question": "一袋大米吃掉了1/5，剩下的比吃掉的多占这袋大米的几分之几？",
+        "options": [
+          "2/5",
+          "1/5",
+          "3/5",
+          "4/5"
+        ],
+        "answer": "3/5",
+        "explanation": "把这袋大米的总量看作1。剩下的占1－1/5＝4/5；剩下的比吃掉的多占4/5－1/5＝3/5。因此答案是3/5。",
+        "id": 11
+      },
+      {
+        "type": "choice",
+        "score": 5,
+        "difficulty": 2,
+        "knowledge_point": "求一个数的几分之几是多少",
+        "question": "六(1)班有 50 人，女生占全班人数的 $\\frac{2}{5}$，女生有几个？",
+        "options": [
+          "30 个",
+          "25 个",
+          "10 个",
+          "20 个"
+        ],
+        "answer": "20 个",
+        "explanation": "全班人数50人是整体，女生人数占全班人数的2/5，因此女生人数是50×2/5=20，女生有20人。",
+        "id": 12
+      },
+      {
+        "type": "choice",
+        "score": 5,
+        "difficulty": 3,
+        "knowledge_point": "比一个数多/少几分之几的问题",
+        "question": "某工厂去年产值100万元，今年产值比去年增加了1/10，今年产值是多少？",
+        "options": [
+          "110万元",
+          "101万元",
+          "90万元",
+          "100万元"
+        ],
+        "answer": "110万元",
+        "explanation": "去年产值是单位“1”。今年产值是去年的1＋1/10＝11/10，所以今年产值为100×11/10＝110（万元）。",
+        "id": 13
+      },
+      {
+        "type": "choice",
+        "score": 5,
+        "difficulty": 3,
+        "knowledge_point": "比一个数多/少几分之几的问题",
+        "question": "两根同样长的钢管，第一根用去1/2米，第二根用去它的1/2。剩下的部分相比：",
+        "options": [
+          "第一根长",
+          "第二根长",
+          "一样长",
+          "无法确定"
+        ],
+        "answer": "无法确定",
+        "explanation": "设每根钢管原长为L米，且第一根用去1/2米后仍有剩余，故L＞1/2。第一根剩下L－1/2米，第二根剩下L/2米，两者相差L/2－1/2。原长不同，比较结果可能不同：原长1米时两根剩余一样长；原长2米时第一根剩得长；原长3/4米时第二根剩得长。因此仅凭题目条件无法确定。",
+        "id": 14
+      },
+      {
+        "type": "choice",
+        "score": 5,
+        "difficulty": 3,
+        "knowledge_point": "求一个数的几分之几是多少",
+        "question": "仓库原有 80 箱货物，第一天运走总数的 $\\frac{3}{8}$，第二天运走第一天后剩下货物的 $\\frac{1}{5}$。第二天运走多少箱？",
+        "options": [
+          "10 箱",
+          "16 箱",
+          "6 箱",
+          "50 箱"
+        ],
+        "answer": "10 箱",
+        "explanation": "第一天运走80×3/8=30箱，剩下80−30=50箱。题目说明第二天运走的是剩下货物的1/5，所以第二天运走50×1/5=10箱。",
+        "id": 15
+      },
+      {
+        "id": 16,
+        "type": "choice",
+        "score": 5,
+        "difficulty": 1,
+        "knowledge_point": "分数乘整数的意义与计算",
+        "question": "$24$ 的 $\\frac{5}{8}$ 相当于下面哪个算式的结果？",
+        "options": [
+          "$24 \\times 5 \\div 8$",
+          "$24 \\div 5 \\times 8$",
+          "$24 \\div 5 \\div 8$",
+          "$24 \\times 8 \\div 5$"
+        ],
+        "answer": "$24 \\times 5 \\div 8$",
+        "explanation": "分数乘整数的计算方法是：分子与整数相乘，分母不变。"
+      },
+      {
+        "type": "choice",
+        "score": 5,
+        "difficulty": 2,
+        "knowledge_point": "分数乘法混合运算与简便计算",
+        "question": "$(\\frac{1}{4}+\\frac{1}{8})\\times32$ 的计算结果是多少？",
+        "options": [
+          "8",
+          "12",
+          "4",
+          "32"
+        ],
+        "answer": "12",
+        "explanation": "用乘法分配律计算：$\\frac{1}{4}\\times32+\\frac{1}{8}\\times32=8+4=12$。所以结果是12。",
+        "id": 17
+      },
+      {
+        "type": "choice",
+        "score": 5,
+        "difficulty": 2,
+        "knowledge_point": "分数乘法混合运算与简便计算",
+        "question": "下列算式中，结果最大的是：",
+        "options": [
+          "$12\\times1$",
+          "$12\\times\\frac{1}{3}$",
+          "$12\\times(1+\\frac{1}{3})$",
+          "$12\\times(1-\\frac{1}{3})$"
+        ],
+        "answer": "$12\\times(1+\\frac{1}{3})$",
+        "explanation": "四个算式的结果分别是12、4、16和8。因为16大于12、4和8，所以结果最大的是 $12\\times(1+\\frac{1}{3})$。",
+        "id": 18
+      },
+      {
+        "id": 19,
+        "type": "fill_blank",
+        "score": 5,
+        "difficulty": 1,
+        "knowledge_point": "分数乘整数的意义与计算",
+        "question": "一个正方形的边长是 $\\frac{3}{4}$ 分米，它的周长是 ___ 分米。",
+        "options": [],
+        "answer": "3",
+        "explanation": "周长 = 边长 $\\times 4$。$\\frac{3}{4} \\times 4 = 3$（分米）。验算：$3 \\div 4 = 0.75$ 即 $\\frac{3}{4}$ ✓。"
+      },
+      {
+        "type": "fill_blank",
+        "score": 5,
+        "difficulty": 2,
+        "knowledge_point": "求一个数的几分之几是多少",
+        "question": "一桶油重 10 千克，用去了它的 $\\frac{1}{2}$，再用去剩下油的 $\\frac{1}{5}$。现在还剩 ___ 千克。（填一个整数）",
+        "options": [],
+        "answer": "4",
+        "explanation": "第一次用去10×1/2=5千克，剩下10−5=5千克。第二次用去的是剩下油的1/5，即5×1/5=1千克，因此还剩5−1=4千克。",
+        "id": 20
+      },
+      {
+        "type": "fill_blank",
+        "score": 5,
+        "difficulty": 3,
+        "knowledge_point": "比一个数多/少几分之几的问题",
+        "question": "小明有60张邮票，小红比小明多1/5，小红有 ___ 张邮票。",
+        "options": [],
+        "answer": "72",
+        "explanation": "小明的邮票张数是单位“1”。小红的张数是小明的1＋1/5＝6/5，因此小红有60×6/5＝72张。",
+        "id": 21
+      },
+      {
+        "id": 22,
+        "type": "calculation",
+        "score": 5,
+        "difficulty": 1,
+        "knowledge_point": "分数乘整数的意义与计算",
+        "question": "计算：$120 \\times \\frac{3}{4} = ?$",
+        "options": [],
+        "answer": "90",
+        "explanation": "$120 \\times \\frac{3}{4} = 120 \\div 4 \\times 3 = 30 \\times 3 = 90$。验算：$90 \\div \\frac{3}{4} = 90 \\times \\frac{4}{3} = 120$ ✓。"
+      },
+      {
+        "type": "calculation",
+        "score": 5,
+        "difficulty": 2,
+        "knowledge_point": "分数乘法混合运算与简便计算",
+        "question": "计算：$25\\times\\frac{4}{5}\\times5=\\underline{\\qquad}$。",
+        "options": [],
+        "answer": "100",
+        "explanation": "可以先算 $\\frac{4}{5}\\times5=4$，再算 $25\\times4=100$。也可以先算 $25\\times\\frac{4}{5}=20$，再算 $20\\times5=100$。因此答案是100。",
+        "id": 23
+      },
+      {
+        "type": "calculation",
+        "score": 4,
+        "difficulty": 2,
+        "knowledge_point": "分数乘分数的计算法则",
+        "question": "计算：3/8 × 16/3。答案只写一个数字。",
+        "options": [],
+        "answer": "2",
+        "explanation": "3/8 × 16/3 = (3 × 16)/(8 × 3)。分子、分母中的3可以约去，16和8约分后是2和1，结果为2。",
+        "id": 24
+      },
+      {
+        "type": "calculation",
+        "score": 4,
+        "difficulty": 2,
+        "knowledge_point": "分数乘分数的计算法则",
+        "question": "一段长3/4米的彩带，用去其中的2/5。已知1米=100厘米，用去多少厘米？答案只写一个数字。",
+        "options": [],
+        "answer": "30",
+        "explanation": "3/4米等于3/4 × 100 = 75厘米。用去其中的2/5，就是求75的2/5：75 × 2/5 = 30。因此用去30厘米。",
+        "id": 25
+      },
+      {
+        "type": "choice",
+        "score": 4,
+        "difficulty": 2,
+        "knowledge_point": "分数乘分数的计算法则",
+        "question": "小明计算 2/3 × 3/5 时，把分子相加、分母相加，得出5/8。下面哪种说法正确？",
+        "options": [
+          "计算正确，因为分子相加、分母相加即可",
+          "计算错误，积应为5/15",
+          "计算错误，积应为2/5",
+          "计算错误，积应为2/8"
+        ],
+        "answer": "计算错误，积应为2/5",
+        "explanation": "分数乘分数应将分子相乘、分母相乘：2/3 × 3/5 = 6/15。分子和分母同时除以3，化成最简分数2/5。因此，把分子、分母分别相加的做法不正确。",
+        "id": 26
+      },
+      {
+        "type": "choice",
+        "score": 5,
+        "difficulty": 1,
+        "knowledge_point": "求一个数的几分之几是多少",
+        "question": "求 42 的 $\\frac{5}{7}$ 是多少，下面列式正确的是：",
+        "options": [
+          "$42\\div\\frac{5}{7}$",
+          "$42\\times\\frac{7}{5}$",
+          "$42\\times\\frac{5}{7}$",
+          "$42\\times\\frac{1}{7}$"
+        ],
+        "answer": "$42\\times\\frac{5}{7}$",
+        "explanation": "求一个数的几分之几是多少，用这个数乘分率。这里整体是42，分率是5/7，所以列式是42×5/7。",
+        "id": 27
+      },
+      {
+        "type": "fill_blank",
+        "score": 5,
+        "difficulty": 2,
+        "knowledge_point": "求一个数的几分之几是多少",
+        "question": "一段路长 36 千米，已经修好了全长的 $\\frac{5}{6}$，已经修好的路长 ___ 千米。（填一个整数）",
+        "options": [],
+        "answer": "30",
+        "explanation": "全长36千米是整体，已经修好的长度占全长的5/6。已修长度是36×5/6=30，所以已经修好30千米。",
+        "id": 28
+      },
+      {
+        "type": "choice",
+        "score": 5,
+        "difficulty": 3,
+        "knowledge_point": "分数乘法混合运算与简便计算",
+        "question": "把 $\\frac{5}{6}\\times(\\frac{3}{5}+\\frac{2}{5})$ 用乘法分配律展开，正确的是：",
+        "options": [
+          "$\\frac{5}{6}\\times\\frac{3}{5}\\times\\frac{2}{5}$",
+          "$\\frac{5}{6}+\\frac{3}{5}+\\frac{2}{5}$",
+          "$\\frac{5}{6}\\times\\frac{3}{5}+\\frac{2}{5}$",
+          "$\\frac{5}{6}\\times\\frac{3}{5}+\\frac{5}{6}\\times\\frac{2}{5}$"
+        ],
+        "answer": "$\\frac{5}{6}\\times\\frac{3}{5}+\\frac{5}{6}\\times\\frac{2}{5}$",
+        "explanation": "乘法分配律要求括号外的因数分别乘括号内的每一项，所得的两个积仍用原来的加号连接。因此展开后是 $\\frac{5}{6}\\times\\frac{3}{5}+\\frac{5}{6}\\times\\frac{2}{5}$。",
+        "id": 29
+      },
+      {
+        "type": "choice",
+        "score": 5,
+        "difficulty": 2,
+        "knowledge_point": "比一个数多/少几分之几的问题",
+        "question": "把甲数看作单位“1”，乙数比甲数多2/5。乙数是甲数的几分之几？",
+        "options": [
+          "2/5",
+          "3/5",
+          "7/5",
+          "5/7"
+        ],
+        "answer": "7/5",
+        "explanation": "乙数比甲数多2/5，所以乙数相当于甲数的1＋2/5＝7/5。这里的1表示甲数本身，不能只用增加的2/5作答。",
+        "id": 30
+      }
+    ]
+  },
+  "exam": {
+    "title": "六年级上册分数乘法达标综合测验",
+    "total_score": 100,
+    "time_minutes": 60,
+    "questions": [
+      {
+        "id": 1,
+        "type": "true_false",
+        "score": 2,
+        "difficulty": 1,
+        "knowledge_point": "分数乘整数的意义与计算",
+        "question": "一个数(0除外)乘真分数，积一定小于这个数。",
+        "options": [],
+        "answer": "对",
+        "explanation": "因为真分数小于 1，非零数乘小于 1 的数，积会变小。"
+      },
+      {
+        "id": 2,
+        "type": "true_false",
+        "score": 2,
+        "difficulty": 2,
+        "knowledge_point": "分数乘分数的计算法则",
+        "question": "$\\frac{2}{3} \\times \\frac{3}{2} = 1$。",
+        "options": [],
+        "answer": "对",
+        "explanation": "分子分母正好相反，乘积为 1，互为倒数。"
+      },
+      {
+        "id": 3,
+        "type": "true_false",
+        "score": 2,
+        "difficulty": 1,
+        "knowledge_point": "求一个数的几分之几是多少",
+        "question": "一根 4 米长的绳子，剪去 $\\frac{1}{4}$，还剩 3 米。",
+        "options": [],
+        "answer": "对",
+        "explanation": "剪去 $4 \\times \\frac{1}{4} = 1$ 米，剩余 $4 - 1 = 3$ 米。"
+      },
+      {
+        "id": 4,
+        "type": "true_false",
+        "score": 2,
+        "difficulty": 3,
+        "knowledge_point": "比一个数多/少几分之几的问题",
+        "question": "甲数比乙数多 $\\frac{1}{4}$，则乙数比甲数少 $\\frac{1}{4}$。",
+        "options": [],
+        "answer": "错",
+        "explanation": "单位“1”发生了变化。甲是乙的 $1+\\frac{1}{4}=\\frac{5}{4}$，乙比甲少：$(\\frac{5}{4}-1) \\div \\frac{5}{4} = \\frac{1}{5}$。"
+      },
+      {
+        "id": 5,
+        "type": "true_false",
+        "score": 2,
+        "difficulty": 2,
+        "knowledge_point": "分数乘法混合运算与简便计算",
+        "question": "$(8 + \\frac{8}{9}) \\times \\frac{1}{8} = 1 + \\frac{1}{9}$。",
+        "options": [],
+        "answer": "对",
+        "explanation": "应用分配律：$8 \\times \\frac{1}{8} + \\frac{8}{9} \\times \\frac{1}{8} = 1 + \\frac{1}{9}$。"
+      },
+      {
+        "id": 6,
+        "type": "choice",
+        "score": 5,
+        "difficulty": 1,
+        "knowledge_point": "分数乘整数的意义与计算",
+        "question": "$12 \\times \\frac{5}{6}$ 的意义是：",
+        "options": [
+          "求 12 的 $\\frac{5}{6}$ 是多少",
+          "求 12 个 $\\frac{5}{6}$ 的积",
+          "求 $\\frac{5}{6}$ 的 12 倍是多少",
+          "以上都对"
+        ],
+        "answer": "以上都对",
+        "explanation": "分数乘整数既可以表示求一个数的几分之几，也可以表示求几个相同分数的和。"
+      },
+      {
+        "id": 7,
+        "type": "choice",
+        "score": 5,
+        "difficulty": 2,
+        "knowledge_point": "分数乘分数的计算法则",
+        "question": "如果 $a \\times \\frac{5}{4} = b \\times \\frac{4}{5} = c$ (a,b均不为0)，那么 $a, b, c$ 最大的数是：",
+        "options": [
+          "b",
+          "a",
+          "c",
+          "一样大"
+        ],
+        "answer": "b",
+        "explanation": "因为 $\\frac{5}{4} > 1 > \\frac{4}{5}$，所以 $a < c < b$。"
+      },
+      {
+        "id": 8,
+        "type": "choice",
+        "score": 5,
+        "difficulty": 3,
+        "knowledge_point": "求一个数的几分之几是多少",
+        "question": "一本书 120 页，小红第一天看了全书的 $\\frac{1}{3}$，第二天看了剩下的 $\\frac{1}{2}$，两天一共看了多少页？",
+        "options": [
+          "80 页",
+          "40 页",
+          "60 页",
+          "100 页"
+        ],
+        "answer": "80 页",
+        "explanation": "第一天看 $120 \\times \\frac{1}{3}=40$页；剩余 $120-40=80$页；第二天看 $80 \\times \\frac{1}{2}=40$页。一共 $40+40=80$页。"
+      },
+      {
+        "id": 9,
+        "type": "choice",
+        "score": 5,
+        "difficulty": 1,
+        "knowledge_point": "分数乘法混合运算与简便计算",
+        "question": "计算 $36 \\times (\\frac{4}{9} - \\frac{1}{4})$ 时，最合适的简便方法是：",
+        "options": [
+          "乘法分配律",
+          "乘法交换律",
+          "乘法结合律",
+          "逐项计算"
+        ],
+        "answer": "乘法分配律",
+        "explanation": "通过分配律可以将 36 与分母 9 和 4 分别约分。"
+      },
+      {
+        "id": 10,
+        "type": "choice",
+        "score": 5,
+        "difficulty": 2,
+        "knowledge_point": "比一个数多/少几分之几的问题",
+        "question": "食堂有煤 2 吨，用去 $\\frac{1}{4}$ 吨后，又用去余下的 $\\frac{1}{4}$，两次共用去多少吨？",
+        "options": [
+          "$\\frac{11}{16}$ 吨",
+          "$\\frac{1}{2}$ 吨",
+          "$\\frac{3}{4}$ 吨",
+          "1 吨"
+        ],
+        "answer": "$\\frac{11}{16}$ 吨",
+        "explanation": "第一次用 $\\frac{1}{4}$吨，余 $2 - \\frac{1}{4} = \\frac{7}{4}$吨。第二次用 $\\frac{7}{4} \\times \\frac{1}{4} = \\frac{7}{16}$吨。合计 $\\frac{4}{16} + \\frac{7}{16} = \\frac{11}{16}$吨。"
+      },
+      {
+        "id": 11,
+        "type": "choice",
+        "score": 5,
+        "difficulty": 2,
+        "knowledge_point": "求一个数的几分之几是多少",
+        "question": "比 40 的 $\\frac{2}{5}$ 多 10 的数是多少？",
+        "options": [
+          "26",
+          "16",
+          "36",
+          "40"
+        ],
+        "answer": "26",
+        "explanation": "$40 \\times \\frac{2}{5} + 10 = 16 + 10 = 26$。"
+      },
+      {
+        "id": 12,
+        "type": "choice",
+        "score": 5,
+        "difficulty": 2,
+        "knowledge_point": "分数乘整数的意义与计算",
+        "question": "在一个三角形中，$\\\\angle 1$ 的度数是直角的 $\\frac{2}{3}$，$\\\\angle 1$ 是多少度？",
+        "options": [
+          "60 度",
+          "30 度",
+          "90 度",
+          "120 度"
+        ],
+        "answer": "60 度",
+        "explanation": "$90 \\times \\frac{2}{3} = 60$（度）。"
+      },
+      {
+        "id": 13,
+        "type": "choice",
+        "score": 5,
+        "difficulty": 1,
+        "knowledge_point": "分数乘分数的计算法则",
+        "question": "两根长都是 2 米的绳子，第一根剪去 $\\frac{1}{4}$ 米，第二根剪去全长的 $\\frac{1}{4}$，哪一根剪去的长？",
+        "options": [
+          "第二根剪去的长",
+          "第一根剪去的长",
+          "一样长",
+          "无法比较"
+        ],
+        "answer": "第二根剪去的长",
+        "explanation": "第一根剪去 0.25 米；第二根剪去 $2 \\times \\frac{1}{4} = 0.5$ 米。$0.5 > 0.25$。"
+      },
+      {
+        "id": 14,
+        "type": "choice",
+        "score": 5,
+        "difficulty": 3,
+        "knowledge_point": "分数乘法混合运算与简便计算",
+        "question": "$\\frac{9}{10} \\times 99 + \\frac{9}{10}$ 的简便算法是：",
+        "options": [
+          "$\\frac{9}{10} \\times (99+1)$",
+          "$\\frac{9}{10} \\times 100 - 1$",
+          "$99 \\times 1$",
+          "$\\frac{81}{10} + 9$"
+        ],
+        "answer": "$\\frac{9}{10} \\times (99+1)$",
+        "explanation": "提取公因数 $\\frac{9}{10}$，利用分配律逆运算。"
+      },
+      {
+        "id": 15,
+        "type": "choice",
+        "score": 5,
+        "difficulty": 1,
+        "knowledge_point": "比一个数多/少几分之几的问题",
+        "question": "一件衣服 400 元，打八折后的价钱是多少元？",
+        "options": [
+          "320 元",
+          "80 元",
+          "480 元",
+          "300 元"
+        ],
+        "answer": "320 元",
+        "explanation": "八折即原价的 $\\frac{8}{10}$。$400 \\times 0.8 = 320$。"
+      },
+      {
+        "id": 16,
+        "type": "choice",
+        "score": 5,
+        "difficulty": 2,
+        "knowledge_point": "求一个数的几分之几是多少",
+        "question": "一堆沙子重 2 吨，如果用去 $\\frac{3}{5}$，还剩多少吨？",
+        "options": [
+          "$\\frac{4}{5}$ 吨",
+          "$\\frac{2}{5}$ 吨",
+          "$1\\frac{2}{5}$ 吨",
+          "$\\frac{3}{5}$ 吨"
+        ],
+        "answer": "$\\frac{4}{5}$ 吨",
+        "explanation": "$2 \\times (1 - \\frac{3}{5}) = 2 \\times \\frac{2}{5} = \\frac{4}{5}$（吨）。"
+      },
+      {
+        "id": 17,
+        "type": "choice",
+        "score": 5,
+        "difficulty": 2,
+        "knowledge_point": "分数乘整数的意义与计算",
+        "question": "一辆汽车每分钟行 $\\frac{9}{10}$ 千米，20 分钟行多少千米？",
+        "options": [
+          "18 千米",
+          "20 千米",
+          "9 千米",
+          "22 千米"
+        ],
+        "answer": "18 千米",
+        "explanation": "$\\frac{9}{10} \\times 20 = 18$（千米）。"
+      },
+      {
+        "id": 18,
+        "type": "choice",
+        "score": 5,
+        "difficulty": 1,
+        "knowledge_point": "比一个数多/少几分之几的问题",
+        "question": "小明身高 150 厘米，小华的身高比小明矮 $\\frac{1}{10}$。小华身高多少厘米？",
+        "options": [
+          "135 厘米",
+          "140 厘米",
+          "165 厘米",
+          "15 厘米"
+        ],
+        "answer": "135 厘米",
+        "explanation": "$150 \\times (1 - \\frac{1}{10}) = 150 \\times \\frac{9}{10} = 135$。"
+      },
+      {
+        "id": 19,
+        "type": "fill_blank",
+        "score": 5,
+        "difficulty": 2,
+        "knowledge_point": "分数乘整数的意义与计算",
+        "question": "一个长方形的长是 10 厘米，宽是长的 $\\frac{4}{5}$。这个长方形的面积是 ___ 平方厘米。",
+        "options": [],
+        "answer": "80",
+        "explanation": "宽 $= 10 \\times \\frac{4}{5} = 8$厘米。面积 $= 10 \\times 8 = 80$。验算：$80 \\div 10 = 8$，$8$是$10$的$4/5$ ✓。"
+      },
+      {
+        "id": 20,
+        "type": "fill_blank",
+        "score": 5,
+        "difficulty": 2,
+        "knowledge_point": "求一个数的几分之几是多少",
+        "question": "一根电线长 100 米，先用去它的 $\\frac{1}{10}$，再用去 10 米。一共用去 ___ 米。",
+        "options": [],
+        "answer": "20",
+        "explanation": "第一次用：$100 \\times \\frac{1}{10} = 10$米，第二次用 10 米。一共 $10 + 10 = 20$米。验算：$100-10-10=80$ ✓。"
+      },
+      {
+        "id": 21,
+        "type": "fill_blank",
+        "score": 5,
+        "difficulty": 3,
+        "knowledge_point": "比一个数多/少几分之几的问题",
+        "question": "林场去年植树 1000 棵，成活率是 $\\frac{49}{50}$，死亡了 ___ 棵。",
+        "options": [],
+        "answer": "20",
+        "explanation": "死亡率 $= 1 - \\frac{49}{50} = \\frac{1}{50}$。死亡数量 $= 1000 \\times \\frac{1}{50} = 20$。验算：$1000-20=980$，而 $980/1000 = 49/50$ ✓。"
+      },
+      {
+        "id": 22,
+        "type": "calculation",
+        "score": 5,
+        "difficulty": 1,
+        "knowledge_point": "分数乘法混合运算与简便计算",
+        "question": "计算：$50 \\times ( \\frac{1}{5} + \\frac{1}{2} ) = ?$",
+        "options": [],
+        "answer": "35",
+        "explanation": "$50 \\times \\frac{1}{5} + 50 \\times \\frac{1}{2} = 10 + 25 = 35$。验算：$50 \\times 0.7 = 35$ ✓。"
+      },
+      {
+        "id": 23,
+        "type": "calculation",
+        "score": 5,
+        "difficulty": 3,
+        "knowledge_point": "分数乘法混合运算与简便计算",
+        "question": "计算：$72 \\times \\frac{3}{8} \\times \\frac{1}{3} = ?$",
+        "options": [],
+        "answer": "9",
+        "explanation": "先算 $\\frac{3}{8} \\times \\frac{1}{3} = \\frac{1}{8}$。再算 $72 \\times \\frac{1}{8} = 9$。验算：$9 \\times 3 \\div \\frac{3}{8} = 27 \\times \\frac{8}{3} = 72$ ✓。"
+      }
+    ]
+  },
+  "knowledge_summary": [
+    {
+      "point": "分数乘整数的意义与计算",
+      "core_concept": "分数乘整数表示求几个相同分数的和的简便运算，或者是求一个整数的几分之几是多少。计算时，只需用分子与整数相乘的积作为分子，分母保持不变。在计算过程中，能约分的可以先约分，使计算简便。",
+      "key_formula": "$\\frac{a}{b} \\times n = \\frac{a \\times n}{b}$",
+      "common_mistakes": [
+        "错误地用分母与整数相乘",
+        "忘记约分导致结果不是最简分数"
+      ],
+      "tips": "记住“分子乘整数，分母不动”的原则，看到大数字先看能不能约分。"
+    },
+    {
+      "point": "分数乘分数的计算法则",
+      "core_concept": "分数乘分数，分子相乘的积作分子，分母相乘的积作分母，计算结果要化成最简分数。它也可以表示求一个数的几分之几是多少。例如，4/9 × 3/8 = 12/72 = 1/6。",
+      "key_formula": "a/b × c/d = (a × c)/(b × d)（b、d不为0）",
+      "tips": "先按“分子乘分子、分母乘分母”列出乘积，再约分并检查结果是否为最简分数。也可以在乘积中找公因数，同时约去一个分子因数和一个分母因数后再计算；约分可以发生在同一个分数内，也可以发生在两个分数之间。",
+      "common_mistakes": [
+        "把分子相乘、分母相乘误做成分子相加、分母相加。",
+        "误以为约分只能在两个分数之间进行；约分时应从乘积的分子因数和分母因数中找公因数，同时约去。",
+        "计算后忘记把结果化成最简分数。"
+      ]
+    },
+    {
+      "point": "求一个数的几分之几是多少",
+      "core_concept": "把已知的整体数量看作单位“1”。求这个数量的几分之几是多少，用整体数量乘分率，结果是对应的具体数量。例如，24的3/8是24×3/8=9。连续求几次几分之几时，要先明确每个分率对应的整体，再逐步计算。",
+      "key_formula": "整体数量 × 分率 = 对应数量；连续求几分之几时，后一步的整体可能是前一步得到的对应数量。",
+      "tips": "先找整体数量，再找表示“占整体几分之几”的分率；检查分率对应的是原来的整体，还是经过变化后的数量。计算前可以先约分，结果要带上合适的单位。",
+      "common_mistakes": [
+        "把整体数量除以分率，或只取分子而忘记用整体数量乘分率。",
+        "连续求几分之几时，误把后一步的分率仍乘在原来的整体上，没有确认它对应的数量。",
+        "把分率和具体数量混淆，例如把“3/8”当成某个带单位的实际数量。"
+      ]
+    },
+    {
+      "point": "分数乘法混合运算与简便计算",
+      "core_concept": "分数乘法混合运算遵循与整数相同的顺序：有括号先算括号里面；没有括号时，先算乘除，再算加减；同级运算按从左到右的顺序计算。交换律、结合律和分配律也适用于分数运算。例如，计算 2/3×(1/5+1/10)，可以先算括号里的和，也可以把 2/3 分别乘括号里的两个数再相加。",
+      "key_formula": "乘法交换律：a×b=b×a；乘法结合律：(a×b)×c=a×(b×c)；乘法分配律：a×(b+c)=a×b+a×c，a×(b-c)=a×b-a×c。",
+      "tips": "先按运算顺序判断从哪里算起，再观察是否适合用运算定律简算。使用分配律时，括号外的因数要乘括号内每一项，并保留每一项前原有的加号或减号。交换或结合因数时，可以把容易约分或计算的因数放在一起。",
+      "common_mistakes": [
+        "乘法和加减法同时出现时，没有先算乘法。",
+        "使用分配律时漏乘括号内的一项，或把减号误写成加号。",
+        "交换或结合因数时改变了原来的运算关系。",
+        "约分时错误地把两个分子或两个分母相约。"
+      ]
+    },
+    {
+      "point": "比一个数多/少几分之几的问题",
+      "core_concept": "先确定作为比较标准的原数量，也就是单位“1”。比这个数量多几分之几，现数量就是原数量的（1＋多的分率）；比这个数量少几分之几，现数量就是原数量的（1－少的分率）。再用原数量乘这个对应分率，求出现数量。例如，24本书增加原有数量的1/3后，书的数量是24×（1＋1/3）=32本。",
+      "key_formula": "比原数量多分率r：现数量＝原数量×（1＋r）；比原数量少分率r：现数量＝原数量×（1－r）。",
+      "tips": "解题时先确认“比谁多或少”，这个被比较的原数量是单位“1”；再判断是增加还是减少，写出对应的总分率；最后用原数量乘总分率，并检查结果是否符合“多”或“少”的意思。",
+      "common_mistakes": [
+        "把“多（或少）的几分之几”直接当成现数量的总分率，漏掉表示原数量的1。",
+        "把“比一个数多”和“比一个数少”对应的加、减符号弄反。",
+        "找错单位“1”，用变化后的数量而不是题目指定的原数量来乘分率。"
+      ]
+    }
+  ]
+}

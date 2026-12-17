@@ -1,0 +1,732 @@
+{
+  "textbook": "人教版小学数学一年级上册",
+  "unit": "20以内的进位加法",
+  "unit_number": 8,
+  "unit_test": {
+    "title": "第8单元 20以内的进位加法 单元过关测试",
+    "total_score": 115,
+    "time_minutes": 40,
+    "questions": [
+      {
+        "type": "true_false",
+        "score": 2,
+        "difficulty": 1,
+        "knowledge_point": "凑十法的算法与应用",
+        "question": "计算 $9 + 5$ 时，可以把 5 分成 1 和 4，先算 $9 + 1 = 10$，再算 $10 + 4 = 14$。",
+        "options": [],
+        "answer": "对",
+        "explanation": "9还差1才能凑成10，所以把5拆成1和4。先算9+1=10，再算10+4=14，因此这个凑十过程和结果都正确。",
+        "id": 1
+      },
+      {
+        "id": 2,
+        "type": "true_false",
+        "score": 2,
+        "difficulty": 1,
+        "knowledge_point": "9、8、7、6加几的计算",
+        "question": "$8 + 7$ 的计算结果和 $7 + 8$ 的计算结果相同。",
+        "options": [],
+        "answer": "对",
+        "explanation": "加法交换律：交换两个加数的位置，和不变。$8+7=15$，$7+8=15$。"
+      },
+      {
+        "type": "true_false",
+        "score": 2,
+        "difficulty": 1,
+        "knowledge_point": "5、4、3、2加几（交换法）",
+        "question": "计算5+6时，可以交换加数位置，想6+5=11。",
+        "options": [],
+        "answer": "对",
+        "explanation": "交换两个加数的位置，得数不变。6+5是从6接着数5个数：7、8、9、10、11，所以6+5=11，5+6也等于11。",
+        "id": 3
+      },
+      {
+        "id": 4,
+        "type": "true_false",
+        "score": 2,
+        "difficulty": 1,
+        "knowledge_point": "9、8、7、6加几的计算",
+        "question": "$6 + 6$ 得数是 $11$。",
+        "options": [],
+        "answer": "错",
+        "explanation": "$6 + 6 = 12$。验算：$12 - 6 = 6$。原题说法错误。"
+      },
+      {
+        "id": 5,
+        "type": "true_false",
+        "score": 2,
+        "difficulty": 1,
+        "knowledge_point": "9、8、7、6加几的计算",
+        "question": "计算 $8 + 4$ 时，可以想 $8 + 2 = 10$，$10 + 2 = 12$。",
+        "options": [],
+        "answer": "对",
+        "explanation": "$8$ 凑成 $10$ 需要 $2$，把 $4$ 分成 $2$ 和 $2$，算法正确。"
+      },
+      {
+        "id": 6,
+        "type": "choice",
+        "score": 5,
+        "difficulty": 1,
+        "knowledge_point": "9、8、7、6加几的计算",
+        "question": "计算 $9 + 3$ 的结果是：",
+        "options": [
+          "11",
+          "12",
+          "13",
+          "14"
+        ],
+        "answer": "12",
+        "explanation": "$9+1=10$，$10+2=12$。验算：$12-3=9$ ✓。"
+      },
+      {
+        "id": 7,
+        "type": "choice",
+        "score": 5,
+        "difficulty": 1,
+        "knowledge_point": "9、8、7、6加几的计算",
+        "question": "在算式 $8 + \text{___} = 13$ 中，横线应填：",
+        "options": [
+          "4",
+          "5",
+          "6",
+          "7"
+        ],
+        "answer": "5",
+        "explanation": "想加法算减法，$13-8=5$。验算：$8+5=13$ ✓。"
+      },
+      {
+        "id": 8,
+        "type": "choice",
+        "score": 5,
+        "difficulty": 1,
+        "knowledge_point": "9、8、7、6加几的计算",
+        "question": "$7 + 4$ 与下面哪个算式的得数相等？",
+        "options": [
+          "8+2",
+          "9+2",
+          "7+3",
+          "6+4"
+        ],
+        "answer": "9+2",
+        "explanation": "$7+4=11$，$9+2=11$。两者相等。"
+      },
+      {
+        "type": "choice",
+        "score": 5,
+        "difficulty": 1,
+        "knowledge_point": "5、4、3、2加几（交换法）",
+        "question": "计算4+7时，可以想7+4。7+4等于多少？",
+        "options": [
+          "10",
+          "12",
+          "11",
+          "13"
+        ],
+        "answer": "11",
+        "explanation": "交换加数位置后，4+7可以想成7+4。从7接着数4个数：8、9、10、11，所以得数是11。",
+        "id": 9
+      },
+      {
+        "id": 10,
+        "type": "choice",
+        "score": 5,
+        "difficulty": 1,
+        "knowledge_point": "9、8、7、6加几的计算",
+        "question": "停车场原来有 7 辆车，又开进来 5 辆，现在有几辆车？",
+        "options": [
+          "11",
+          "12",
+          "13",
+          "14"
+        ],
+        "answer": "12",
+        "explanation": "$7 + 5 = 12$。验算：$12 - 5 = 7$ ✓。"
+      },
+      {
+        "type": "choice",
+        "score": 5,
+        "difficulty": 2,
+        "knowledge_point": "凑十法的算法与应用",
+        "question": "哪个算式运用凑十法拆分正确？",
+        "options": [
+          "8+3 把3分成1和2",
+          "9+6 把6分成1和5",
+          "7+5 把5分成1和4",
+          "6+5 把5分成2和3"
+        ],
+        "answer": "9+6 把6分成1和5",
+        "explanation": "9还差1凑成10，所以9+6时，可以把6分成1和5。先算9+1=10，再算10+5=15。其余选项拆出的部分不能使前一个加数凑成10。",
+        "id": 11
+      },
+      {
+        "id": 12,
+        "type": "choice",
+        "score": 5,
+        "difficulty": 1,
+        "knowledge_point": "9、8、7、6加几的计算",
+        "question": "小明有 8 个练习本，妈妈又买来 8 个，一共有多少个？",
+        "options": [
+          "14",
+          "15",
+          "16",
+          "17"
+        ],
+        "answer": "16",
+        "explanation": "$8 + 8 = 16$ 个。验算：$16 - 8 = 8$ ✓。"
+      },
+      {
+        "id": 13,
+        "type": "choice",
+        "score": 5,
+        "difficulty": 1,
+        "knowledge_point": "9、8、7、6加几的计算",
+        "question": "比 9 大 5 的数是几个？",
+        "options": [
+          "13",
+          "14",
+          "15",
+          "16"
+        ],
+        "answer": "14",
+        "explanation": "$9 + 5 = 14$。验算：$14 - 9 = 5$ ✓。"
+      },
+      {
+        "type": "choice",
+        "score": 5,
+        "difficulty": 1,
+        "knowledge_point": "5、4、3、2加几（交换法）",
+        "question": "3个女生和8个男生排队，一共有多少名学生？",
+        "options": [
+          "10",
+          "12",
+          "13",
+          "11"
+        ],
+        "answer": "11",
+        "explanation": "把女生和男生的人数合起来，列式为3+8。交换加数位置，想8+3；从8接着数3个数是9、10、11，所以一共有11名学生。",
+        "id": 14
+      },
+      {
+        "id": 15,
+        "type": "choice",
+        "score": 5,
+        "difficulty": 2,
+        "knowledge_point": "9、8、7、6加几的计算",
+        "question": "得数最大的算式是：",
+        "options": [
+          "9+3",
+          "8+5",
+          "7+7",
+          "6+9"
+        ],
+        "answer": "6+9",
+        "explanation": "$9+3=12, 8+5=13, 7+7=14, 6+9=15$。$15$ 最大。"
+      },
+      {
+        "id": 16,
+        "type": "choice",
+        "score": 5,
+        "difficulty": 2,
+        "knowledge_point": "9、8、7、6加几的计算",
+        "question": "括号里最大填几？ $8 + (\text{___}) < 15$",
+        "options": [
+          "5",
+          "6",
+          "7",
+          "8"
+        ],
+        "answer": "6",
+        "explanation": "$8+6=14$，$14<15$；若填 $7$，$8+7=15$，不小于 $15$。所以最大填 $6$。"
+      },
+      {
+        "id": 17,
+        "type": "choice",
+        "score": 5,
+        "difficulty": 1,
+        "knowledge_point": "9、8、7、6加几的计算",
+        "question": "$7 + 6$ 的正确得数是：",
+        "options": [
+          "11",
+          "12",
+          "13",
+          "14"
+        ],
+        "answer": "13",
+        "explanation": "$7+3=10, 10+3=13$。验算：$13-7=6$ ✓。"
+      },
+      {
+        "type": "choice",
+        "score": 5,
+        "difficulty": 3,
+        "knowledge_point": "凑十法的算法与应用",
+        "question": "有 2 盒粉笔，第一盒 9 支，第二盒 8 支，用了 5 支，还剩多少支？",
+        "options": [
+          "10",
+          "11",
+          "12",
+          "13"
+        ],
+        "answer": "12",
+        "explanation": "两盒一共有9+8=17支；用掉5支后，剩17-5=12支。数量关系是先求两盒粉笔的总数，再减去用掉的数量。",
+        "id": 18
+      },
+      {
+        "id": 19,
+        "type": "fill_blank",
+        "score": 5,
+        "difficulty": 1,
+        "knowledge_point": "9、8、7、6加几的计算",
+        "question": "小明昨天写了 7 个生字，今天写了 9 个，两天一共写了 ___ 个。",
+        "options": [],
+        "answer": "16",
+        "explanation": "$7 + 9 = 16$。把 $7$ 分成 $6$ 和 $1$，$1+9=10$，$10+6=16$。验算：$16-9=7$ ✓。"
+      },
+      {
+        "type": "fill_blank",
+        "score": 5,
+        "difficulty": 2,
+        "knowledge_point": "凑十法的算法与应用",
+        "question": "小朋友排成一排，小红在队伍中。她前面有 8 人，后面有 4 人。这一排一共有 ___ 人。",
+        "options": [],
+        "answer": "13",
+        "explanation": "全队人数包括小红本人。把前面8人、 小红1人和后面4人相加：8+1+4=13，所以这一排有13人。",
+        "id": 20
+      },
+      {
+        "type": "fill_blank",
+        "score": 5,
+        "difficulty": 1,
+        "knowledge_point": "5、4、3、2加几（交换法）",
+        "question": "小白兔拔了4个萝卜，小灰兔拔了9个萝卜。它们一共拔了___个萝卜。",
+        "options": [],
+        "answer": "13",
+        "explanation": "两只兔子拔的萝卜合起来，列式为4+9。交换加数位置，想9+4；从9接着数4个数是10、11、12、13，所以一共拔了13个萝卜。",
+        "id": 21
+      },
+      {
+        "id": 22,
+        "type": "calculation",
+        "score": 5,
+        "difficulty": 1,
+        "knowledge_point": "9、8、7、6加几的计算",
+        "question": "$8 + 9 = ?$",
+        "options": [],
+        "answer": "17",
+        "explanation": "$8 + 9 = 17$。凑十：把 $8$ 分成 $7$ 和 $1$，$1+9=10, 10+7=17$。验算：$17 - 9 = 8$ ✓。"
+      },
+      {
+        "type": "calculation",
+        "score": 5,
+        "difficulty": 1,
+        "knowledge_point": "凑十法的算法与应用",
+        "question": "$9 + 9 = ?$",
+        "options": [],
+        "answer": "18",
+        "explanation": "把第二个9拆成1和8，先算9+1=10，再算10+8=18，所以9+9=18。",
+        "id": 23
+      },
+      {
+        "type": "choice",
+        "score": 5,
+        "difficulty": 3,
+        "knowledge_point": "凑十法的算法与应用",
+        "question": "小芳算 $8+6$，把6分成2和4，先算 $8+2=10$。接下来怎样算，才能得到原来算式的结果？",
+        "options": [
+          "再算10+2=12",
+          "再算8+4=12",
+          "再算10+4=14",
+          "再算10+6=16"
+        ],
+        "answer": "再算10+4=14",
+        "explanation": "6已经拆成2和4，其中2与8合成了10，尚未加上的部分是4。因此接下来要算10+4=14，原算式的结果是14。",
+        "id": 24
+      },
+      {
+        "type": "choice",
+        "score": 5,
+        "difficulty": 2,
+        "knowledge_point": "5、4、3、2加几（交换法）",
+        "question": "把2+8改写成8+2后，下面哪句话正确？",
+        "options": [
+          "得数要多1",
+          "两道算式的得数相同",
+          "只用计算8，不用加2",
+          "得数一定改变"
+        ],
+        "answer": "两道算式的得数相同",
+        "explanation": "加法交换两个加数的位置，得数不变。2+8和8+2都表示把2和8合起来，因此两道算式的得数相同，都是10。",
+        "id": 25
+      },
+      {
+        "type": "calculation",
+        "score": 5,
+        "difficulty": 1,
+        "knowledge_point": "5、4、3、2加几（交换法）",
+        "question": "算一算：2+9=___",
+        "options": [],
+        "answer": "11",
+        "explanation": "交换加数位置，2+9可以想成9+2。从9接着数2个数是10、11，所以2+9=11。",
+        "id": 26
+      }
+    ]
+  },
+  "exam": {
+    "title": "一年级数学上册 20以内的进位加法 综合评价卷",
+    "total_score": 100,
+    "time_minutes": 60,
+    "questions": [
+      {
+        "id": 1,
+        "type": "true_false",
+        "score": 2,
+        "difficulty": 1,
+        "knowledge_point": "9、8、7、6加几的计算",
+        "question": "$9 + 7 = 16$。",
+        "options": [],
+        "answer": "对",
+        "explanation": "$9+1=10, 10+6=16$。验算：$16-7=9$ ✓。"
+      },
+      {
+        "id": 2,
+        "type": "true_false",
+        "score": 2,
+        "difficulty": 1,
+        "knowledge_point": "9、8、7、6加几的计算",
+        "question": "$7 + 5$ 的得数和 $6 + 6$ 一样。",
+        "options": [],
+        "answer": "对",
+        "explanation": "$7+5=12$，$6+6=12$。所以一样。"
+      },
+      {
+        "id": 3,
+        "type": "true_false",
+        "score": 2,
+        "difficulty": 2,
+        "knowledge_point": "5、4、3、2加几（交换法）",
+        "question": "计算 $2 + 9$ 时，只要算出 $9 + 2$ 的结果就可以了。",
+        "options": [],
+        "answer": "对",
+        "explanation": "加法交换位置结果不变。$2+9=11, 9+2=11$。"
+      },
+      {
+        "id": 4,
+        "type": "true_false",
+        "score": 2,
+        "difficulty": 1,
+        "knowledge_point": "凑十法的算法与应用",
+        "question": "凑十法就是通过把一个数拆开，和另一个数凑成 10。",
+        "options": [],
+        "answer": "对",
+        "explanation": "凑十法是计算进位加法的基本方法，核心是凑出十。"
+      },
+      {
+        "id": 5,
+        "type": "true_false",
+        "score": 2,
+        "difficulty": 3,
+        "knowledge_point": "9、8、7、6加几的计算",
+        "question": "两个数相加的和，一定比这两个数都大（0除外）。",
+        "options": [],
+        "answer": "对",
+        "explanation": "在非零自然数的范围内，和会比任何一个加数都大。"
+      },
+      {
+        "id": 6,
+        "type": "choice",
+        "score": 5,
+        "difficulty": 1,
+        "knowledge_point": "9、8、7、6加几的计算",
+        "question": "$8 + 6$ 的得数是：",
+        "options": [
+          "12",
+          "13",
+          "14",
+          "15"
+        ],
+        "answer": "14",
+        "explanation": "$8+2=10, 10+4=14$。"
+      },
+      {
+        "id": 7,
+        "type": "choice",
+        "score": 5,
+        "difficulty": 1,
+        "knowledge_point": "凑十法的算法与应用",
+        "question": "在 $\text{___} + 9 = 15$ 中，应填什么？",
+        "options": [
+          "4",
+          "5",
+          "6",
+          "7"
+        ],
+        "answer": "6",
+        "explanation": "$15 - 9 = 6$。验算：$6 + 9 = 15$ ✓。"
+      },
+      {
+        "id": 8,
+        "type": "choice",
+        "score": 5,
+        "difficulty": 2,
+        "knowledge_point": "5、4、3、2加几（交换法）",
+        "question": "$4 + 8$ 的结果是多少？",
+        "options": [
+          "10",
+          "11",
+          "12",
+          "13"
+        ],
+        "answer": "12",
+        "explanation": "想 $8 + 4 = 12$。验算：$12 - 4 = 8$ ✓。"
+      },
+      {
+        "id": 9,
+        "type": "choice",
+        "score": 5,
+        "difficulty": 1,
+        "knowledge_point": "9、8、7、6加几的计算",
+        "question": "树上原来有 9 只鸟，又飞来 4 只，现在共有多少只？",
+        "options": [
+          "11",
+          "12",
+          "13",
+          "14"
+        ],
+        "answer": "13",
+        "explanation": "$9 + 4 = 13$。把 $4$ 分成 $1$ 和 $3$，$9+1=10, 10+3=13$。"
+      },
+      {
+        "id": 10,
+        "type": "choice",
+        "score": 5,
+        "difficulty": 2,
+        "knowledge_point": "9、8、7、6加几的计算",
+        "question": "下面哪个算式的得数比 15 大？",
+        "options": [
+          "8+6",
+          "9+5",
+          "7+9",
+          "6+8"
+        ],
+        "answer": "7+9",
+        "explanation": "$8+6=14, 9+5=14, 7+9=16, 6+8=14$。$16 > 15$。"
+      },
+      {
+        "id": 11,
+        "type": "choice",
+        "score": 5,
+        "difficulty": 3,
+        "knowledge_point": "凑十法的算法与应用",
+        "question": "有两行树，第一行有 9 棵，第二行和第一行同样多，共有多少棵？",
+        "options": [
+          "16",
+          "17",
+          "18",
+          "19"
+        ],
+        "answer": "18",
+        "explanation": "$9 + 9 = 18$。拆分：$9+(1+8)=10+8=18$。"
+      },
+      {
+        "id": 12,
+        "type": "choice",
+        "score": 5,
+        "difficulty": 1,
+        "knowledge_point": "9、8、7、6加几的计算",
+        "question": "操场上有 7 人在跳绳，8 人在踢球，一共有多少人？",
+        "options": [
+          "13",
+          "14",
+          "15",
+          "16"
+        ],
+        "answer": "15",
+        "explanation": "$7 + 8 = 15$。验算：$15 - 7 = 8$ ✓。"
+      },
+      {
+        "id": 13,
+        "type": "choice",
+        "score": 5,
+        "difficulty": 2,
+        "knowledge_point": "9、8、7、6加几的计算",
+        "question": "算式 $7 + \text{___} > 14$，横线上最小填多少？",
+        "options": [
+          "7",
+          "8",
+          "9",
+          "10"
+        ],
+        "answer": "8",
+        "explanation": "当加数为 $8$ 时，$7+8=15, 15>14$。若填 $7$，$7+7=14$，不符合。故最小填 $8$。"
+      },
+      {
+        "id": 14,
+        "type": "choice",
+        "score": 5,
+        "difficulty": 2,
+        "knowledge_point": "5、4、3、2加几（交换法）",
+        "question": "比 5 多 7 的数是：",
+        "options": [
+          "11",
+          "12",
+          "13",
+          "14"
+        ],
+        "answer": "12",
+        "explanation": "$5 + 7 = 12$。利用大数加小数：$7 + 5 = 12$。"
+      },
+      {
+        "id": 15,
+        "type": "choice",
+        "score": 5,
+        "difficulty": 1,
+        "knowledge_point": "9、8、7、6加几的计算",
+        "question": "三个小朋友在数数。小华数了 6 个，小明数了 5 个，小红数了 7 个，小明和小红一共数了几个？",
+        "options": [
+          "11",
+          "12",
+          "13",
+          "14"
+        ],
+        "answer": "12",
+        "explanation": "小明 $5$ + 小红 $7$。$5 + 7 = 12$。计算时想 $7 + 5 = 12$。"
+      },
+      {
+        "id": 16,
+        "type": "choice",
+        "score": 5,
+        "difficulty": 3,
+        "knowledge_point": "凑十法的算法与应用",
+        "question": "乐乐做了 8 朵红花，兰兰做的和他同样多。他俩一共做了多少朵？",
+        "options": [
+          "10",
+          "14",
+          "16",
+          "18"
+        ],
+        "answer": "16",
+        "explanation": "两人数字一样都是 $8$。$8 + 8 = 16$。"
+      },
+      {
+        "id": 17,
+        "type": "choice",
+        "score": 5,
+        "difficulty": 2,
+        "knowledge_point": "9、8、7、6加几的计算",
+        "question": "小华有 9 张邮票，他送给弟弟 3 张，妈妈又给了他 8 张，现他有多少张？",
+        "options": [
+          "13",
+          "14",
+          "15",
+          "16"
+        ],
+        "answer": "14",
+        "explanation": "$9 - 3 + 8$。第一步 $9 - 3 = 6$，第二步 $6 + 8 = 14$。"
+      },
+      {
+        "id": 18,
+        "type": "choice",
+        "score": 5,
+        "difficulty": 3,
+        "knowledge_point": "9、8、7、6加几的计算",
+        "question": "下面算式中，得数与 $8+5$ 相同的是：",
+        "options": [
+          "9+3",
+          "7+6",
+          "6+4",
+          "5+7"
+        ],
+        "answer": "7+6",
+        "explanation": "$8+5=13$，$7+6=13$。选项中 $9+3=12$，$6+4=10$，$5+7=12$。"
+      },
+      {
+        "id": 19,
+        "type": "fill_blank",
+        "score": 5,
+        "difficulty": 2,
+        "knowledge_point": "9、8、7、6加几的计算",
+        "question": "小丽前面有 7 个人，后面有 6 个人，这一排一共有 ___ 个人。",
+        "options": [],
+        "answer": "14",
+        "explanation": "$7 + 1$（小丽）$+ 6 = 14$。分步：$7+1=8, 8+6=14$。验算：$14-6-1=7$ ✓。"
+      },
+      {
+        "id": 20,
+        "type": "fill_blank",
+        "score": 5,
+        "difficulty": 2,
+        "knowledge_point": "凑十法的算法与应用",
+        "question": "第一组有 5 个球，第二组有 9 个球，两组合起来一共有 ___ 个球。",
+        "options": [],
+        "answer": "14",
+        "explanation": "$5 + 9 = 14$。利用凑十法将 $5$ 拆成 $4$ 和 $1$，$1+9=10, 10+4=14$。"
+      },
+      {
+        "id": 21,
+        "type": "fill_blank",
+        "score": 5,
+        "difficulty": 3,
+        "knowledge_point": "5、4、3、2加几（交换法）",
+        "question": "一个加数是 4，另一个加数是 9，和是 ___。",
+        "options": [],
+        "answer": "13",
+        "explanation": "$4 + 9 = 13$。验算：$9 + 4 = 13$ ✓。"
+      },
+      {
+        "id": 22,
+        "type": "calculation",
+        "score": 5,
+        "difficulty": 1,
+        "knowledge_point": "9、8、7、6加几的计算",
+        "question": "$7 + 9 = ?$",
+        "options": [],
+        "answer": "16",
+        "explanation": "$7 + 9 = 16$。凑十法：$7 + 3 = 10$，$9$ 拆出 $3$ 还剩 $6$，$10 + 6 = 16$。"
+      },
+      {
+        "id": 23,
+        "type": "calculation",
+        "score": 5,
+        "difficulty": 2,
+        "knowledge_point": "凑十法的算法与应用",
+        "question": "$8 + 5 = ?$",
+        "options": [],
+        "answer": "13",
+        "explanation": "$8 + 5 = 13$。凑十法：$8 + 2 = 10$，$5$ 拆出 $2$ 还剩 $3$，$10 + 3 = 13$。"
+      }
+    ]
+  },
+  "knowledge_summary": [
+    {
+      "point": "凑十法的算法与应用",
+      "core_concept": "凑十法是把一个加数拆开，让其中一部分和另一个加数合成10，再把剩下的部分加上。例如，6+7可以把7分成4和3，先算6+4=10，再算10+3=13。",
+      "key_formula": "看一个加数离10还差多少，把另一个加数拆成“差的数”和“剩下的数”；先凑成10，再加剩下的数。",
+      "tips": "步骤：看哪个加数容易凑成10；想一想它还差几；把另一个加数拆开；先算出10，再加剩下的数。可以记住：9凑十要1，8凑十要2，7凑十要3，6凑十要4。",
+      "common_mistakes": [
+        "拆分时没有拿出正确的数。例如，8还差2才到10，凑十时应先拿出2。",
+        "凑成10后忘了加上拆分后剩下的数。例如，算到10并不表示原来的加法已经算完。",
+        "把拆出的部分和剩下的部分弄混，导致最后加错数。"
+      ]
+    },
+    {
+      "point": "9、8、7、6加几的计算",
+      "core_concept": "这部分是20以内进位加法的核心。根据加数的大小，灵活运用凑十法。当9、8、7、6作为大加数时，分别通过拆分另一个加数找它们的‘补数’（1、2、3、4）来凑十。",
+      "key_formula": "$9+2=11, 8+3=11, 7+4=11, 6+5=11$",
+      "common_mistakes": [
+        "计算结果偏差1：如 $8+5$ 算成 $12$（少加了一）。",
+        "相同加数相加混淆：如把 $6+6$ 结果算成 $11$。"
+      ],
+      "tips": "熟记基础题组，例如看到 $9$ 就要想到‘退一进十’，即和的个位比加数少 $1$。"
+    },
+    {
+      "point": "5、4、3、2加几（交换法）",
+      "core_concept": "两个数相加，交换两个加数的位置，得数不变。计算5、4、3、2加较大的数时，可以交换位置，先算较大的数加较小的数。例如，5+7可以想成7+5，得数是12。",
+      "key_formula": "小数加大数，可以交换成大数加小数；交换加数位置，得数不变。",
+      "tips": "先看清两个加数，再把较小的数和较大的数交换位置；算交换后的算式，得数就是原来算式的得数。最后检查两个加数有没有看错、漏掉。",
+      "common_mistakes": [
+        "交换位置时把加数看错，例如把4+8写成8+5。",
+        "交换加数后误以为得数也改变了。",
+        "只算一个加数，漏掉另一个加数。"
+      ]
+    }
+  ]
+}

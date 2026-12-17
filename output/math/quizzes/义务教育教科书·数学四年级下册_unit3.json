@@ -1,0 +1,885 @@
+{
+  "textbook": "人教版小学数学四年级下册",
+  "unit": "运算定律",
+  "unit_number": 3,
+  "unit_test": {
+    "title": "第3单元「运算定律」基础达标卷",
+    "total_score": 153,
+    "time_minutes": 40,
+    "questions": [
+      {
+        "answer": "错",
+        "difficulty": 2,
+        "explanation": "从25+137+75变为137+(25+75)，既把25与137交换了位置，又把25和75分到同一组中，分别运用了加法交换律和加法结合律。因此“只运用了加法交换律”的说法错误。",
+        "knowledge_point": "加法交换律与结合律",
+        "options": [],
+        "question": "$25 + 137 + 75 = 137 + (25 + 75)$ 只运用了加法交换律。",
+        "score": 2,
+        "type": "true_false",
+        "id": 1
+      },
+      {
+        "id": 2,
+        "type": "true_false",
+        "score": 2,
+        "difficulty": 1,
+        "knowledge_point": "乘法分配律及其逆运算",
+        "question": "$a \\times (b + c) = a \\times b + a \\times c$",
+        "options": [],
+        "answer": "对",
+        "explanation": "这是乘法分配律的标准公式。验算：若$a=2, b=3, c=4$，则$2 \\times (3+4)=14, 2 \\times 3 + 2 \\times 4=14$。"
+      },
+      {
+        "answer": "对",
+        "difficulty": 2,
+        "explanation": "乘法交换律说明交换两个因数的位置，积不变，因此25×4=4×25成立，判断为“对”。",
+        "knowledge_point": "乘法交换律与结合律",
+        "options": [],
+        "question": "判断：25×4=4×25。",
+        "score": 2,
+        "type": "true_false",
+        "id": 3
+      },
+      {
+        "answer": "错",
+        "difficulty": 2,
+        "explanation": "答案是错。左边640-(40+90)=640-130=510；右边(640-40)+90=600+90=690，结果不同。减去40与90的和，应写成640-40-90，不能把减90改成加90。",
+        "knowledge_point": "减法的简便运算性质",
+        "options": [],
+        "question": "判断：640 - (40 + 90) = (640 - 40) + 90",
+        "score": 2,
+        "type": "true_false",
+        "id": 4
+      },
+      {
+        "answer": "错",
+        "difficulty": 2,
+        "explanation": "连续除以16和5，应改写为480÷(16×5)，而不是480÷(16÷5)。因为16×5=80，480÷80=6；用16÷5合并除数不符合连除性质。因此题中的改写不正确，判断为错。",
+        "knowledge_point": "连除的简便性质",
+        "options": [],
+        "question": "判断：480÷16÷5=480÷(16÷5)。",
+        "score": 2,
+        "type": "true_false",
+        "id": 5
+      },
+      {
+        "answer": "(48 + 52) + 165",
+        "difficulty": 1,
+        "explanation": "答案是(48+52)+165。48和52相加得100，随后再加165，计算方便。原式中的三个加数48、165、52都保留了；交换52的位置并先算48与52，和不变。",
+        "knowledge_point": "加法交换律与结合律",
+        "options": [
+          "(48 + 165) + 52",
+          "(48 + 52) + 165",
+          "(165 + 52) + 48",
+          "按顺序计算"
+        ],
+        "question": "要在$48 + 165 + 52$中先把48和52相加，下面应怎样写？",
+        "score": 5,
+        "type": "choice",
+        "id": 6
+      },
+      {
+        "answer": "乘法交换律与结合律",
+        "difficulty": 1,
+        "explanation": "先把125×7改写为7×125，交换因数的位置，使用乘法交换律；再把7×125×8分组为7×(125×8)，改变因数的分组，使用乘法结合律。因此两种定律都用到了。",
+        "knowledge_point": "乘法交换律与结合律",
+        "options": [
+          "乘法交换律",
+          "乘法结合律",
+          "乘法交换律与结合律",
+          "乘法分配律"
+        ],
+        "question": "125×7×8=7×(125×8)，运用了哪种运算定律？",
+        "score": 5,
+        "type": "choice",
+        "id": 7
+      },
+      {
+        "id": 8,
+        "type": "choice",
+        "score": 5,
+        "difficulty": 2,
+        "knowledge_point": "乘法分配律及其逆运算",
+        "question": "下面各组算式中，得数相等的一组是：",
+        "options": [
+          "$25 \\times (4 + 8)$ 和 $25 \\times 4 + 8$",
+          "$45 \\times 101$ 和 $45 \\times 100 + 1$",
+          "$12 \\times 97 + 12 \\times 3$ 和 $12 \\times (97 + 3)$",
+          "$（32 + 8）\\times 5$ 和 $32 \\times 5 + 8$"
+        ],
+        "answer": "$12 \\times 97 + 12 \\times 3$ 和 $12 \\times (97 + 3)$",
+        "explanation": "符合乘法分配律的逆运算：$a \\times b + a \\times c = a \\times (b + c)$。"
+      },
+      {
+        "answer": "834 - (156 + 44)",
+        "difficulty": 1,
+        "explanation": "答案是834 - (156 + 44)。根据a-b-c=a-(b+c)，834-156-44可以改写为834-(156+44)。括号内156+44=200，所以原式等于834-200=634。",
+        "knowledge_point": "减法的简便运算性质",
+        "options": [
+          "834 - (156 - 44)",
+          "834 - (156 + 44)",
+          "834 - 156 + 44",
+          "834 - 156 - (44 - 10)"
+        ],
+        "question": "根据减法的简便运算性质，834 - 156 - 44可以改写为哪一个算式？",
+        "score": 5,
+        "type": "choice",
+        "id": 9
+      },
+      {
+        "answer": "$700 \\div (25 \\times 4)$",
+        "difficulty": 1,
+        "explanation": "连续除以25和4，等于除以这两个除数的积，所以$700 \\div 25 \\div 4$可以改写为$700 \\div (25 \\times 4)$。括号内的积仍作除数。",
+        "knowledge_point": "连除的简便性质",
+        "options": [
+          "$700 \\div (25 \\times 4)$",
+          "$700 \\div (25 \\div 4)$",
+          "$700 \\times (25 \\times 4)$",
+          "$700 \\div 25 \\times 4$"
+        ],
+        "question": "$700 \\div 25 \\div 4$可以改写成下面哪个算式？",
+        "score": 5,
+        "type": "choice",
+        "id": 10
+      },
+      {
+        "answer": "395",
+        "difficulty": 2,
+        "explanation": "三天借出的总数是128+195+72本。先算128+72=200，再算200+195=395。因此三天一共借出395本书。",
+        "knowledge_point": "加法交换律与结合律",
+        "options": [
+          "385",
+          "395",
+          "400",
+          "390"
+        ],
+        "question": "图书馆第一天借出128本书，第二天借出195本，第三天借出72本。三天一共借出多少本书？",
+        "score": 5,
+        "type": "choice",
+        "id": 11
+      },
+      {
+        "id": 12,
+        "type": "choice",
+        "score": 5,
+        "difficulty": 2,
+        "knowledge_point": "乘法分配律及其逆运算",
+        "question": "下列哪个算式可以简算为 $25 \\times 100 + 25 \\times 4$？",
+        "options": [
+          "$25 \\times 104$",
+          "$125 \\times 100$",
+          "$25 \\times 140$",
+          "$25 \\times 400$"
+        ],
+        "answer": "$25 \\times 104$",
+        "explanation": "$25 \\times 104 = 25 \\times (100 + 4) = 25 \\times 100 + 25 \\times 4$。"
+      },
+      {
+        "answer": "4×25",
+        "difficulty": 1,
+        "explanation": "4×25=100，先算这两个因数可以凑成整百数。乘法交换律允许交换因数的位置，所以4×17×25可以先算4×25，再乘17。",
+        "knowledge_point": "乘法交换律与结合律",
+        "options": [
+          "4×17",
+          "17×25",
+          "4×25",
+          "任意计算"
+        ],
+        "question": "计算4×17×25时，先算哪一组因数比较简便？",
+        "score": 5,
+        "type": "choice",
+        "id": 13
+      },
+      {
+        "answer": "135",
+        "difficulty": 1,
+        "explanation": "答案是135元。买书和买笔盒一共花了64+36=100元，所以还剩235-100=135元。也可以按顺序计算：235-64-36=171-36=135。",
+        "knowledge_point": "减法的简便运算性质",
+        "options": [
+          "135",
+          "145",
+          "125",
+          "155"
+        ],
+        "question": "小明有235元，买书花了64元，买笔盒花了36元。他还剩多少元？",
+        "score": 5,
+        "type": "choice",
+        "id": 14
+      },
+      {
+        "answer": "1800",
+        "difficulty": 2,
+        "explanation": "每排有4个大区，每个大区有18个座位，25排共有25×4×18个座位。先把25和4结合：25×4=100，再算100×18=1800。因此一共有1800个座位。",
+        "knowledge_point": "乘法结合律",
+        "options": [
+          "1600",
+          "1800",
+          "2000",
+          "1500"
+        ],
+        "question": "一个影院有 25 排，每排有 4 个大区，每个大区有 18 个座位。影院一共有多少个座位？",
+        "score": 5,
+        "type": "choice",
+        "id": 15
+      },
+      {
+        "id": 16,
+        "type": "choice",
+        "score": 5,
+        "difficulty": 3,
+        "knowledge_point": "乘法分配律及其逆运算",
+        "question": "$99 \\times 66 + 66$ 与下列哪个算式相等？",
+        "options": [
+          "$100 \\times 66$",
+          "$99 \\times 67$",
+          "$99 \\times (66 + 1)$",
+          "$98 \\times 66$"
+        ],
+        "answer": "$100 \\times 66$",
+        "explanation": "$99 \\times 66 + 66 = 99 \\times 66 + 66 \\times 1 = (99 + 1) \\times 66 = 100 \\times 66$。"
+      },
+      {
+        "answer": "100",
+        "difficulty": 2,
+        "explanation": "每箱装$8×5=40$支铅笔。4000支铅笔可以装$4000÷40=100$箱；也可用连除性质写成$4000÷8÷5=4000÷(8×5)=100$。因此一共可以装100箱。",
+        "knowledge_point": "连除的简便性质",
+        "options": [
+          "100",
+          "80",
+          "120",
+          "60"
+        ],
+        "question": "有4000支铅笔，每8支装一盒，每5盒装一箱。列式为4000÷8÷5。一共可以装多少箱？",
+        "score": 5,
+        "type": "choice",
+        "id": 17
+      },
+      {
+        "answer": "(a + b) + c = a + (b + c)",
+        "difficulty": 1,
+        "explanation": "答案是(a+b)+c=a+(b+c)。这个等式保持三个加数的顺序不变，只改变先计算哪两个数，体现加法结合律。a+b=b+a体现交换律；a+0=a表示加0后数值不变；a+b+c=a+c+b改变了加数的位置。",
+        "knowledge_point": "加法交换律与结合律",
+        "options": [
+          "a + b = b + a",
+          "(a + b) + c = a + (b + c)",
+          "a + 0 = a",
+          "a + b + c = a + c + b"
+        ],
+        "question": "下面哪个等式体现了加法结合律？",
+        "score": 5,
+        "type": "choice",
+        "id": 18
+      },
+      {
+        "answer": "237",
+        "difficulty": 1,
+        "explanation": "先算145+55=200，再加上剩下的加数37，得到200+37=237。因此最终结果是237。",
+        "knowledge_point": "加法交换律与结合律",
+        "options": [],
+        "question": "计算$145 + 37 + 55$时，把145和55先相加得到200，最终结果是___。（答案填写一个数字）",
+        "score": 5,
+        "type": "fill_blank",
+        "id": 19
+      },
+      {
+        "id": 20,
+        "type": "fill_blank",
+        "score": 5,
+        "difficulty": 2,
+        "knowledge_point": "乘法分配律及其逆运算",
+        "question": "每套校服 102 元，学校买 45 套，一共需要 ___ 元。",
+        "options": [],
+        "answer": "4590",
+        "explanation": "$102 \\times 45 = (100 + 2) \\times 45 = 100 \\times 45 + 2 \\times 45 = 4500 + 90 = 4590$。验算：$4590 \\div 45 = 102$ ✓。"
+      },
+      {
+        "id": 21,
+        "type": "fill_blank",
+        "score": 5,
+        "difficulty": 3,
+        "knowledge_point": "乘法分配律及其逆运算",
+        "question": "计算 $35 \\times 18 + 35 \\times 82$ 的值是 ___。",
+        "options": [],
+        "answer": "3500",
+        "explanation": "$35 \\times (18 + 82) = 35 \\times 100 = 3500$。验算：$35 \\times 18 = 630, 35 \\times 82 = 2870, 630 + 2870 = 3500$ ✓。"
+      },
+      {
+        "answer": "3900",
+        "difficulty": 1,
+        "explanation": "交换因数的位置并重新分组：25×39×4=25×4×39。因为25×4=100，所以原式等于100×39=3900。",
+        "knowledge_point": "乘法交换律与结合律",
+        "options": [],
+        "question": "计算：25×39×4=？",
+        "score": 5,
+        "type": "calculation",
+        "id": 22
+      },
+      {
+        "answer": "36",
+        "difficulty": 2,
+        "explanation": "根据连除性质，$3600÷25÷4=3600÷(25×4)$。因为$25×4=100$，所以$3600÷100=36$。答案是36。",
+        "knowledge_point": "连除的简便性质",
+        "options": [],
+        "question": "计算：$3600÷25÷4=$______。",
+        "score": 5,
+        "type": "calculation",
+        "id": 23
+      },
+      {
+        "answer": "225",
+        "difficulty": 2,
+        "explanation": "先算86+14=100，再把剩下的加数125加上：100+125=225。因此86+125+14=225。",
+        "knowledge_point": "加法交换律与结合律",
+        "options": [],
+        "question": "计算$86 + 125 + 14$。先把能凑成整十的两个数相加。最终结果是___。（答案填写一个数字）",
+        "score": 5,
+        "type": "fill_blank",
+        "id": 24
+      },
+      {
+        "answer": "800",
+        "difficulty": 2,
+        "explanation": "答案是800。连续减去160和40，等于减去它们的和：1000-(160+40)=1000-200=800。",
+        "knowledge_point": "减法的简便运算性质",
+        "options": [],
+        "question": "计算1000 - 160 - 40，只填结果。",
+        "score": 3,
+        "type": "calculation",
+        "id": 25
+      },
+      {
+        "answer": "a - (b + c)",
+        "difficulty": 2,
+        "explanation": "答案是a - (b + c)。根据一个数连续减去两个数等于减去这两个数的和，a-b-c可以改写成a-(b+c)。",
+        "knowledge_point": "减法的简便运算性质",
+        "options": [],
+        "question": "把a - b - c改写成减去两个减数之和的算式，只写一个算式：____。",
+        "score": 3,
+        "type": "fill_blank_text",
+        "id": 26
+      },
+      {
+        "answer": "对",
+        "difficulty": 3,
+        "explanation": "答案是对。左边560-(160+40)=560-200=360；右边560-160-40=400-40=360。两边结果相同，也符合a-(b+c)=a-b-c。",
+        "knowledge_point": "减法的简便运算性质",
+        "options": [],
+        "question": "判断：560 - (160 + 40) = 560 - 160 - 40",
+        "score": 4,
+        "type": "true_false",
+        "id": 27
+      },
+      {
+        "answer": "乘法结合律",
+        "difficulty": 2,
+        "explanation": "等式两边因数的顺序都是5、2、18，没有交换因数的位置；只是把分组从5×(2×18)改为(5×2)×18，因此运用了乘法结合律。",
+        "knowledge_point": "乘法交换律与结合律",
+        "options": [
+          "乘法交换律",
+          "乘法结合律",
+          "乘法分配律",
+          "加法结合律"
+        ],
+        "question": "5×(2×18)=(5×2)×18，这一步运用了哪种运算定律？",
+        "score": 5,
+        "type": "choice",
+        "id": 28
+      },
+      {
+        "answer": "125",
+        "difficulty": 2,
+        "explanation": "原式8×37×125可以交换因数位置并重新分组，写成37×(8×125)。因此37×(8×□)中的□是125。",
+        "knowledge_point": "乘法交换律与结合律",
+        "options": [],
+        "question": "利用乘法交换律和结合律，把8×37×125改写成37×(8×□)。□里填几？",
+        "score": 5,
+        "type": "fill_blank",
+        "id": 29
+      },
+      {
+        "answer": "60",
+        "difficulty": 2,
+        "explanation": "先根据连除性质合并除数：$2400÷8÷5=2400÷(8×5)$。再算$8×5=40$，最后$2400÷40=60$，所以结果是60。",
+        "knowledge_point": "连除的简便性质",
+        "options": [],
+        "question": "计算：$2400÷8÷5=$______。",
+        "score": 5,
+        "type": "calculation",
+        "id": 30
+      },
+      {
+        "answer": "甲的算法正确，因为合并两个除数时应把它们相乘。",
+        "difficulty": 3,
+        "explanation": "连续除以6和4，应改写为除以$6×4$，即$720÷(6×4)=720÷24=30$。甲的写法符合连除性质；乙把两个除数相除，不符合这个性质。因此正确的是“甲的算法正确，因为合并两个除数时应把它们相乘。”",
+        "knowledge_point": "连除的简便性质",
+        "options": [
+          "甲的算法正确，因为合并两个除数时应把它们相乘。",
+          "乙的算法正确，因为合并两个除数时应把它们相除。",
+          "两人的算法都正确，因为括号里的运算可以任选。",
+          "两人的算法都不正确，因为连除不能合并除数。"
+        ],
+        "question": "计算$720÷6÷4$时，甲写成$720÷(6×4)$，乙写成$720÷(6÷4)$。下面哪句话正确？",
+        "score": 5,
+        "type": "choice",
+        "id": 31
+      },
+      {
+        "answer": "改变括号位置",
+        "difficulty": 1,
+        "explanation": "乘法结合律把三个因数的括号从一组移到另一组，例如(a×b)×c=a×(b×c)，所以改变的是括号位置；因数顺序不变。",
+        "knowledge_point": "乘法结合律",
+        "options": [
+          "改变括号位置",
+          "改变因数的顺序",
+          "把乘法改成加法",
+          "删去一个因数"
+        ],
+        "question": "乘法结合律改变的是哪一部分？",
+        "score": 3,
+        "type": "choice",
+        "id": 32
+      },
+      {
+        "answer": "432",
+        "difficulty": 2,
+        "explanation": "每箱有8层，每层有9个杯子，所以6箱共有6×8×9个杯子。先算8×9=72，再算6×72=432。因此商店一共有432个杯子。",
+        "knowledge_point": "乘法结合律",
+        "options": [],
+        "question": "商店有6箱杯子，每箱有8层，每层放9个杯子。商店一共有多少个杯子？",
+        "score": 4,
+        "type": "calculation",
+        "id": 33
+      },
+      {
+        "answer": "错",
+        "difficulty": 2,
+        "explanation": "(12×5)×4=12×(5×4)只改变了括号的位置，三个因数的顺序没有改变，因此用到的是乘法结合律，不是乘法交换律。判断为错。",
+        "knowledge_point": "乘法结合律",
+        "options": [],
+        "question": "判断：“(12×5)×4=12×(5×4)”用的是乘法交换律。",
+        "score": 3,
+        "type": "true_false",
+        "id": 34
+      },
+      {
+        "answer": "9000",
+        "difficulty": 3,
+        "explanation": "9×125×8中，125和8相乘得1000。根据乘法结合律，可以把算式写成9×(125×8)，再算9×1000=9000。因此结果是9000。",
+        "knowledge_point": "乘法结合律",
+        "options": [
+          "9000",
+          "3000",
+          "900",
+          "12000"
+        ],
+        "question": "计算9×125×8。选择合适的结合方式，使计算简便。",
+        "score": 4,
+        "type": "choice",
+        "id": 35
+      },
+      {
+        "answer": "120",
+        "difficulty": 2,
+        "explanation": "一箱有12盒，每盒5袋，每袋2颗糖，总颗数是12×5×2。先把5和2结合，得5×2=10；再算12×10=120。因此一箱共有120颗糖。",
+        "knowledge_point": "乘法结合律",
+        "options": [],
+        "question": "一箱有12盒糖，每盒有5袋，每袋有2颗糖。一箱共有多少颗糖？",
+        "score": 4,
+        "type": "calculation",
+        "id": 36
+      }
+    ]
+  },
+  "exam": {
+    "title": "四年级下册第3单元「运算定律」综合评价卷",
+    "total_score": 100,
+    "time_minutes": 60,
+    "questions": [
+      {
+        "id": 1,
+        "type": "true_false",
+        "score": 2,
+        "difficulty": 1,
+        "knowledge_point": "加法交换律与结合律",
+        "question": "三个数相加，先把前两个数相加，或者先把后两个数相加，和不变。",
+        "options": [],
+        "answer": "对",
+        "explanation": "这是加法结合律的文字定义。$a+b+c = (a+b)+c = a+(b+c)$。"
+      },
+      {
+        "id": 2,
+        "type": "true_false",
+        "score": 2,
+        "difficulty": 2,
+        "knowledge_point": "乘法分配律及其逆运算",
+        "question": "$45 \\times (100 + 1) = 45 \\times 100 + 1$",
+        "options": [],
+        "answer": "错",
+        "explanation": "分配律应为括号外的数与括号内每一个数分别相乘。应为 $45 \\times 100 + 45 \\times 1$。"
+      },
+      {
+        "id": 3,
+        "type": "true_false",
+        "score": 2,
+        "difficulty": 1,
+        "knowledge_point": "连除的简便性质",
+        "question": "$1200 25 4 = 1200 100$",
+        "options": [],
+        "answer": "对",
+        "explanation": "连除性质：$a 25 4) = a 100$。"
+      },
+      {
+        "id": 4,
+        "type": "true_false",
+        "score": 2,
+        "difficulty": 2,
+        "knowledge_point": "减法的简便运算性质",
+        "question": "$356 - 102 = 356 - 100 + 2$",
+        "options": [],
+        "answer": "错",
+        "explanation": "$356 - 102$ 相当于减去100再减2。应为 $356 - 100 - 2$。"
+      },
+      {
+        "id": 5,
+        "type": "true_false",
+        "score": 2,
+        "difficulty": 3,
+        "knowledge_point": "乘法交换律与结合律",
+        "question": "$125 \\times 16 = 125 \\times 8 \\times 2$",
+        "options": [],
+        "answer": "对",
+        "explanation": "16可以拆解为 $8 \\times 2$，应用结合律先算 $125 \\times 8 = 1000$。"
+      },
+      {
+        "id": 6,
+        "type": "choice",
+        "score": 5,
+        "difficulty": 1,
+        "knowledge_point": "加法交换律与结合律",
+        "question": "下列算式运用了加法结合律的是：",
+        "options": [
+          "$15 + 28 = 28 + 15$",
+          "$47 + (53 + 19) = (47 + 53) + 19$",
+          "$x + y + z = x + z + y$",
+          "$100 + 2 = 102$"
+        ],
+        "answer": "$47 + (53 + 19) = (47 + 53) + 19$",
+        "explanation": "加法结合律改变了运算顺序（括号的位置），将 47 和 53 结合凑整。"
+      },
+      {
+        "id": 7,
+        "type": "choice",
+        "score": 5,
+        "difficulty": 1,
+        "knowledge_point": "乘法交换律与结合律",
+        "question": "$25 \\times 32 \\times 125$ 的最简便算法是：",
+        "options": [
+          "$(25 \\times 4) \\times (8 \\times 125)$",
+          "$(25 \\times 32) \\times 125$",
+          "$25 \\times 125 \\times 32$",
+          "按顺序计算"
+        ],
+        "answer": "$(25 \\times 4) \\times (8 \\times 125)$",
+        "explanation": "将 32 拆成 $4 \\times 8$，使 25 找 4，125 找 8，结果是 $100 \\times 1000 = 100000$。"
+      },
+      {
+        "id": 8,
+        "type": "choice",
+        "score": 5,
+        "difficulty": 2,
+        "knowledge_point": "乘法分配律及其逆运算",
+        "question": "$88 \\times 125$ 的简便计算方法正确的是：",
+        "options": [
+          "$(80 + 8) \\times 125$",
+          "$11 \\times (8 \\times 125)$",
+          "以上两种都对",
+          "以上都不对"
+        ],
+        "answer": "以上两种都对",
+        "explanation": "第一种用分配律，第二种用结合律，均能达到简算目的。"
+      },
+      {
+        "id": 9,
+        "type": "choice",
+        "score": 5,
+        "difficulty": 2,
+        "knowledge_point": "减法的简便运算性质",
+        "question": "$432 - (132 + 50)$ 等于：",
+        "options": [
+          "250",
+          "350",
+          "200",
+          "300"
+        ],
+        "answer": "250",
+        "explanation": "$432 - (132 + 50) = 432 - 132 - 50 = 300 - 50 = 250$。"
+      },
+      {
+        "id": 10,
+        "type": "choice",
+        "score": 5,
+        "difficulty": 1,
+        "knowledge_point": "连除的简便性质",
+        "question": "算式 $420 7 6$",
+        "options": [
+          "10",
+          "60",
+          "70",
+          "40"
+        ],
+        "answer": "10",
+        "explanation": "$420 6 7 = 420 42 = 10$。"
+      },
+      {
+        "id": 11,
+        "type": "choice",
+        "score": 5,
+        "difficulty": 2,
+        "knowledge_point": "乘法分配律及其逆运算",
+        "question": "计算 $78 \\times 101$ 应该是：",
+        "options": [
+          "$78 \\times 100 + 1$",
+          "$78 \\times 100 + 78$",
+          "$78 \\times 100 \\times 1$",
+          "$78 \\times 101 - 78$"
+        ],
+        "answer": "$78 \\times 100 + 78$",
+        "explanation": "$78 \\times 101 = 78 \\times (100 + 1) = 78 \\times 100 + 78 \\times 1$。"
+      },
+      {
+        "id": 12,
+        "type": "choice",
+        "score": 5,
+        "difficulty": 1,
+        "knowledge_point": "加法交换律与结合律",
+        "question": "一辆卡车上午运货 375 箱，下午运货 420 箱，第二天上午运货 125 箱。这三次一共运货多少箱？",
+        "options": [
+          "820",
+          "920",
+          "900",
+          "1020"
+        ],
+        "answer": "920",
+        "explanation": "375 + 420 + 125 = (375 + 125) + 420 = 500 + 420 = 920。"
+      },
+      {
+        "id": 13,
+        "type": "choice",
+        "score": 5,
+        "difficulty": 2,
+        "knowledge_point": "乘法结合律",
+        "question": "每本笔记本 5 元，每包有 12 本，买 4 包一共要多少元？",
+        "options": [
+          "240",
+          "200",
+          "60",
+          "300"
+        ],
+        "answer": "240",
+        "explanation": "$5 \\times 12 \\times 4 = 12 \\times (5 \\times 4) = 12 \\times 20 = 240$。"
+      },
+      {
+        "id": 14,
+        "type": "choice",
+        "score": 5,
+        "difficulty": 3,
+        "knowledge_point": "乘法分配律及其逆运算",
+        "question": "与 $125 \\times 88$ 结果相等的算式是：",
+        "options": [
+          "$125 \\times 80 + 8$",
+          "$125 \\times 8 \\times 11$",
+          "$125 \\times 8 + 80$",
+          "$125 \\times 80 \\times 8$"
+        ],
+        "answer": "$125 \\times 8 \\times 11$",
+        "explanation": "88 拆成 $8 \\times 11$，应用乘法结合律 $125 \\times 8 = 1000$。"
+      },
+      {
+        "id": 15,
+        "type": "choice",
+        "score": 5,
+        "difficulty": 2,
+        "knowledge_point": "减法的简便运算性质",
+        "question": "一根绳子长 500 米，第一次用去 164 米，第二次用去 136 米。还剩多少米？",
+        "options": [
+          "200",
+          "300",
+          "190",
+          "210"
+        ],
+        "answer": "200",
+        "explanation": "$500 - (164 + 136) = 500 - 300 = 200$。"
+      },
+      {
+        "id": 16,
+        "type": "choice",
+        "score": 5,
+        "difficulty": 3,
+        "knowledge_point": "乘法分配律及其逆运算",
+        "question": "$25 \\times 44$ 改写成哪个算式计算最简便？",
+        "options": [
+          "$25 \\times 40 + 4$",
+          "$25 \\times 4 \\times 11$",
+          "$25 \\times 11 + 4$",
+          "$25 \\times 40 \\times 4$"
+        ],
+        "answer": "$25 \\times 4 \\times 11$",
+        "explanation": "$25 \\times 4 = 100$，再乘 11 等于 1100，比分配律更口算化。"
+      },
+      {
+        "id": 17,
+        "type": "choice",
+        "score": 5,
+        "difficulty": 1,
+        "knowledge_point": "乘法结合律",
+        "question": "水果店运来 25 箱苹果，每箱 2 层，每层 8 个。一共有多少个苹果？",
+        "options": [
+          "400",
+          "200",
+          "500",
+          "800"
+        ],
+        "answer": "400",
+        "explanation": "$25 \\times 2 \\times 8 = 50 \\times 8 = 400$。"
+      },
+      {
+        "id": 18,
+        "type": "choice",
+        "score": 5,
+        "difficulty": 2,
+        "knowledge_point": "加法交换律与结合律",
+        "question": "$1 + 2 + 3 + 4 + 5 + 6 + 7 + 8 + 9$ 的和是：",
+        "options": [
+          "40",
+          "45",
+          "50",
+          "55"
+        ],
+        "answer": "45",
+        "explanation": "$(1+9) + (2+8) + (3+7) + (4+6) + 5 = 10 \\times 4 + 5 = 45$。"
+      },
+      {
+        "id": 19,
+        "type": "fill_blank",
+        "score": 5,
+        "difficulty": 1,
+        "knowledge_point": "加法交换律与结合律",
+        "question": "计算 $368 + 231 + 132$。利用加法交换律可以先算 368 + 132，其和是 ___。",
+        "options": [],
+        "answer": "500",
+        "explanation": "$368 + 132 = 500$。验算：$500 - 132 = 368$ ✓。"
+      },
+      {
+        "id": 20,
+        "type": "fill_blank",
+        "score": 5,
+        "difficulty": 2,
+        "knowledge_point": "减法的简便运算性质",
+        "question": "仓库里有 900 袋水泥，第一天运走 248 袋，第二天运走 252 袋。还剩 ___ 袋。",
+        "options": [],
+        "answer": "400",
+        "explanation": "$900 - (248 + 252) = 900 - 500 = 400$。验算：$400 + 252 + 248 = 900$ ✓。"
+      },
+      {
+        "id": 21,
+        "type": "fill_blank",
+        "score": 5,
+        "difficulty": 3,
+        "knowledge_point": "乘法分配律及其逆运算",
+        "question": "计算 $102 \\times 34 - 2 \\times 34$ 的结果是 ___。",
+        "options": [],
+        "answer": "3400",
+        "explanation": "$(102 - 2) \\times 34 = 100 \\times 34 = 3400$。验算：$3468 - 68 = 3400$ ✓。"
+      },
+      {
+        "id": 22,
+        "type": "calculation",
+        "score": 5,
+        "difficulty": 1,
+        "knowledge_point": "乘法交换律与结合律",
+        "question": "$125 \\times 32 = ?$",
+        "options": [],
+        "answer": "4000",
+        "explanation": "$125 \\times 8 \\times 4 = 1000 \\times 4 = 4000$。验算：$4000 \\div 32 = 125$ ✓。"
+      },
+      {
+        "id": 23,
+        "type": "calculation",
+        "score": 5,
+        "difficulty": 3,
+        "knowledge_point": "乘法分配律及其逆运算",
+        "question": "$99 \\times 38 + 38 = ?$",
+        "options": [],
+        "answer": "3800",
+        "explanation": "$(99 + 1) \\times 38 = 100 \\times 38 = 3800$。验算：$3800 \\div 38 = 100$ ✓。"
+      }
+    ]
+  },
+  "knowledge_summary": [
+    {
+      "common_mistakes": [
+        "交换加数时漏掉某个加数，或误改运算符号。",
+        "把交换加数位置和改变加数分组混为一谈：交换律改变位置，结合律改变分组。",
+        "为了凑整而配错加数，或只计算凑整的两个数后漏加剩余的数。"
+      ],
+      "core_concept": "加法交换律：两个加数交换位置，和不变，如18+32=32+18。加法结合律：三个加数的顺序不变，只改变先计算哪两个数，和不变，如(18+32)+7=18+(32+7)。计算连加时，可以先观察能否通过交换和分组，让两个加数凑成整十或整百，再加上剩余的加数。",
+      "key_formula": "a+b=b+a；(a+b)+c=a+(b+c)。例如，26+14+9可以先算26+14，再加9。",
+      "point": "加法交换律与结合律",
+      "tips": "先确认每个加数都保留，再找能凑成整十或整百的加数；交换位置后，用括号标出先算的两个数。最后别忘了把剩余的加数加上。"
+    },
+    {
+      "common_mistakes": [
+        "把a-(b+c)误写成a-b+c；括号前是减号，括号里的两个数都要减。",
+        "把a-b-c改写成a-(b+c)时漏掉括号，或只把一个减数放进括号。"
+      ],
+      "core_concept": "一个数连续减去两个数，可以先把这两个减数相加，再从原数中减去它们的和；减去两个数的和，也可以改写成连续减去这两个数。例如，连续减去17和83，可以先算17+83=100，再从原数中减去100。",
+      "key_formula": "a-b-c=a-(b+c)；a-(b+c)=a-b-c。",
+      "point": "减法的简便运算性质",
+      "tips": "先观察两个减数的和是否容易计算，或能否凑成整十、整百。改写时确认两个减数都在括号内；去掉括号时，括号前是减号，括号内各项都用减号。计算后可用另一种写法核对。"
+    },
+    {
+      "common_mistakes": [
+        "误以为交换因数的位置会改变积；交换两个因数的位置，积不变。",
+        "把结合律误认为可以改变因数顺序；结合律改变的是三个因数的分组。",
+        "把因数拆成几个数相乘时，误把乘法写成加法；例如32=4×8，因此25×32=25×4×8。",
+        "看到25或125就急着凑整，忘了确认是否有4或8与它配对。"
+      ],
+      "core_concept": "乘法交换律：两个数相乘，交换因数的位置，积不变。乘法结合律：三个数相乘，改变因数的分组，积不变。计算时可以交换位置、重新分组，让容易计算的因数先相乘。例如25×4=100，125×8=1000。",
+      "key_formula": "a×b=b×a；(a×b)×c=a×(b×c)。例如25×4=100，125×8=1000。",
+      "point": "乘法交换律与结合律",
+      "tips": "先找能凑成整百或整千的因数组合，再交换位置或改变分组。最后检查原来的因数是否都保留、没有重复或遗漏。"
+    },
+    {
+      "point": "乘法分配律及其逆运算",
+      "core_concept": "两个数的和与一个数相乘，可以先把它们分别与这个数相乘，再相加。这是运算定律中的难点。逆运算则是提取相同的因数，将剩下的数相加再相乘，即“提取公因数”。",
+      "key_formula": "$(a + b) \\times c = a \\times c + b \\times c$",
+      "common_mistakes": [
+        "分配时漏掉括号里的某一项。如 $(100 + 1) \\times 45$ 错写成 $100 \\times 45 + 1$。",
+        "逆运算时提取公因数后忽略了系数为1的情况。如 $99 \\times 36 + 36$ 忘记写成 $36 \\times (99 + 1)$。"
+      ],
+      "tips": "分配律像发糖果：括号外的数字要发给括号里每一个数字，不能偏心只发第一个。"
+    },
+    {
+      "common_mistakes": [
+        "把两个除数相乘后，误把它们的积当作答案；还要用被除数除以这个积。",
+        "把a÷b÷c改写成a÷(b÷c)；连续除以两个数，合并除数时要用乘法。",
+        "省略括号，把a÷(b×c)写成a÷b×c；两种算式的运算顺序和结果可能不同。"
+      ],
+      "core_concept": "一个数连续除以两个不为0的数，等于这个数除以两个除数的积。例如，960÷8÷3=960÷(8×3)=960÷24=40。合并除数是改写算式的方法，最后仍要用被除数除以除数的积。",
+      "key_formula": "a÷b÷c=a÷(b×c)，其中b、c均不为0。计算步骤：先求两个除数的积，再用被除数除以这个积。",
+      "point": "连除的简便性质",
+      "tips": "先圈出被除数和两个除数；把两个除数相乘并用括号括起来；再计算被除数除以这个积。计算前观察除数的积是否容易算，并检查被除数能否整除这个积。"
+    },
+    {
+      "common_mistakes": [
+        "把改变因数顺序误认为乘法结合律；改变顺序用乘法交换律，改变括号位置用乘法结合律。",
+        "凑整后漏乘剩余因数，或把乘法误写成加法。",
+        "改动括号时漏掉或重复某个因数。"
+      ],
+      "core_concept": "乘法结合律表示三个数相乘时，改变括号的位置，积不变。例如，(6×5)×4=6×(5×4)。结合律只改变先算哪一组，不改变因数及乘法关系。需要调换因数顺序时，可以配合乘法交换律。",
+      "key_formula": "(a×b)×c=a×(b×c)。例如，计算7×25×4时，可以先把25和4结合，得到7×(25×4)。",
+      "point": "乘法结合律",
+      "tips": "先找容易相乘的因数组合，例如25和4、125和8；把它们结合起来先算，再乘剩余因数。算后核对：每个因数都用到一次，运算仍是乘法。"
+    }
+  ]
+}

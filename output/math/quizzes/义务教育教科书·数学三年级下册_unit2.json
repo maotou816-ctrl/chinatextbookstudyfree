@@ -1,0 +1,842 @@
+{
+  "textbook": "人教版小学数学三年级下册",
+  "unit": "除数是一位数的除法",
+  "unit_number": 2,
+  "unit_test": {
+    "title": "第二单元知识巩固卷",
+    "total_score": 143,
+    "time_minutes": 40,
+    "questions": [
+      {
+        "type": "true_false",
+        "score": 2,
+        "difficulty": 1,
+        "knowledge_point": "口算除法",
+        "question": "640÷8=8。",
+        "options": [],
+        "answer": "错",
+        "explanation": "640可以看成64个十。64÷8=8，所以64个十÷8=8个十，即640÷8=80，不是8。",
+        "id": 1
+      },
+      {
+        "id": 2,
+        "type": "true_false",
+        "score": 2,
+        "difficulty": 2,
+        "knowledge_point": "一位数除两位数、三位数的笔算",
+        "question": "在有余数的除法中，余数一定比除数小。",
+        "options": [],
+        "answer": "对",
+        "explanation": "根据除法的基本性质，余数必须小于除数，否则说明商小了，需要继续除。"
+      },
+      {
+        "type": "true_false",
+        "score": 2,
+        "difficulty": 1,
+        "knowledge_point": "商中间或末尾有0的除法",
+        "question": "0除以任何不是0的数都得0。",
+        "options": [],
+        "answer": "对",
+        "explanation": "除数不是0时，0除以这个数得0。因此题目中的说法正确；除数为0的情况不在“不是0的数”之中。",
+        "id": 3
+      },
+      {
+        "type": "true_false",
+        "score": 2,
+        "difficulty": 1,
+        "knowledge_point": "除法的验算",
+        "question": "验算有余数的除法时，可以用：商×除数+余数=被除数。",
+        "options": [],
+        "answer": "对",
+        "explanation": "有余数时，已经分出的数量是商×除数，还要加上剩下的余数，才是被除数。例如，商是6、除数是4、余数是3时，6×4+3=27，所以被除数应是27。",
+        "id": 4
+      },
+      {
+        "id": 5,
+        "type": "true_false",
+        "score": 2,
+        "difficulty": 2,
+        "knowledge_point": "一位数除两位数、三位数的笔算",
+        "question": "一个三位数除以一个一位数，商不一定是三位数。",
+        "options": [],
+        "answer": "对",
+        "explanation": "如果被除数的最高位小于除数，商就是两位数。例如 $100 \times 2 = 50$。"
+      },
+      {
+        "type": "choice",
+        "score": 5,
+        "difficulty": 1,
+        "knowledge_point": "口算除法",
+        "question": "一个影院有 240 个座位，每排有 8 个座位，一共有多少排？",
+        "options": [
+          "3",
+          "30",
+          "300",
+          "20"
+        ],
+        "answer": "30",
+        "explanation": "求240个座位每排坐8个能排成多少排，要算240÷8。240是24个十，24÷8=3，所以240÷8=3个十，即30排。验算：30×8=240。",
+        "id": 6
+      },
+      {
+        "id": 7,
+        "type": "choice",
+        "score": 5,
+        "difficulty": 1,
+        "knowledge_point": "一位数除两位数、三位数的笔算",
+        "question": "计算 $486 \times 2$ 时，商的最高位在什么位上？",
+        "options": [
+          "个位",
+          "十位",
+          "百位",
+          "千位"
+        ],
+        "answer": "百位",
+        "explanation": "因为被除数的最高位 4 大于 2，所以商的最高位在百位上。"
+      },
+      {
+        "type": "choice",
+        "score": 5,
+        "difficulty": 2,
+        "knowledge_point": "除法估算",
+        "question": "小红4分钟做了118道题，她每分钟大约做多少道？",
+        "options": [
+          "20",
+          "25",
+          "30",
+          "40"
+        ],
+        "answer": "30",
+        "explanation": "每分钟做的道数用118÷4估算。118接近120，且120能被4整除，所以估成120÷4=30。小红每分钟大约做30道题。",
+        "id": 8
+      },
+      {
+        "type": "choice",
+        "score": 5,
+        "difficulty": 1,
+        "knowledge_point": "商中间或末尾有0的除法",
+        "question": "60÷3的商末尾有几个0？",
+        "options": [
+          "0",
+          "1",
+          "2",
+          "3"
+        ],
+        "answer": "1",
+        "explanation": "60÷3=20，商是20，末尾有1个0。",
+        "id": 9
+      },
+      {
+        "type": "calculation",
+        "score": 5,
+        "difficulty": 2,
+        "knowledge_point": "除法的验算",
+        "question": "一次有余数的除法中，商是125，除数是4，余数是1。被除数是____。",
+        "options": [],
+        "answer": "501",
+        "explanation": "有余数的除法中，被除数等于商×除数+余数。125×4+1=500+1=501，所以被除数是501；余数1也小于除数4。",
+        "id": 10
+      },
+      {
+        "id": 11,
+        "type": "choice",
+        "score": 5,
+        "difficulty": 2,
+        "knowledge_point": "一位数除两位数、三位数的笔算",
+        "question": "把 720 块饼干平均分给 6 个班，每个班分到多少块？",
+        "options": [
+          "12",
+          "120",
+          "102",
+          "1200"
+        ],
+        "answer": "120",
+        "explanation": "$720 \times 6 = 120$。笔算过程省略，验算：$120 \times 6 = 720$。"
+      },
+      {
+        "type": "choice",
+        "score": 5,
+        "difficulty": 2,
+        "knowledge_point": "口算除法",
+        "question": "下面算式中，商正确的是：",
+        "options": [
+          "72÷3=24",
+          "84÷4=22",
+          "96÷3=31",
+          "88÷2=42"
+        ],
+        "answer": "72÷3=24",
+        "explanation": "72÷3=24，因为3×24=72。其余算式的商不正确：84÷4=21，96÷3=32，88÷2=44。逐一用乘法口诀计算并检查商与除数的乘积，可以判断只有72÷3=24正确。",
+        "id": 12
+      },
+      {
+        "type": "choice",
+        "score": 5,
+        "difficulty": 2,
+        "knowledge_point": "商中间或末尾有0的除法",
+        "question": "804÷4的商中间有几个0？",
+        "options": [
+          "0",
+          "2",
+          "1",
+          "3"
+        ],
+        "answer": "1",
+        "explanation": "804÷4=201。商的十位是0，百位和个位不是0，所以商中间有1个0。竖式中，百位上的8除以4得2；十位上的0除以4得0，要在商的十位写0；个位上的4除以4得1。",
+        "id": 13
+      },
+      {
+        "type": "choice",
+        "score": 5,
+        "difficulty": 2,
+        "knowledge_point": "除法估算",
+        "question": "298÷6的商大约是多少？",
+        "options": [
+          "40",
+          "50",
+          "60",
+          "70"
+        ],
+        "answer": "50",
+        "explanation": "298接近300，300能被6整除。把298÷6估成300÷6=50，所以商大约是50。",
+        "id": 14
+      },
+      {
+        "id": 15,
+        "type": "choice",
+        "score": 5,
+        "difficulty": 1,
+        "knowledge_point": "一位数除两位数、三位数的笔算",
+        "question": "一个数除以 7，商是 15，余数是 6，这个数是多少？",
+        "options": [
+          "105",
+          "111",
+          "99",
+          "112"
+        ],
+        "answer": "111",
+        "explanation": "$15 \times 7 + 6 = 105 + 6 = 111$。"
+      },
+      {
+        "id": 16,
+        "type": "choice",
+        "score": 5,
+        "difficulty": 3,
+        "knowledge_point": "一位数除两位数、三位数的笔算",
+        "question": "要使 $\\square 35 \times 5$ 的商是两位数，$\\square$ 里最大填几？",
+        "options": [
+          "4",
+          "5",
+          "6",
+          "9"
+        ],
+        "answer": "4",
+        "explanation": "商是两位数，则百位数字必须小于除数 5。$\\\\square < 5$，最大填 4。"
+      },
+      {
+        "type": "choice",
+        "score": 5,
+        "difficulty": 1,
+        "knowledge_point": "口算除法",
+        "question": "400 里包含多少个 8？",
+        "options": [
+          "5",
+          "50",
+          "500",
+          "80"
+        ],
+        "answer": "50",
+        "explanation": "求400里包含多少个8，要算400÷8。因为8×50=400，所以400÷8=50。",
+        "id": 17
+      },
+      {
+        "type": "choice",
+        "score": 5,
+        "difficulty": 2,
+        "knowledge_point": "商中间或末尾有0的除法",
+        "question": "下面哪个算式的商末尾是0？",
+        "options": [
+          "630÷6",
+          "455÷5",
+          "123÷3",
+          "720÷4"
+        ],
+        "answer": "720÷4",
+        "explanation": "630÷6=105，455÷5=91，123÷3=41，720÷4=180。只有180的末尾是0，所以选720÷4。",
+        "id": 18
+      },
+      {
+        "type": "fill_blank",
+        "score": 5,
+        "difficulty": 1,
+        "knowledge_point": "口算除法",
+        "question": "学校买来 180 本新书，平均分给 9 个班，每个班分 ___ 本。",
+        "options": [],
+        "answer": "20",
+        "explanation": "180本平均分给9个班，要算180÷9。把180看成18个十，18÷9=2，所以每班分2个十，即20本。验算：20×9=180。",
+        "id": 19
+      },
+      {
+        "id": 20,
+        "type": "fill_blank",
+        "score": 5,
+        "difficulty": 2,
+        "knowledge_point": "一位数除两位数、三位数的笔算",
+        "question": "542 是 2 的 ___ 倍。",
+        "options": [],
+        "answer": "271",
+        "explanation": "$542 \times 2 = 271$。验算：$271 \times 2 = 542$ ✓。"
+      },
+      {
+        "id": 21,
+        "type": "fill_blank",
+        "score": 5,
+        "difficulty": 3,
+        "knowledge_point": "一位数除两位数、三位数的笔算",
+        "question": "一个数除以 8，商是 12，余数最大可以是 ___ 。",
+        "options": [],
+        "answer": "7",
+        "explanation": "余数必须比除数小。除数是 8，余数最大是 $8 - 1 = 7$。验算：$7 < 8$ ✓。"
+      },
+      {
+        "id": 22,
+        "type": "calculation",
+        "score": 5,
+        "difficulty": 1,
+        "knowledge_point": "一位数除两位数、三位数的笔算",
+        "question": "计算：$48 \times 4 = ?$",
+        "options": [],
+        "answer": "12",
+        "explanation": "$48 \times 4 = 12$。验算：$12 \times 4 = 48$ ✓。"
+      },
+      {
+        "type": "calculation",
+        "score": 5,
+        "difficulty": 2,
+        "knowledge_point": "商中间或末尾有0的除法",
+        "question": "计算：621÷3=",
+        "options": [],
+        "answer": "207",
+        "explanation": "从高位算起：6个百除以3得2个百；十位上的2小于除数3，不够商1，要在商的十位写0；再把个位上的1落下来，与2合成21，21÷3=7。因此621÷3=207。",
+        "id": 23
+      },
+      {
+        "type": "calculation",
+        "score": 5,
+        "difficulty": 2,
+        "knowledge_point": "口算除法",
+        "question": "直接口算：64÷2=___。",
+        "options": [],
+        "answer": "32",
+        "explanation": "把64拆成60和4。60÷2=30，4÷2=2，30+2=32，所以64÷2=32。验算：32×2=64。",
+        "id": 24
+      },
+      {
+        "type": "choice",
+        "score": 5,
+        "difficulty": 2,
+        "knowledge_point": "除法估算",
+        "question": "估算241÷8时，哪种估法既接近241又方便口算？",
+        "options": [
+          "200÷8=25",
+          "280÷8=35",
+          "320÷8=40",
+          "240÷8=30"
+        ],
+        "answer": "240÷8=30",
+        "explanation": "240离241只差1，而且240能被8整除，因此可以把241÷8估成240÷8=30。其他选项中的被除数离241更远，不如240合适。",
+        "id": 25
+      },
+      {
+        "type": "fill_blank",
+        "score": 5,
+        "difficulty": 2,
+        "knowledge_point": "除法估算",
+        "question": "估算782÷8时，把782看成800，商大约是____。",
+        "options": [],
+        "answer": "100",
+        "explanation": "题目把782看成800，且800能被8整除，所以计算800÷8=100。782÷8的商大约是100。",
+        "id": 26
+      },
+      {
+        "type": "choice",
+        "score": 5,
+        "difficulty": 3,
+        "knowledge_point": "除法估算",
+        "question": "估算463÷7时，下面哪种估法最合适？",
+        "options": [
+          "490÷7=70",
+          "420÷7=60",
+          "350÷7=50",
+          "560÷7=80"
+        ],
+        "answer": "490÷7=70",
+        "explanation": "490离463最近，且490能被7整除，因此可把463÷7估成490÷7=70。这样得到的估算结果最合适。",
+        "id": 27
+      },
+      {
+        "type": "fill_blank",
+        "score": 5,
+        "difficulty": 3,
+        "knowledge_point": "除法估算",
+        "question": "学校把183本练习册平均分给6个班，每个班大约分到____本。（把183看成180估算）",
+        "options": [],
+        "answer": "30",
+        "explanation": "每个班分到的本数用183÷6估算。题目要求把183看成180，180÷6=30，所以每个班大约分到30本。",
+        "id": 28
+      },
+      {
+        "type": "choice",
+        "score": 3,
+        "difficulty": 2,
+        "knowledge_point": "除法的验算",
+        "question": "用哪道算式可以验算72÷8=9？",
+        "options": [
+          "72×8=9",
+          "9+8=72",
+          "72÷9=8余1",
+          "9×8=72"
+        ],
+        "answer": "9×8=72",
+        "explanation": "72÷8=9中，商是9，除数是8，被除数是72。没有余数时，用商乘除数验算；9×8=72，等于被除数，因此这道算式可以验算。",
+        "id": 29
+      },
+      {
+        "type": "calculation",
+        "score": 3,
+        "difficulty": 2,
+        "knowledge_point": "除法的验算",
+        "question": "一次有余数的除法中，被除数是50，商是8，除数是6。余数是____。",
+        "options": [],
+        "answer": "2",
+        "explanation": "被除数减去商与除数的乘积就是余数。8×6=48，50−48=2，所以余数是2；2小于除数6，符合有余数除法的要求。",
+        "id": 30
+      },
+      {
+        "type": "choice",
+        "score": 4,
+        "difficulty": 3,
+        "knowledge_point": "除法的验算",
+        "question": "下面哪道除法虽然“商×除数+余数”等于被除数，但余数不符合要求？",
+        "options": [
+          "41÷5=8余1",
+          "50÷6=7余8",
+          "44÷5=8余4",
+          "29÷4=7余1"
+        ],
+        "answer": "50÷6=7余8",
+        "explanation": "有余数的除法要同时满足商×除数+余数=被除数和余数小于除数。50÷6=7余8的乘加结果是7×6+8=50，但余数8不小于除数6，所以这个除法结果不符合要求。其余各题的余数都小于除数，且乘加结果等于被除数。",
+        "id": 31
+      },
+      {
+        "type": "true_false",
+        "score": 3,
+        "difficulty": 2,
+        "knowledge_point": "除法的验算",
+        "question": "验算有余数的除法时，如果“商×除数+余数”等于被除数，即使余数等于除数，结果也正确。",
+        "options": [],
+        "answer": "错",
+        "explanation": "有余数的除法除了要满足商×除数+余数=被除数，还必须满足余数小于除数。余数等于除数时，说明还能再分出一份，原来的商和余数不正确，所以题目中的说法错误。",
+        "id": 32
+      },
+      {
+        "type": "choice",
+        "score": 5,
+        "difficulty": 3,
+        "knowledge_point": "商中间或末尾有0的除法",
+        "question": "计算426÷4时，百位算完后，十位上的数是2。因为2小于除数4，接下来应该怎样做？",
+        "options": [
+          "把2直接落下来，和个位上的6合成26，不在商里写0",
+          "在商的十位写0，再把个位上的6落下来继续除",
+          "在商的个位写0，然后结束计算",
+          "把十位上的2改成0，再继续计算"
+        ],
+        "answer": "在商的十位写0，再把个位上的6落下来继续除",
+        "explanation": "百位上的4除以4得1，商的百位写1。十位上的2小于除数4，不够商1，因此必须在商的十位写0占位；再落下个位上的6，与2合成26继续除。按数位顺序计算，不能跳过十位。",
+        "id": 33
+      }
+    ]
+  },
+  "exam": {
+    "title": "第二单元综合能力测试",
+    "total_score": 100,
+    "time_minutes": 60,
+    "questions": [
+      {
+        "id": 1,
+        "type": "true_false",
+        "score": 2,
+        "difficulty": 1,
+        "knowledge_point": "口算除法",
+        "question": "$400 \times 5$ 的商是 8。",
+        "options": [],
+        "answer": "错",
+        "explanation": "$400 \times 5 = 80$。商应该是 80。"
+      },
+      {
+        "id": 2,
+        "type": "true_false",
+        "score": 2,
+        "difficulty": 2,
+        "knowledge_point": "一位数除两位数、三位数的笔算",
+        "question": "三位数除以一位数，商一定是三位数。",
+        "options": [],
+        "answer": "错",
+        "explanation": "商可能是三位数也可能是两位数。例如 $120 \times 6 = 20$。"
+      },
+      {
+        "id": 3,
+        "type": "true_false",
+        "score": 2,
+        "difficulty": 2,
+        "knowledge_point": "商中间或末尾有0的除法",
+        "question": "被除数的末尾有 0，商的末尾一定有 0。",
+        "options": [],
+        "answer": "错",
+        "explanation": "例如 $10 \times 2 = 5$，商的末尾没有 0。"
+      },
+      {
+        "id": 4,
+        "type": "true_false",
+        "score": 2,
+        "difficulty": 1,
+        "knowledge_point": "除法估算",
+        "question": "估算 $213 \times 7$ 时，可以把 213 看作 210 来估算。",
+        "options": [],
+        "answer": "对",
+        "explanation": "把 213 看作接近的 210，口算简单且接近原值，$210 \times 7 = 30$。"
+      },
+      {
+        "id": 5,
+        "type": "true_false",
+        "score": 2,
+        "difficulty": 3,
+        "knowledge_point": "商中间或末尾有0的除法",
+        "question": "被除数中间有 0，商中间也一定有 0。",
+        "options": [],
+        "answer": "错",
+        "explanation": "例如 $102 \times 3 = 34$，商中间没有 0。"
+      },
+      {
+        "id": 6,
+        "type": "choice",
+        "score": 5,
+        "difficulty": 1,
+        "knowledge_point": "口算除法",
+        "question": "200 张纸平均分给 4 个同学，每人分几张？",
+        "options": [
+          "5",
+          "50",
+          "40",
+          "25"
+        ],
+        "answer": "50",
+        "explanation": "$200 \times 4 = 50$。验算：$50 \times 4 = 200$。"
+      },
+      {
+        "id": 7,
+        "type": "choice",
+        "score": 5,
+        "difficulty": 2,
+        "knowledge_point": "一位数除两位数、三位数的笔算",
+        "question": "$515 \times 5$ 的商是：",
+        "options": [
+          "103",
+          "13",
+          "130",
+          "100"
+        ],
+        "answer": "103",
+        "explanation": "$5 \times 5 = 1$，$1 \times 5$ 不够除，商 0 占位，$15 \times 5 = 3$，结果为 103。"
+      },
+      {
+        "id": 8,
+        "type": "choice",
+        "score": 5,
+        "difficulty": 2,
+        "knowledge_point": "除法估算",
+        "question": "一辆车 3 小时行驶了 238 千米，它每小时大约行驶多少千米？",
+        "options": [
+          "60",
+          "70",
+          "80",
+          "90"
+        ],
+        "answer": "80",
+        "explanation": "$238 \times 3 \times 240 \times 3 = 80$。"
+      },
+      {
+        "id": 9,
+        "type": "choice",
+        "score": 5,
+        "difficulty": 1,
+        "knowledge_point": "一位数除两位数、三位数的笔算",
+        "question": "三位数除以一位数，商最高位在十位上，被除数的最高位数字：",
+        "options": [
+          "大于除数",
+          "等于除数",
+          "小于除数",
+          "无法确定"
+        ],
+        "answer": "小于除数",
+        "explanation": "被除数最高位小于除数时，首位不够除，商向后退一位，最高位就在十位上。"
+      },
+      {
+        "id": 10,
+        "type": "choice",
+        "score": 5,
+        "difficulty": 2,
+        "knowledge_point": "除法的验算",
+        "question": "验算有余数的除法，下列等式正确的是：",
+        "options": [
+          "商 \times 除数 = 被除数",
+          "商 + 余数 = 被除数",
+          "商 \times 除数 + 余数 = 被除数",
+          "被除数 \times 除数 = 商"
+        ],
+        "answer": "商 \times 除数 + 余数 = 被除数",
+        "explanation": "这是标准的有余数除法验算规律。"
+      },
+      {
+        "id": 11,
+        "type": "choice",
+        "score": 5,
+        "difficulty": 3,
+        "knowledge_point": "商中间或末尾有0的除法",
+        "question": "要使 $6\\square2 \times 6$ 的商中间有 0，且没有余数，$\\square$ 里应填：",
+        "options": [
+          "0",
+          "1",
+          "2",
+          "3"
+        ],
+        "answer": "1",
+        "explanation": "填 1 时，$612 \times 6 = 102$，符合商中间有0且整除。"
+      },
+      {
+        "id": 12,
+        "type": "choice",
+        "score": 5,
+        "difficulty": 2,
+        "knowledge_point": "一位数除两位数、三位数的笔算",
+        "question": "从 880 里连续减去多少个 8，结果是 0？",
+        "options": [
+          "11",
+          "110",
+          "101",
+          "88"
+        ],
+        "answer": "110",
+        "explanation": "连续减去多少个 8 等于 0，就是求 880 里面有多少个 8。$880 \times 8 = 110$。"
+      },
+      {
+        "id": 13,
+        "type": "choice",
+        "score": 5,
+        "difficulty": 3,
+        "knowledge_point": "除法的验算",
+        "question": "在除法算式中，除数是 9，商是 31，余数最大时，被除数是：",
+        "options": [
+          "279",
+          "287",
+          "288",
+          "280"
+        ],
+        "answer": "287",
+        "explanation": "余数最大为 $9 - 1 = 8$。被除数为 $31 \times 9 + 8 = 279 + 8 = 287$。"
+      },
+      {
+        "id": 14,
+        "type": "choice",
+        "score": 5,
+        "difficulty": 1,
+        "knowledge_point": "口算除法",
+        "question": "3000 除以 6 的商是多少？",
+        "options": [
+          "5",
+          "50",
+          "500",
+          "5000"
+        ],
+        "answer": "500",
+        "explanation": "$30 \times 6 = 5$，后面补两个 0，结果为 500。"
+      },
+      {
+        "id": 15,
+        "type": "choice",
+        "score": 5,
+        "difficulty": 2,
+        "knowledge_point": "除法估算",
+        "question": "下列哪个算式的商最接近 70？",
+        "options": [
+          "254 \times 5",
+          "400 \times 6",
+          "488 \times 7",
+          "210 \times 3"
+        ],
+        "answer": "488 \times 7",
+        "explanation": "$488 \times 7 \times 490 \times 7 = 70$。其他选项：$250 \times 5 = 50$，$400 \times 6 \times 66$，$210 \times 3 = 70$（但 210/3 刚好等于 70，从估算角度 488/7 也非常接近）。"
+      },
+      {
+        "id": 16,
+        "type": "choice",
+        "score": 5,
+        "difficulty": 1,
+        "knowledge_point": "一位数除两位数、三位数的笔算",
+        "question": "把 124 朵花平均插在 4 个花瓶里，每个花瓶插多少朵？",
+        "options": [
+          "31",
+          "30",
+          "41",
+          "21"
+        ],
+        "answer": "31",
+        "explanation": "$124 \times 4 = 31$。"
+      },
+      {
+        "id": 17,
+        "type": "choice",
+        "score": 5,
+        "difficulty": 3,
+        "knowledge_point": "一位数除两位数、三位数的笔算",
+        "question": "花店有 325 枝玫瑰，每 7 枝扎成一束，最多可以扎成多少束？",
+        "options": [
+          "46",
+          "47",
+          "45",
+          "40"
+        ],
+        "answer": "46",
+        "explanation": "$325 \times 7 = 46$ 余 3。最多扎成 46 束。"
+      },
+      {
+        "id": 18,
+        "type": "choice",
+        "score": 5,
+        "difficulty": 1,
+        "knowledge_point": "口算除法",
+        "question": "小明每分钟能写 3 个大字，写 90 个大字需要多少分钟？",
+        "options": [
+          "3",
+          "30",
+          "270",
+          "300"
+        ],
+        "answer": "30",
+        "explanation": "$90 \times 3 = 30$。"
+      },
+      {
+        "id": 19,
+        "type": "fill_blank",
+        "score": 5,
+        "difficulty": 1,
+        "knowledge_point": "一位数除两位数、三位数的笔算",
+        "question": "560 是 7 的 ___ 倍。",
+        "options": [],
+        "answer": "80",
+        "explanation": "$560 \times 7 = 80$。验算：$80 \times 7 = 560$ ✓。"
+      },
+      {
+        "id": 20,
+        "type": "fill_blank",
+        "score": 5,
+        "difficulty": 2,
+        "knowledge_point": "一位数除两位数、三位数的笔算",
+        "question": "三年级共有 248 名学生，分 4 批去参观博物馆，平均每批去 ___ 人。",
+        "options": [],
+        "answer": "62",
+        "explanation": "$248 \times 4 = 62$（人）。验算：$62 \times 4 = 248$ ✓。"
+      },
+      {
+        "id": 21,
+        "type": "fill_blank",
+        "score": 5,
+        "difficulty": 3,
+        "knowledge_point": "除法的验算",
+        "question": "一个数除以 5，商是 120，余数是 4，这个数是 ___ 。",
+        "options": [],
+        "answer": "604",
+        "explanation": "$120 \times 5 + 4 = 600 + 4 = 604$。验算：$604 \times 5 = 120$ 余 4 ✓。"
+      },
+      {
+        "id": 22,
+        "type": "calculation",
+        "score": 5,
+        "difficulty": 1,
+        "knowledge_point": "口算除法",
+        "question": "计算：$640 \times 8 = ?$",
+        "options": [],
+        "answer": "80",
+        "explanation": "$640 \times 8 = 80$。验算：$80 \times 8 = 640$ ✓。"
+      },
+      {
+        "id": 23,
+        "type": "calculation",
+        "score": 5,
+        "difficulty": 2,
+        "knowledge_point": "商中间或末尾有0的除法",
+        "question": "计算：$816 \times 4 = ?$",
+        "options": [],
+        "answer": "204",
+        "explanation": "$816 \times 4 = 204$。验算：$204 \times 4 = 816$ ✓。"
+      }
+    ]
+  },
+  "knowledge_summary": [
+    {
+      "point": "口算除法",
+      "core_concept": "整十、整百数除以一位数，可以看成若干个十或百来平均分，再按位值写出商。例如，560÷7：把560看成56个十，56÷7=8，所以560÷7=8个十，也就是80。两位数除以一位数时，可以把两位数拆成整十数和个位数分别计算；只有两部分都能被除数整除时，才可以直接把两个商相加。例如，48÷2可以算40÷2=20、8÷2=4，再算20+4=24。",
+      "key_formula": "整十、整百数除以一位数：先把被除数看成若干个十或百来除，再按位值写商。两位数除以一位数：若整十部分和个位部分都能整除，可分别相除后把商相加。计算后可用“商×除数=被除数”验算。",
+      "tips": "先看被除数的数位和末尾的0，再选择口算方法。算出几个十或百后，要按位值写出商；拆分两位数计算时，确认拆出的两部分都能被除数整除，最后可以用乘法验算。",
+      "common_mistakes": [
+        "把整十数或整百数中的0漏写或多写，例如只写出几个十对应的数字，却忘记商还表示几个十。",
+        "拆分两位数后，不检查每一部分是否能整除，就直接把两个商相加；不能整除时，不能这样直接计算。",
+        "只计算被除数中的数字，忽略数位代表的位值，导致商的大小不对。"
+      ]
+    },
+    {
+      "point": "除法估算",
+      "core_concept": "除法估算时，可以把被除数看成附近、又方便用除数整除的数，再口算商。例如，352÷7可以把352看成350，估成350÷7=50，所以商大约是50。估算结果是大致的数，不一定等于准确商。",
+      "key_formula": "估算方法：被除数÷除数≈附近的整十、整百数或几百几十数÷除数，再口算。",
+      "tips": "先看清题目要估算什么；再找被除数附近、能被除数整除的数；最后口算并检查估算结果是否合理。",
+      "common_mistakes": [
+        "只把被除数四舍五入，却没有检查这个近似数是否方便除，导致口算困难。",
+        "把被除数和除数混淆，或把除法估算误写成乘法。",
+        "把估算结果当作准确商，忽略了题目问的是“大约”。"
+      ]
+    },
+    {
+      "point": "一位数除两位数、三位数的笔算",
+      "core_concept": "除法笔算要从高位算起。如果最高位不够除，就看前两位。每一步求出的余数必须比除数小。求出一位商后，若不够商 1 且不是最高位，必须商 0 占位。",
+      "key_formula": "被除数最高位 \times 除数 < 1 \text{ 时，商的位数减少一位}",
+      "common_mistakes": [
+        "漏写余数",
+        "余数比除数大却没发现",
+        "计算过程中数位没有对齐"
+      ],
+      "tips": "笔算四步走：一商（试商）、二乘（相乘）、三减（相减）、四比（余数比除数小）。"
+    },
+    {
+      "point": "除法的验算",
+      "core_concept": "乘法和除法互为逆运算，可以用乘法检查除法结果。没有余数时，商×除数应等于被除数；有余数时，商×除数+余数应等于被除数，而且余数必须小于除数。例如，37÷5=7余2，可以用7×5+2=37验算，并检查2<5。",
+      "key_formula": "没有余数：商×除数=被除数。有余数：商×除数+余数=被除数，且余数<除数。",
+      "tips": "先用商乘除数，再根据有没有余数决定是否加上余数。最后看结果是否等于被除数；有余数时，还要检查余数是否小于除数。",
+      "common_mistakes": [
+        "有余数时只算商×除数，忘记加上余数。",
+        "只检查乘加结果等于被除数，却漏查余数是否小于除数。",
+        "把商和除数的位置弄混，或把余数加错。"
+      ]
+    },
+    {
+      "point": "商中间或末尾有0的除法",
+      "core_concept": "除数不是0时，0除以这个数得0。用竖式计算时，从被除数的高位除起；某一位上的数与前一步余数合起来不够除时，要在商的相应数位写0占位，不能跳过。例如，602÷2=301：6个百除以2得3个百，0个十除以2得0个十，2个一除以2得1个一。",
+      "key_formula": "0÷a=0（a≠0）；验算没有余数的除法：商×除数=被除数。",
+      "tips": "按被除数的数位从高到低计算：试商、相乘、相减，再检查余数是否小于除数。每处理一位被除数，都要在商的对应位置写一位；不够商1时写0占位。",
+      "common_mistakes": [
+        "中间一位不够除时跳过不写，导致商的数位错位，例如把商写成两位数而不是三位数。",
+        "把“0除以非0数得0”误认为“0可以作除数”；除数不能是0。",
+        "末尾一位不够除时，漏写商末尾的0，或没有检查最终余数。"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,802 @@
+{
+  "textbook": "PEP Primary English Book 7 (Grade 6 Upper)",
+  "unit": "How can I get there?",
+  "unit_number": 1,
+  "unit_test": {
+    "title": "Unit 1 Standard Test",
+    "total_score": 115,
+    "time_minutes": 40,
+    "questions": [
+      {
+        "answer": "对",
+        "difficulty": 1,
+        "explanation": "hospital的中文意思是“医院”。",
+        "knowledge_point": "公共场所词汇识别",
+        "options": [],
+        "question": "'hospital' 的中文意思是“医院”。",
+        "score": 2,
+        "type": "true_false",
+        "id": 1
+      },
+      {
+        "answer": "错",
+        "difficulty": 1,
+        "explanation": "next to 表示紧邻、在……旁边；behind 才表示在……后面。",
+        "knowledge_point": "特定地点的方位描述",
+        "options": [],
+        "question": "'next to' 表示在……后面。",
+        "score": 2,
+        "type": "true_false",
+        "id": 2
+      },
+      {
+        "answer": "对",
+        "difficulty": 1,
+        "explanation": "turn left 是固定短语，表示“左转”。",
+        "knowledge_point": "指路指令与方位短语",
+        "options": [],
+        "question": "'turn left' 是左转的意思。",
+        "score": 2,
+        "type": "true_false",
+        "id": 3
+      },
+      {
+        "answer": "对",
+        "difficulty": 2,
+        "explanation": "Where is the ...? 是询问某个地点在哪里的常用句型。",
+        "knowledge_point": "询问地点与路线的句型",
+        "options": [],
+        "question": "询问“书店在哪？”可以说“Where is the bookstore?”",
+        "score": 2,
+        "type": "true_false",
+        "id": 4
+      },
+      {
+        "answer": "错",
+        "difficulty": 2,
+        "explanation": "Go straight 表示“直行”；“向右转”是 turn right。",
+        "knowledge_point": "指路指令与方位短语",
+        "options": [],
+        "question": "'Go straight' 意为向右转。",
+        "score": 2,
+        "type": "true_false",
+        "id": 5
+      },
+      {
+        "answer": "bookstore",
+        "difficulty": 1,
+        "explanation": "bookstore表示“书店”，想买书可以去书店。",
+        "knowledge_point": "公共场所词汇识别",
+        "options": [
+          "hospital",
+          "cinema",
+          "bookstore",
+          "museum"
+        ],
+        "question": "I want to buy some books. I can go to the ______.",
+        "score": 5,
+        "type": "choice",
+        "id": 6
+      },
+      {
+        "answer": "next to",
+        "difficulty": 1,
+        "explanation": "side by side 表示并排、相邻，因此用 next to。",
+        "knowledge_point": "特定地点的方位描述",
+        "options": [
+          "next to",
+          "on",
+          "at",
+          "in"
+        ],
+        "question": "The post office is ______ the cinema. They are side by side.",
+        "score": 5,
+        "type": "choice",
+        "id": 7
+      },
+      {
+        "answer": "Where",
+        "difficulty": 2,
+        "explanation": "询问地点位置用 Where，句子意为“科学博物馆在哪里？”。",
+        "knowledge_point": "询问地点与路线的句型",
+        "options": [
+          "What",
+          "Where",
+          "Who",
+          "When"
+        ],
+        "question": "______ is the science museum?",
+        "score": 5,
+        "type": "choice",
+        "id": 8
+      },
+      {
+        "answer": "at",
+        "difficulty": 1,
+        "explanation": "表示在某个地点转弯时，常用 turn left/right at + 地点。",
+        "knowledge_point": "指路指令与方位短语",
+        "options": [
+          "on",
+          "in",
+          "at",
+          "to"
+        ],
+        "question": "Turn left ______ the bookstore.",
+        "score": 5,
+        "type": "choice",
+        "id": 9
+      },
+      {
+        "answer": "can",
+        "difficulty": 2,
+        "explanation": "How can I get to ...? 用来询问“我怎样才能到……？”，can 后接动词原形 get。",
+        "knowledge_point": "询问地点与路线的句型",
+        "options": [
+          "am",
+          "does",
+          "do",
+          "can"
+        ],
+        "question": "How ______ I get to the museum?",
+        "score": 5,
+        "type": "choice",
+        "id": 10
+      },
+      {
+        "answer": "restaurant",
+        "difficulty": 1,
+        "explanation": "restaurant表示“餐馆”，饿了可以去餐馆吃饭。",
+        "knowledge_point": "公共场所词汇识别",
+        "options": [
+          "restaurant",
+          "school",
+          "park",
+          "zoo"
+        ],
+        "question": "I'm hungry. Is there a ______ near here?",
+        "score": 5,
+        "type": "choice",
+        "id": 11
+      },
+      {
+        "answer": "next",
+        "difficulty": 2,
+        "explanation": "固定搭配是 next to，句子中 to 已经给出，因此空格填 next。",
+        "knowledge_point": "特定地点的方位描述",
+        "options": [
+          "near",
+          "next",
+          "behind",
+          "front"
+        ],
+        "question": "The park is ______ to the library.",
+        "score": 5,
+        "type": "choice",
+        "id": 12
+      },
+      {
+        "answer": "museum",
+        "difficulty": 1,
+        "explanation": "science museum表示“科学博物馆”，可以在里面看到科学展品或机器人。",
+        "knowledge_point": "公共场所词汇识别",
+        "options": [
+          "office",
+          "museum",
+          "cinema",
+          "hospital"
+        ],
+        "question": "You can see many robots in the science ______.",
+        "score": 5,
+        "type": "choice",
+        "id": 13
+      },
+      {
+        "answer": "crossing",
+        "difficulty": 3,
+        "explanation": "crossing 是“十字路口、交叉口”；at the first crossing 表示“在第一个十字路口”。",
+        "knowledge_point": "指路指令与方位短语",
+        "options": [
+          "cross",
+          "crossing",
+          "crossed",
+          "crosses"
+        ],
+        "question": "Turn right at the first ______.",
+        "score": 5,
+        "type": "choice",
+        "id": 14
+      },
+      {
+        "answer": "there is",
+        "difficulty": 2,
+        "explanation": "Is there ...? 的肯定回答是 Yes, there is.，用 there is 呼应问句。",
+        "knowledge_point": "询问地点与路线的句型",
+        "options": [
+          "there is",
+          "it is",
+          "this is",
+          "there are"
+        ],
+        "question": "Is there a cinema near here? Yes, ______.",
+        "score": 5,
+        "type": "choice",
+        "id": 15
+      },
+      {
+        "answer": "post",
+        "difficulty": 1,
+        "explanation": "post office表示“邮局”，send letters意为“寄信”。",
+        "knowledge_point": "公共场所词汇识别",
+        "options": [],
+        "question": "You can send letters in the ______ office.",
+        "score": 5,
+        "type": "fill_blank_text",
+        "id": 16
+      },
+      {
+        "answer": "straight",
+        "difficulty": 1,
+        "explanation": "go straight 是“直行”的意思。",
+        "knowledge_point": "指路指令与方位短语",
+        "options": [],
+        "question": "Go ______ and you can find it.",
+        "score": 5,
+        "type": "fill_blank_text",
+        "id": 17
+      },
+      {
+        "answer": "behind",
+        "difficulty": 2,
+        "explanation": "behind 表示“在……后面”，符合括号中的提示。",
+        "knowledge_point": "特定地点的方位描述",
+        "options": [],
+        "question": "The hospital is ______ the bookstore. (在……后面)",
+        "score": 5,
+        "type": "fill_blank_text",
+        "id": 18
+      },
+      {
+        "answer": "cinema",
+        "difficulty": 1,
+        "explanation": "cinema表示“电影院”，see a film意为“看电影”。",
+        "knowledge_point": "公共场所词汇识别",
+        "options": [],
+        "question": "We can see a film in the ______.",
+        "score": 5,
+        "type": "fill_blank_text",
+        "id": 19
+      },
+      {
+        "answer": "博物馆",
+        "difficulty": 1,
+        "explanation": "museum 的意思是“博物馆”，通常可以参观展品。注意不要与表示“电影院”的 cinema 混淆。",
+        "knowledge_point": "公共场所词汇识别",
+        "options": [
+          "博物馆",
+          "书店",
+          "医院",
+          "电影院"
+        ],
+        "question": "museum 是什么意思？",
+        "score": 5,
+        "type": "choice",
+        "id": 20
+      },
+      {
+        "answer": "在……旁边",
+        "difficulty": 2,
+        "explanation": "“next to”表示“在……旁边”，用来说明两个地点紧挨着。",
+        "knowledge_point": "指路指令与方位短语",
+        "options": [
+          "离……远",
+          "直行",
+          "在……旁边",
+          "左转"
+        ],
+        "question": "What does “next to” mean?",
+        "score": 5,
+        "type": "choice",
+        "id": 21
+      },
+      {
+        "answer": "Where,is,the,museum",
+        "difficulty": 2,
+        "explanation": "疑问句语序为疑问词 Where + be 动词 is + 地点 the museum。",
+        "knowledge_point": "询问地点与路线的句型",
+        "options": [
+          "is",
+          "Where",
+          "museum",
+          "the"
+        ],
+        "question": "Arrange the words to make a sentence.",
+        "score": 5,
+        "type": "fill_blank_text",
+        "id": 22
+      },
+      {
+        "answer": "Turn left at the bookstore.",
+        "difficulty": 3,
+        "explanation": "祈使句以动词原形开头。Turn left at the bookstore. 意为“在书店左转”。",
+        "knowledge_point": "指路指令与方位短语",
+        "options": [
+          "Turn left at the bookstore.",
+          "Go straight at the bookstore.",
+          "Turn right next to the bookstore.",
+          "The bookstore is far from here."
+        ],
+        "question": "Which sentence means “在书店左转”？",
+        "score": 5,
+        "type": "choice",
+        "id": 23
+      },
+      {
+        "answer": "in front of",
+        "difficulty": 1,
+        "explanation": "in front of 表示“在……前面”，用于描述学校在公园前方。",
+        "knowledge_point": "特定地点的方位描述",
+        "options": [],
+        "question": "The school is ______ ______ ______ the park. (在……前面)",
+        "score": 5,
+        "type": "fill_blank_text",
+        "id": 24
+      },
+      {
+        "answer": "near",
+        "difficulty": 2,
+        "explanation": "near 表示“在……附近”。句子说明图书馆离公园不远，但没有说两者紧挨着，因此用 near。",
+        "knowledge_point": "特定地点的方位描述",
+        "options": [
+          "behind",
+          "near",
+          "in front of",
+          "next"
+        ],
+        "question": "The library is ______ the park. It is not far away, but they are not side by side.",
+        "score": 5,
+        "type": "choice",
+        "id": 25
+      },
+      {
+        "answer": "Turn left at the hospital.",
+        "difficulty": 2,
+        "explanation": "指路时可以用“Turn left at ...”表示“在……处左转”。",
+        "knowledge_point": "询问地点与路线的句型",
+        "options": [],
+        "question": "把“在医院处左转。”翻译成英语。",
+        "score": 5,
+        "type": "fill_blank_text",
+        "id": 26
+      }
+    ]
+  },
+  "exam": {
+    "title": "Unit 1 Achievement Examination",
+    "total_score": 100,
+    "time_minutes": 60,
+    "questions": [
+      {
+        "id": 1,
+        "type": "true_false",
+        "score": 2,
+        "difficulty": 1,
+        "knowledge_point": "公共场所词汇识别",
+        "question": "在英语中，'post office' 专门指警察局。",
+        "options": [],
+        "answer": "错",
+        "explanation": "post office 是邮局，警察局是 police station。"
+      },
+      {
+        "id": 2,
+        "type": "true_false",
+        "score": 2,
+        "difficulty": 2,
+        "knowledge_point": "特定地点的方位描述",
+        "question": "'The bookstore is near the school.' 意思是书店在学校附近。",
+        "options": [],
+        "answer": "对",
+        "explanation": "near 意为在...附近。"
+      },
+      {
+        "id": 3,
+        "type": "true_false",
+        "score": 2,
+        "difficulty": 2,
+        "knowledge_point": "询问地点与路线的句型",
+        "question": "回答 'How can I get there?' 应该用指路的动作指令。",
+        "options": [],
+        "answer": "对",
+        "explanation": "该句型询问路程，回复应是 turn left/right 等指令。"
+      },
+      {
+        "id": 4,
+        "type": "true_false",
+        "score": 2,
+        "difficulty": 3,
+        "knowledge_point": "特定地点的方位描述",
+        "question": "'Next to' 和 'Beside' 在描述方位时意思相近。",
+        "options": [],
+        "answer": "对",
+        "explanation": "两者都表示在...旁边。"
+      },
+      {
+        "id": 5,
+        "type": "true_false",
+        "score": 2,
+        "difficulty": 1,
+        "knowledge_point": "指路指令与方位短语",
+        "question": "'Crossing' 的意思是十字路口。",
+        "options": [],
+        "answer": "对",
+        "explanation": "crossing 本单元核心词汇，指转弯所在的交叉路口。"
+      },
+      {
+        "id": 6,
+        "type": "choice",
+        "score": 5,
+        "difficulty": 1,
+        "knowledge_point": "公共场所词汇识别",
+        "question": "There are many interesting things in the ______.",
+        "options": [
+          "museum",
+          "home",
+          "bed",
+          "chair"
+        ],
+        "answer": "museum",
+        "explanation": "博物馆里有很多有趣的事物。"
+      },
+      {
+        "id": 7,
+        "type": "choice",
+        "score": 5,
+        "difficulty": 2,
+        "knowledge_point": "特定地点的方位描述",
+        "question": "The science museum is ______ the bookstore.",
+        "options": [
+          "behind",
+          "at",
+          "of",
+          "to"
+        ],
+        "answer": "behind",
+        "explanation": "在此四个介词中，表示方位关系的只有 behind。"
+      },
+      {
+        "id": 8,
+        "type": "choice",
+        "score": 5,
+        "difficulty": 1,
+        "knowledge_point": "指路指令与方位短语",
+        "question": "______ at the hospital and go straight.",
+        "options": [
+          "Turn right",
+          "See",
+          "Hear",
+          "Talk"
+        ],
+        "answer": "Turn right",
+        "explanation": "指路场景使用祈使句 Turn right。"
+      },
+      {
+        "id": 9,
+        "type": "choice",
+        "score": 5,
+        "difficulty": 2,
+        "knowledge_point": "询问地点与路线的句型",
+        "question": "How can I ______ the cinema?",
+        "options": [
+          "get to",
+          "gets",
+          "get",
+          "getting"
+        ],
+        "answer": "get to",
+        "explanation": "get to + 地点表示到达某地。"
+      },
+      {
+        "id": 10,
+        "type": "choice",
+        "score": 5,
+        "difficulty": 3,
+        "knowledge_point": "询问地点与路线的句型",
+        "question": "Where is the post office? It's ______ the school.",
+        "options": [
+          "near to",
+          "front of",
+          "next to",
+          "beside of"
+        ],
+        "answer": "next to",
+        "explanation": "next to 是固定搭配，表示在...旁边。"
+      },
+      {
+        "id": 11,
+        "type": "choice",
+        "score": 5,
+        "difficulty": 1,
+        "knowledge_point": "指路指令与方位短语",
+        "question": "Turn left at the ______. You'll see a park.",
+        "options": [
+          "crossing",
+          "bag",
+          "pen",
+          "ruler"
+        ],
+        "answer": "crossing",
+        "explanation": "在十字路口(crossing)左转。"
+      },
+      {
+        "id": 12,
+        "type": "choice",
+        "score": 5,
+        "difficulty": 2,
+        "knowledge_point": "公共场所词汇识别",
+        "question": "Is there a ______? Yes, I want to watch a movie.",
+        "options": [
+          "cinema",
+          "museum",
+          "hospital",
+          "school"
+        ],
+        "answer": "cinema",
+        "explanation": "看电影去电影院(cinema)。"
+      },
+      {
+        "id": 13,
+        "type": "choice",
+        "score": 5,
+        "difficulty": 3,
+        "knowledge_point": "询问地点与路线的句型",
+        "question": "Excuse me, ______ is the library?",
+        "options": [
+          "What",
+          "Where",
+          "How",
+          "Why"
+        ],
+        "answer": "Where",
+        "explanation": "问路礼貌语 Excuse me 后接 Where 问地点。"
+      },
+      {
+        "id": 14,
+        "type": "choice",
+        "score": 5,
+        "difficulty": 2,
+        "knowledge_point": "特定地点的方位描述",
+        "question": "The restaurant is near ______ bookstore.",
+        "options": [
+          "the",
+          "a",
+          "an",
+          "/"
+        ],
+        "answer": "the",
+        "explanation": "特指具体的书店，通常用定冠词 the。"
+      },
+      {
+        "id": 15,
+        "type": "choice",
+        "score": 5,
+        "difficulty": 2,
+        "knowledge_point": "指路指令与方位短语",
+        "question": "Go ______. It's on your left.",
+        "options": [
+          "straight",
+          "left",
+          "right",
+          "behind"
+        ],
+        "answer": "straight",
+        "explanation": "Go straight 表示一直往前走。"
+      },
+      {
+        "id": 16,
+        "type": "fill_blank_text",
+        "score": 5,
+        "difficulty": 1,
+        "knowledge_point": "公共场所词汇识别",
+        "question": "Robin is at the science ______.",
+        "options": [],
+        "answer": "museum",
+        "explanation": "博物馆的拼写是 museum。"
+      },
+      {
+        "id": 17,
+        "type": "fill_blank_text",
+        "score": 5,
+        "difficulty": 2,
+        "knowledge_point": "询问地点与路线的句型",
+        "question": "______ is the hospital?",
+        "options": [],
+        "answer": "where",
+        "explanation": "句首单词填空且为疑问词表示在哪里。"
+      },
+      {
+        "id": 18,
+        "type": "fill_blank_text",
+        "score": 5,
+        "difficulty": 2,
+        "knowledge_point": "指路指令与方位短语",
+        "question": "Turn ______ at the school and you'll see it on the right.",
+        "options": [],
+        "answer": "left",
+        "explanation": "turn left 核心短语。"
+      },
+      {
+        "id": 19,
+        "type": "fill_blank_text",
+        "score": 5,
+        "difficulty": 3,
+        "knowledge_point": "指路指令与方位短语",
+        "question": "Go straight at the ______.",
+        "options": [],
+        "answer": "crossing",
+        "explanation": "crossing 指十字路口。"
+      },
+      {
+        "id": 20,
+        "type": "matching",
+        "score": 5,
+        "difficulty": 1,
+        "knowledge_point": "特定地点的方位描述",
+        "question": "Match directions and prepositions.",
+        "options": [
+          "next to",
+          "behind",
+          "near",
+          "straight",
+          "附近",
+          "直的",
+          "后面",
+          "旁边"
+        ],
+        "answer": "A-4,B-3,C-1,D-2",
+        "explanation": "next to-旁边, behind-后面, near-附近, straight-直的。"
+      },
+      {
+        "id": 21,
+        "type": "matching",
+        "score": 5,
+        "difficulty": 2,
+        "knowledge_point": "询问地点与路线的句型",
+        "question": "Match sentences.",
+        "options": [
+          "Where is it",
+          "Turn right",
+          "Get to",
+          "Is there",
+          "到达",
+          "有没有",
+          "在哪儿",
+          "右转"
+        ],
+        "answer": "A-3,B-4,C-1,D-2",
+        "explanation": "Where is it-在哪儿, Turn right-右转, Get to-到达, Is there-有没有。"
+      },
+      {
+        "id": 22,
+        "type": "word_order",
+        "score": 5,
+        "difficulty": 2,
+        "knowledge_point": "特定地点的方位描述",
+        "question": "Arrange the words: [\"is\", \"to\", \"It\", \"next\", \"the\", \"hospital\"]",
+        "options": [
+          "is",
+          "to",
+          "It",
+          "next",
+          "the",
+          "hospital"
+        ],
+        "answer": "It,is,next,to,the,hospital",
+        "explanation": "主语+系动词+方位介词短语。"
+      },
+      {
+        "id": 23,
+        "type": "word_order",
+        "score": 5,
+        "difficulty": 3,
+        "knowledge_point": "询问地点与路线的句型",
+        "question": "Arrange the words: [\"can\", \"How\", \"get\", \"I\", \"there\"]",
+        "options": [
+          "can",
+          "How",
+          "get",
+          "I",
+          "there"
+        ],
+        "answer": "How,can,I,get,there",
+        "explanation": "我该如何到达那里？标准问路句式。"
+      }
+    ]
+  },
+  "knowledge_summary": [
+    {
+      "point": "公共场所词汇 (Places)",
+      "core_concept": "识别并正确书写城市生活中的关键建筑物名称。",
+      "key_formula": "science museum, post office, bookstore, cinema, hospital",
+      "common_mistakes": [
+        "museum 拼写错误 (多写或少写字母)",
+        "post office 漏写中间的空格"
+      ],
+      "tips": "museum 可以联想 memory 记忆，都是关于知识的地方。"
+    },
+    {
+      "point": "方位介词 (Prepositions of Place)",
+      "core_concept": "使用介词描述物体间的空间位置关系。",
+      "key_formula": "Next to (紧邻), Behind (后面), Near (附近)",
+      "common_mistakes": [
+        "next 后面漏掉 to",
+        "在 ... 前面使用 in front of 容易记错顺序"
+      ],
+      "tips": "next to 的 to 永远不能丢，表示 '紧挨着'。"
+    },
+    {
+      "point": "问路句型 (Asking the Way)",
+      "core_concept": "利用 Where 句型和 How 句型询问目的地位置及路线。",
+      "key_formula": "Where is the + 地点? / How can I get to the + 地点?",
+      "common_mistakes": [
+        "How can I get to there (there 前面不加 to)",
+        "Is there a... 回答时把 yes 和 no 搞混"
+      ],
+      "tips": "地点前面通常要加 the，因为询问的是某个特定的地点。"
+    },
+    {
+      "point": "指路指令 (Giving Directions)",
+      "core_concept": "使用祈使句给他人指明行进路线。",
+      "key_formula": "Turn left/right at the... / Go straight",
+      "common_mistakes": [
+        "Turn right at the... 习惯性在 straight 后面加 to",
+        "把 crossing (名词路口) 和 cross (动词穿过) 混淆"
+      ],
+      "tips": "指路时要简明扼要，动词开头不加主语。"
+    },
+    {
+      "common_mistakes": [
+        "不要混淆相似场所词汇，如museum（博物馆）和cinema（电影院）。",
+        "post office是固定搭配，表示“邮局”；science museum表示“科学博物馆”。",
+        "根据场所的用途判断词义：买书去bookstore，看电影去cinema，吃饭去restaurant。"
+      ],
+      "core_concept": "识别常见公共场所的英文名称，并根据场所用途理解和运用词汇。",
+      "key_formula": "场所名称 = 英文词汇；可结合“去某处做什么”来判断场所：buy books → bookstore，see a film → cinema，send letters → post office。",
+      "point": "公共场所词汇识别",
+      "tips": "把地点词汇和常见活动一起记忆：hospital—看病，bookstore—买书，restaurant—吃饭，museum—参观展品，post office—寄信，cinema—看电影。"
+    },
+    {
+      "common_mistakes": [
+        "混淆 next to（紧挨着）和 behind（在后面）。",
+        "next to 是固定搭配，不能只用 next 表示“紧挨着”。",
+        "near 表示“在……附近”，不一定紧挨着；in front of 表示“在……前面”。",
+        "描述地点位置时，方位词后通常接地点名称，如 behind the library。"
+      ],
+      "core_concept": "描述一个地点相对于另一个地点的位置，常用 next to（紧挨着）、near（在附近）、behind（在后面）和 in front of（在前面）。常见句型是“The + 地点 + is + 方位表达 + the + 地点.”",
+      "key_formula": "The + 地点A + is + 方位表达 + the + 地点B.",
+      "point": "特定地点的方位描述",
+      "tips": "先判断题目描述的是相邻、附近、前面还是后面，再选择对应表达。注意 next to 必须搭配使用；in front of 后面接地点名称。"
+    },
+    {
+      "common_mistakes": [
+        "用 Where 询问地点，不要与询问人物的 Who、询问时间的 When 混淆。",
+        "询问路线常用“How can I get to ...?”，其中 can 后面接动词原形。",
+        "There be 句型回答时要保持一致：Is there...? 用 Yes, there is. 或 No, there isn't.",
+        "指路时常用祈使句，如 Go straight.、Turn left.、Turn right."
+      ],
+      "core_concept": "询问地点时常用“Where is/are ...?”；询问附近是否有某处可用“Is there a/an ... near here?”；询问如何到达某地可用“How can I get to ...?”。回答路线时可以用 Go straight.（直走）、Turn left/right.（左转/右转）、You can ...（你可以……）等表达。",
+      "key_formula": "询问地点：Where is/are + 地点？；询问路线：How can I get to + 地点？；询问附近是否有某处：Is there a/an + 地点 + near here？；回答路线：Go straight. / Turn left. / Turn right.",
+      "point": "询问地点与路线的句型",
+      "tips": "询问单数地点通常说“Where is the ...?”，询问复数地点说“Where are the ...?”。回答“Is there ...?”时，肯定回答用“Yes, there is.”，否定回答用“No, there isn't.”。问路时注意 can 后接动词原形 get。"
+    },
+    {
+      "common_mistakes": [
+        "把 go straight（直行）和 turn right（右转）混淆。",
+        "turn left 或 turn right 后接具体地点时，常用 at，如 Turn left at the bookstore.",
+        "next to 表示“紧挨着、在……旁边”；far from 表示“离……远”。"
+      ],
+      "core_concept": "指路时可以用祈使句给出行动指令，如 Go straight.（直行。）和 Turn left.（左转。）方位短语可以说明地点之间的关系，如 next to（在……旁边）和 far from（离……远）。",
+      "key_formula": "Go straight. / Turn left or right (at + 地点). / 地点 + is + 方位短语 + 地点。",
+      "point": "指路指令与方位短语",
+      "tips": "指路指令通常以动词原形开头。描述转弯地点时可说 turn left/right at + 地点；描述两个地点的位置关系时，可使用 next to、far from 等短语。"
+    }
+  ]
+}

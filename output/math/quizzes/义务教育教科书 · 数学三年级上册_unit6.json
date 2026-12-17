@@ -1,0 +1,743 @@
+{
+  "textbook": "人教版小学数学三年级上册",
+  "unit": "多位数乘一位数",
+  "unit_number": 6,
+  "unit_test": {
+    "title": "第六单元「多位数乘一位数」单元综合评测",
+    "total_score": 115,
+    "time_minutes": 40,
+    "questions": [
+      {
+        "type": "true_false",
+        "score": 2,
+        "difficulty": 1,
+        "knowledge_point": "口算乘法与算理转化",
+        "question": "判断：40×5＝20，因为4×5＝20。",
+        "options": [],
+        "answer": "错",
+        "explanation": "4×5＝20，但40是4个十，所以40×5表示20个十，结果是200，不是20。原判断把20个十误写成了20。",
+        "id": 1
+      },
+      {
+        "type": "true_false",
+        "score": 2,
+        "difficulty": 1,
+        "knowledge_point": "乘数中间或末尾有0的乘法",
+        "question": "0 和任何数相乘都得 0。",
+        "options": [],
+        "answer": "对",
+        "explanation": "0乘一个数表示把这个数加0次，结果是0；一个数乘0表示把0加若干次，结果也为0。因此，0和任何数相乘都得0。",
+        "id": 2
+      },
+      {
+        "type": "true_false",
+        "score": 2,
+        "difficulty": 2,
+        "knowledge_point": "乘数中间或末尾有0的乘法",
+        "question": "109×2=208，因为十位上的0乘2还是0，不用处理个位的进位。",
+        "options": [],
+        "answer": "错",
+        "explanation": "个位9×2=18，个位写8并向十位进1；十位0×2再加进位1，十位得1；百位1×2得2，所以109×2=218，不是208。十位上的0也要处理从个位进来的数。",
+        "id": 3
+      },
+      {
+        "id": 4,
+        "type": "true_false",
+        "score": 2,
+        "difficulty": 1,
+        "knowledge_point": "笔算乘法（一般进位与连续进位）",
+        "question": "一个多位数乘一位数，积一定是多位数。",
+        "options": [],
+        "answer": "对",
+        "explanation": "两位数及以上的数乘一位数（非0），最小是 $10 \times 1 = 10$，结果至少是两位数。"
+      },
+      {
+        "id": 5,
+        "type": "true_false",
+        "score": 2,
+        "difficulty": 1,
+        "knowledge_point": "笔算乘法（一般进位与连续进位）",
+        "question": "三位数乘一位数，积可能是四位数。",
+        "options": [],
+        "answer": "对",
+        "explanation": "如 $500 \times 2 = 1000$，1000是四位数。所以积可能是四位数。"
+      },
+      {
+        "type": "choice",
+        "score": 5,
+        "difficulty": 1,
+        "knowledge_point": "口算乘法与算理转化",
+        "question": "300×4的积是多少？",
+        "options": [
+          "120",
+          "1200",
+          "700",
+          "1210"
+        ],
+        "answer": "1200",
+        "explanation": "300是3个百。3×4＝12，所以3个百乘4是12个百，即1200。",
+        "id": 6
+      },
+      {
+        "type": "choice",
+        "score": 5,
+        "difficulty": 1,
+        "knowledge_point": "口算乘法与算理转化",
+        "question": "计算70×8时，可以先算7×8＝56，再在56的末尾添上几个0？",
+        "options": [
+          "两个",
+          "不添",
+          "三个",
+          "一个"
+        ],
+        "answer": "一个",
+        "explanation": "70是7个十。7×8＝56，表示56个十，也就是560，所以56的末尾添一个0。",
+        "id": 7
+      },
+      {
+        "id": 8,
+        "type": "choice",
+        "score": 5,
+        "difficulty": 1,
+        "knowledge_point": "笔算乘法（一般进位与连续进位）",
+        "question": "$24 \times 3$ 的结果是多少？",
+        "options": [
+          "62",
+          "72",
+          "612",
+          "52"
+        ],
+        "answer": "72",
+        "explanation": "个位 $4 \times 3 = 12$，向十位进1，个位写2；十位 $2 \times 3 = 6$，加上进位的1得7。结果是72。"
+      },
+      {
+        "id": 9,
+        "type": "choice",
+        "score": 5,
+        "difficulty": 2,
+        "knowledge_point": "笔算乘法（一般进位与连续进位）",
+        "question": "一个三位数乘一位数，积最少是几位数？",
+        "options": [
+          "两位数",
+          "三位数",
+          "四位数",
+          "五位数"
+        ],
+        "answer": "三位数",
+        "explanation": "最小的三位数是100，最小的一位数（不含0）是1，$100 \times 1 = 100$，是三位数。"
+      },
+      {
+        "id": 10,
+        "type": "choice",
+        "score": 5,
+        "difficulty": 2,
+        "knowledge_point": "笔算乘法（一般进位与连续进位）",
+        "question": "$125 \times 8$ 的积的末尾有几个 0？",
+        "options": [
+          "1 个",
+          "2 个",
+          "3 个",
+          "4 个"
+        ],
+        "answer": "3 个",
+        "explanation": "$125 \times 8 = 1000$，末尾有三个0。"
+      },
+      {
+        "type": "choice",
+        "score": 5,
+        "difficulty": 2,
+        "knowledge_point": "乘数中间或末尾有0的乘法",
+        "question": "504×2 的结果是多少？",
+        "options": [
+          "108",
+          "1008",
+          "1080",
+          "1000"
+        ],
+        "answer": "1008",
+        "explanation": "504×2可以分成500×2和4×2来计算，分别是1000和8。1000+8=1008。",
+        "id": 11
+      },
+      {
+        "type": "choice",
+        "score": 5,
+        "difficulty": 1,
+        "knowledge_point": "乘数中间或末尾有0的乘法",
+        "question": "250×4 的积的末尾有几个0？",
+        "options": [
+          "1个",
+          "2个",
+          "3个",
+          "4个"
+        ],
+        "answer": "3个",
+        "explanation": "先算25×4=100，再把250末尾原有的一个0补上，得到1000。1000的末尾有3个0。",
+        "id": 12
+      },
+      {
+        "type": "choice",
+        "score": 5,
+        "difficulty": 2,
+        "knowledge_point": "乘法估算与归一问题解决",
+        "question": "小明买 3 本练习本用了 12 元。照这样计算，买 9 本练习本需要多少钱？",
+        "options": [
+          "24 元",
+          "36 元",
+          "48 元",
+          "108 元"
+        ],
+        "answer": "36 元",
+        "explanation": "3本练习本用12元，先求每本的价钱：12÷3=4（元）。9本需要4×9=36（元），所以需要36元。",
+        "id": 13
+      },
+      {
+        "type": "choice",
+        "score": 5,
+        "difficulty": 2,
+        "knowledge_point": "乘法估算与归一问题解决",
+        "question": "老师买了 4 枝钢笔用了 32 元。如果用 80 元钱，可以买多少枝这样的钢笔？",
+        "options": [
+          "8 枝",
+          "12 枝",
+          "10 枝",
+          "20 枝"
+        ],
+        "answer": "10 枝",
+        "explanation": "4枝钢笔用32元，每枝钢笔32÷4=8元。80元可以买80÷8=10枝，因此可以买10枝。",
+        "id": 14
+      },
+      {
+        "type": "choice",
+        "score": 5,
+        "difficulty": 1,
+        "knowledge_point": "口算乘法与算理转化",
+        "question": "比较20×3和30×2的大小，应该选择哪项？",
+        "options": [
+          "大于",
+          "小于",
+          "等于",
+          "无法比较"
+        ],
+        "answer": "等于",
+        "explanation": "20×3＝60，30×2＝60。两个积都是60，所以20×3和30×2相等。",
+        "id": 15
+      },
+      {
+        "type": "choice",
+        "score": 5,
+        "difficulty": 3,
+        "knowledge_point": "乘法估算与归一问题解决",
+        "question": "学校买来 2 叠本子，每叠 20 本。如果把这些本子平均分给 8 个同学，每个同学分多少本？",
+        "options": [
+          "4 本",
+          "5 本",
+          "10 本",
+          "40 本"
+        ],
+        "answer": "5 本",
+        "explanation": "2叠本子共有2×20=40本。平均分给8个同学，每人分40÷8=5本，所以每人分5本。",
+        "id": 16
+      },
+      {
+        "type": "choice",
+        "score": 5,
+        "difficulty": 1,
+        "knowledge_point": "乘法估算与归一问题解决",
+        "question": "估算 298 × 3，结果最接近多少？",
+        "options": [
+          "600",
+          "900",
+          "1200",
+          "300"
+        ],
+        "answer": "900",
+        "explanation": "298与300相差2，适合看作300来估算。300×3=900，所以298×3的估算结果是900。",
+        "id": 17
+      },
+      {
+        "id": 18,
+        "type": "choice",
+        "score": 5,
+        "difficulty": 2,
+        "knowledge_point": "笔算乘法（一般进位与连续进位）",
+        "question": "要使 $231 \times \text{ ┱}$ 的积是三位数，$\text{ ┱}$里最大填几？",
+        "options": [
+          "3",
+          "4",
+          "5",
+          "9"
+        ],
+        "answer": "4",
+        "explanation": "$231 \times 4 = 924$（三位数），$231 \times 5 = 1155$（四位数），所以最大填4。"
+      },
+      {
+        "type": "fill_blank",
+        "score": 5,
+        "difficulty": 1,
+        "knowledge_point": "口算乘法与算理转化",
+        "question": "一只螃蟹有8条腿，40只螃蟹一共有___条腿。",
+        "options": [],
+        "answer": "320",
+        "explanation": "每只螃蟹有8条腿，40只就是8×40条腿。8×4＝32，40是4个十，所以8×40＝320。一共有320条腿。",
+        "id": 19
+      },
+      {
+        "id": 20,
+        "type": "fill_blank",
+        "score": 5,
+        "difficulty": 2,
+        "knowledge_point": "笔算乘法（一般进位与连续进位）",
+        "question": "小明每天看 12 页书，一个星期（7天）一共看了 ___ 页。",
+        "options": [],
+        "answer": "84",
+        "explanation": "一星期7天。列式：$12 \times 7 = 84$。验算：$84 \text{  } / \text{  } 7 = 12$ ✓。"
+      },
+      {
+        "type": "fill_blank",
+        "score": 5,
+        "difficulty": 3,
+        "knowledge_point": "乘法估算与归一问题解决",
+        "question": "3 名同学 2 小时做了 18 朵花。照这样计算，1 名同学 1 小时做 ___ 朵花。",
+        "options": [],
+        "answer": "3",
+        "explanation": "3名同学各做2小时，共有3×2=6个“1名同学做1小时”的工作量。18朵平均分成6份，每份18÷6=3朵，所以1名同学1小时做3朵。",
+        "id": 21
+      },
+      {
+        "id": 22,
+        "type": "calculation",
+        "score": 5,
+        "difficulty": 1,
+        "knowledge_point": "笔算乘法（一般进位与连续进位）",
+        "question": "$212 \times 3 = ?$",
+        "options": [],
+        "answer": "636",
+        "explanation": "$200 \times 3 = 600$，$12 \times 3 = 36$，$600 + 36 = 636$。验算：$636 \text{  } / \text{  } 3 = 212$ ✓。"
+      },
+      {
+        "type": "calculation",
+        "score": 5,
+        "difficulty": 2,
+        "knowledge_point": "乘数中间或末尾有0的乘法",
+        "question": "106×5=",
+        "options": [],
+        "answer": "530",
+        "explanation": "把106分成100和6，分别乘5：100×5=500，6×5=30；500+30=530，所以106×5=530。",
+        "id": 23
+      },
+      {
+        "type": "calculation",
+        "score": 5,
+        "difficulty": 1,
+        "knowledge_point": "口算乘法与算理转化",
+        "question": "口算：800×6＝___。",
+        "options": [],
+        "answer": "4800",
+        "explanation": "800是8个百。8×6＝48，所以8个百乘6是48个百，即4800。",
+        "id": 24
+      },
+      {
+        "type": "choice",
+        "score": 5,
+        "difficulty": 3,
+        "knowledge_point": "乘数中间或末尾有0的乘法",
+        "question": "竖式计算208×4，积是多少？",
+        "options": [
+          "832",
+          "812",
+          "802",
+          "820"
+        ],
+        "answer": "832",
+        "explanation": "个位8×4=32，个位写2并向十位进3；十位0×4再加进位3，十位写3；百位2×4=8，所以积是832。",
+        "id": 25
+      },
+      {
+        "type": "choice",
+        "score": 5,
+        "difficulty": 2,
+        "knowledge_point": "乘法估算与归一问题解决",
+        "question": "6个相同的筐装了42个梨，照这样计算，4个筐装多少个梨？先算什么？",
+        "options": [
+          "42÷4",
+          "6×4",
+          "42×4",
+          "42÷6"
+        ],
+        "answer": "42÷6",
+        "explanation": "要求4个筐装多少个梨，先要知道每个筐装多少个。已知6个相同的筐装42个梨，所以先算42÷6，求出每筐的数量；再用每筐数量乘4，求出4个筐装的数量。",
+        "id": 26
+      }
+    ]
+  },
+  "exam": {
+    "title": "三年级上学期期末综合测试（多位数乘法专题）",
+    "total_score": 100,
+    "time_minutes": 60,
+    "questions": [
+      {
+        "id": 1,
+        "type": "true_false",
+        "score": 2,
+        "difficulty": 1,
+        "knowledge_point": "口算乘法与算理转化",
+        "question": "$200 \times 5$ 的积的末尾有 2 个 0。",
+        "options": [],
+        "answer": "错",
+        "explanation": "$200 \times 5 = 1000$，积的末尾有 3 个 0。故原说法错误。"
+      },
+      {
+        "id": 2,
+        "type": "true_false",
+        "score": 2,
+        "difficulty": 1,
+        "knowledge_point": "乘数中间或末尾有0的乘法",
+        "question": "$0 + 1 + 2 + 3 + 4 + 5 < 0 \times 1 \times 2 \times 3 \times 4 \times 5$",
+        "options": [],
+        "answer": "错",
+        "explanation": "左边和为15，右边积为0，$15 > 0$，所以判断为错。"
+      },
+      {
+        "id": 3,
+        "type": "true_false",
+        "score": 2,
+        "difficulty": 2,
+        "knowledge_point": "笔算乘法（一般进位与连续进位）",
+        "question": "两个数相乘，积一定大于其中的每一个因数。",
+        "options": [],
+        "answer": "错",
+        "explanation": "如果其中一个因数是0或1，积就不一定大于因数。如 $5 \times 0 = 0$，$0 < 5$。"
+      },
+      {
+        "id": 4,
+        "type": "true_false",
+        "score": 2,
+        "difficulty": 2,
+        "knowledge_point": "乘数中间或末尾有0的乘法",
+        "question": "$350 \times 4$ 的积的末尾一共有 2 个 0。",
+        "options": [],
+        "answer": "对",
+        "explanation": "$35 \times 4 = 140$，添上原有的一个0得1400，有两个0。正确。"
+      },
+      {
+        "id": 5,
+        "type": "true_false",
+        "score": 2,
+        "difficulty": 3,
+        "knowledge_point": "笔算乘法（一般进位与连续进位）",
+        "question": "一个三位数乘 7，积可能是三位数，也可能是四位数。",
+        "options": [],
+        "answer": "对",
+        "explanation": "$100 \times 7 = 700$（三位），$200 \times 7 = 1400$（四位）。正确。"
+      },
+      {
+        "id": 6,
+        "type": "choice",
+        "score": 5,
+        "difficulty": 1,
+        "knowledge_point": "口算乘法与算理转化",
+        "question": "比 $30 \times 6$ 少 20 的数是多少？",
+        "options": [
+          "160",
+          "180",
+          "200",
+          "140"
+        ],
+        "answer": "160",
+        "explanation": "$30 \times 6 = 180$，$180 - 20 = 160$。"
+      },
+      {
+        "id": 7,
+        "type": "choice",
+        "score": 5,
+        "difficulty": 2,
+        "knowledge_point": "笔算乘法（一般进位与连续进位）",
+        "question": "$435 \times 2$ 的结果是多少？",
+        "options": [
+          "860",
+          "870",
+          "810",
+          "437"
+        ],
+        "answer": "870",
+        "explanation": "$400 \times 2 = 800$，$35 \times 2 = 70$，$800 + 70 = 870$。"
+      },
+      {
+        "id": 8,
+        "type": "choice",
+        "score": 5,
+        "difficulty": 1,
+        "knowledge_point": "乘数中间或末尾有0的乘法",
+        "question": "下面算式中，积最大的是哪个？",
+        "options": [
+          "201 \times 3",
+          "301 \times 2",
+          "199 \times 3",
+          "250 \times 2"
+        ],
+        "answer": "201 \times 3",
+        "explanation": "A=603, B=602, C=597, D=500。所以A最大。"
+      },
+      {
+        "id": 9,
+        "type": "choice",
+        "score": 5,
+        "difficulty": 2,
+        "knowledge_point": "笔算乘法（一般进位与连续进位）",
+        "question": "在笔算 $23 \times 3$ 时，十位上的 $2 \times 3$ 得 6，这个“6”表示什么？",
+        "options": [
+          "6 个一",
+          "6 个十",
+          "6 个百",
+          "无法确定"
+        ],
+        "answer": "6 个十",
+        "explanation": "十位上的2表示2个十，2个十乘3等于6个十。"
+      },
+      {
+        "id": 10,
+        "type": "choice",
+        "score": 5,
+        "difficulty": 2,
+        "knowledge_point": "乘法估算与归一问题解决",
+        "question": "一辆自行车 398 元，买 5 辆这样的自行车，大约需要准备多少钱？",
+        "options": [
+          "1500 元",
+          "2000 元",
+          "2500 元",
+          "3000 元"
+        ],
+        "answer": "2000 元",
+        "explanation": "$398 \text{ ≈ } 400$，$400 \times 5 = 2000$（元）。"
+      },
+      {
+        "id": 11,
+        "type": "choice",
+        "score": 5,
+        "difficulty": 3,
+        "knowledge_point": "乘法估算与归一问题解决",
+        "question": "某工厂 3 小时生产 120 个零件。照这样计算，生产 400 个零件需要多少小时？",
+        "options": [
+          "8",
+          "10",
+          "12",
+          "15"
+        ],
+        "answer": "10",
+        "explanation": "单效率：$120 \text{  } / \text{  } 3 = 40$（个/小时）；所需时间：$400 \text{  } / \text{  } 40 = 10$（小时）。"
+      },
+      {
+        "id": 12,
+        "type": "choice",
+        "score": 5,
+        "difficulty": 3,
+        "knowledge_point": "乘数中间或末尾有0的乘法",
+        "question": "要使 $\text{ ┱} 02 \times 4$ 的积是三位数，$\text{ ┱}$ 里可以填几？",
+        "options": [
+          "1 或 2",
+          "2 或 3",
+          "1, 2, 3",
+          "4"
+        ],
+        "answer": "1 或 2",
+        "explanation": "$102 \times 4 = 408$（三位），$202 \times 4 = 808$（三位），$302 \times 4 = 1208$（四位）。故填1,2。"
+      },
+      {
+        "id": 13,
+        "type": "choice",
+        "score": 5,
+        "difficulty": 1,
+        "knowledge_point": "口算乘法与算理转化",
+        "question": "计算 $400 \times 5$，可以看作 4 个（ ）乘 5。",
+        "options": [
+          "一",
+          "十",
+          "百",
+          "千"
+        ],
+        "answer": "百",
+        "explanation": "400即4个百。"
+      },
+      {
+        "id": 14,
+        "type": "choice",
+        "score": 5,
+        "difficulty": 2,
+        "knowledge_point": "乘法估算与归一问题解决",
+        "question": "王老师带了 100 元，买了 8 个足球，每个 12 元。他还剩多少钱？",
+        "options": [
+          "4 元",
+          "14 元",
+          "96 元",
+          "2 元"
+        ],
+        "answer": "4 元",
+        "explanation": "总花费：$12 \times 8 = 96$（元）。剩余：$100 - 96 = 4$（元）。"
+      },
+      {
+        "id": 15,
+        "type": "choice",
+        "score": 5,
+        "difficulty": 2,
+        "knowledge_point": "笔算乘法（一般进位与连续进位）",
+        "question": "$489 \times 0 \times 7$ 的结果是多少？",
+        "options": [
+          "3423",
+          "489",
+          "0",
+          "7"
+        ],
+        "answer": "0",
+        "explanation": "任何数与0相乘都积为0。"
+      },
+      {
+        "id": 16,
+        "type": "choice",
+        "score": 5,
+        "difficulty": 3,
+        "knowledge_point": "乘法估算与归一问题解决",
+        "question": "小力 4 分钟跑了 400 米，小强 3 分钟跑了 330 米。谁跑得快？",
+        "options": [
+          "小力快",
+          "小强快",
+          "一样快",
+          "无法比较"
+        ],
+        "answer": "小强快",
+        "explanation": "小力速度：$400 \text{  } / \text{  } 4 = 100$（米/分）；小强速度：$330 \text{  } / \text{  } 3 = 110$（米/分）。$110 > 100$，小强快。"
+      },
+      {
+        "id": 17,
+        "type": "choice",
+        "score": 5,
+        "difficulty": 3,
+        "knowledge_point": "笔算乘法（一般进位与连续进位）",
+        "question": "一个两位数乘 9，积（ ）。",
+        "options": [
+          "一定是三位数",
+          "一定是两位数",
+          "可能是两位数也可能是三位数",
+          "一定是四位数"
+        ],
+        "answer": "可能是两位数也可能是三位数",
+        "explanation": "$11 \times 9 = 99$（两位），$12 \times 9 = 108$（三位）。"
+      },
+      {
+        "id": 18,
+        "type": "choice",
+        "score": 5,
+        "difficulty": 1,
+        "knowledge_point": "乘法估算与归一问题解决",
+        "question": "$5 \times 600$ 的积的末尾有几个 0？",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "answer": "3",
+        "explanation": "$5 \times 6 = 30$，补上两个0得 3000，共3个。"
+      },
+      {
+        "id": 19,
+        "type": "fill_blank",
+        "score": 5,
+        "difficulty": 1,
+        "knowledge_point": "口算乘法与算理转化",
+        "question": "一辆客车限制载客 50 人，6 辆这样的客车一共能载客 ___ 人。",
+        "options": [],
+        "answer": "300",
+        "explanation": "列式：$50 \times 6 = 300$。验算：$300 \text{  } / \text{  } 6 = 50$ ✓。"
+      },
+      {
+        "id": 20,
+        "type": "fill_blank",
+        "score": 5,
+        "difficulty": 2,
+        "knowledge_point": "笔算乘法（一般进位与连续进位）",
+        "question": "一个三位数 105 的 4 倍是 ___ 。",
+        "options": [],
+        "answer": "420",
+        "explanation": "列式：$105 \times 4 = 420$。验算：$100 \times 4 = 400$，$5 \times 4 = 20$，$400 + 20 = 420$ ✓。"
+      },
+      {
+        "id": 21,
+        "type": "fill_blank",
+        "score": 5,
+        "difficulty": 3,
+        "knowledge_point": "乘法估算与归一问题解决",
+        "question": "小华 5 分钟写 60 个大字。照这样计算，他 12 分钟能写 ___ 个大字。",
+        "options": [],
+        "answer": "144",
+        "explanation": "先求每分钟写几个：$60 \text{  } / \text{  } 5 = 12$（个）。再求12分钟写的：$12 \times 12 = 144$（个）。验算：$144 \text{  } / \text{  } 12 = 12$ ✓。"
+      },
+      {
+        "id": 22,
+        "type": "calculation",
+        "score": 5,
+        "difficulty": 2,
+        "knowledge_point": "乘数中间或末尾有0的乘法",
+        "question": "$304 \times 3 = ?$",
+        "options": [],
+        "answer": "912",
+        "explanation": "个位 $4 \times 3 = 12$，十位 $0 \times 3 + 1 = 1$，百位 $3 \times 3 = 9$。结果912。验算：$912 \text{  } / \text{  } 3 = 304$ ✓。"
+      },
+      {
+        "id": 23,
+        "type": "calculation",
+        "score": 5,
+        "difficulty": 1,
+        "knowledge_point": "笔算乘法（一般进位与连续进位）",
+        "question": "$121 \times 4 = ?$",
+        "options": [],
+        "answer": "484",
+        "explanation": "$100 \times 4 = 400$，$20 \times 4 = 80$，$1 \times 4 = 4$。合计 484。验算：$484 \text{  } / \text{  } 4 = 121$ ✓。"
+      }
+    ]
+  },
+  "knowledge_summary": [
+    {
+      "point": "口算乘法与算理转化",
+      "core_concept": "整十数乘一位数，可以看作几个十乘这个一位数；整百数乘一位数，可以看作几个百乘这个一位数。先算表内乘法，再根据计数单位还原积。例如，30×4表示3个十乘4，是12个十，也就是120；200×3表示2个百乘3，是6个百，也就是600。",
+      "key_formula": "（几个十）×一位数＝若干个十；（几个百）×一位数＝若干个百。",
+      "tips": "口算时，先看整十数或整百数有几个十或几个百，再算前面的数乘一位数，最后把积还原成相应的几十或几百。检查时可以用乘法口诀核对前面的计算，并确认积表示的十或百的数量。",
+      "common_mistakes": [
+        "只算前面的数，忘记还原计数单位，例如把整百数乘一位数的积写成几十。",
+        "表内乘法算错，例如把6×7算成48；应先确认表内乘法的结果。",
+        "把添零当成固定规则而不看计数单位；整十数含一个十，整百数含一个百，积要按对应的十或百来理解。"
+      ]
+    },
+    {
+      "point": "笔算乘法（一般进位与连续进位）",
+      "core_concept": "笔算多位数乘一位数时，相同数位对齐，从个位乘起。用一位数依次去乘多位数每一个数位上的数。哪一位上乘得的积满几十，就要向前一位进几。",
+      "key_formula": "积 = 因数 \times 因数（从个位乘起，满十进一）",
+      "common_mistakes": [
+        "忘记加进位上的数，导致结果偏小",
+        "错将进位数与下一位相乘，而不是相加"
+      ],
+      "tips": "进位的数字要写小一点，写在对应数位的左下角，计算完下一位后立刻把它加进去。"
+    },
+    {
+      "point": "乘数中间或末尾有0的乘法",
+      "core_concept": "乘数中间有0时，仍要按数位顺序计算这一位；如果低一位有进位，十位上的0乘一位数后还要加上进位。乘数末尾有0时，可以先算去掉末尾0后的乘法，再在积的末尾补上相同个数的0。例如，305×3中，个位5×3得15，向十位进1；十位0×3再加进位1，积是915。",
+      "key_formula": "0×一个数=0；一个数×0=0。整十数乘一位数，可以先计算去掉末尾0后的乘法，再在积的末尾添上一个0。",
+      "tips": "笔算从个位乘起，逐位计算；遇到中间的0也要处理，并把低一位的进位加上。乘数末尾有0时，先数清末尾有几个0，计算后在积的末尾补上相同个数的0，再检查积是否合理。",
+      "common_mistakes": [
+        "乘数中间有0就跳过该数位，漏掉低一位传来的进位。",
+        "把0乘一位数当成那个一位数，或忘记把进位加到该位的乘积上。",
+        "乘数末尾有0时，计算后忘记在积的末尾补0，或补错个数。"
+      ]
+    },
+    {
+      "point": "乘法估算与归一问题解决",
+      "core_concept": "估算多位数乘一位数时，可以把多位数看作与它接近、便于口算的整十数或整百数，再进行计算。例如，估算421×2，可以把421看作400，估成400×2=800。归一问题先求每一份是多少，再根据份数求总数或其他量。例如，28个苹果平均装进4个袋子，每袋装28÷4=7个；要装进5个同样的袋子，需要7×5=35个。",
+      "key_formula": "估算：把一个因数看作接近的整十数或整百数，再乘另一个因数。归一：每份数=总数÷份数；总数=每份数×份数。",
+      "tips": "先看题目要求求什么，再找出已知的总数、份数和每份数。求每份数时用总数除以份数；知道每份数和份数求总数时用乘法。两步题先算中间量，并确认它表示什么、单位是什么。估算时选择与原数接近且便于口算的整十数或整百数。",
+      "common_mistakes": [
+        "估算时把数看成相差较大的整十数或整百数，导致估算不合适。",
+        "归一问题中没有先求每份数，就直接把题目里的数相乘或相除。",
+        "连续两步计算时，没有检查中间量的含义和单位，导致第二步算错。"
+      ]
+    }
+  ]
+}

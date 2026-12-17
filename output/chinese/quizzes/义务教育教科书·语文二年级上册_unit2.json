@@ -1,0 +1,809 @@
+{
+  "textbook": "统编版小学语文二年级上册",
+  "unit": "识字",
+  "unit_number": 2,
+  "unit_test": {
+    "title": "第二单元识字综合测评（基础巩固）",
+    "total_score": 118,
+    "time_minutes": 40,
+    "questions": [
+      {
+        "id": 1,
+        "type": "true_false",
+        "score": 2,
+        "difficulty": 1,
+        "knowledge_point": "不同树木与动物的特征认知",
+        "question": "松树的叶子像一把把小扇子。",
+        "options": [],
+        "answer": "错",
+        "explanation": "松树的叶子像针，银杏的叶子才像小扇子。"
+      },
+      {
+        "id": 2,
+        "type": "true_false",
+        "score": 2,
+        "difficulty": 1,
+        "knowledge_point": "不同树木与动物的特征认知",
+        "question": "雄鹰在高原上空翱翔。",
+        "options": [],
+        "answer": "对",
+        "explanation": "鹰确实生活在高空中，翱翔是它的特点。"
+      },
+      {
+        "answer": "对",
+        "difficulty": 1,
+        "explanation": "答案是“对”。题干中的诗句把“稻上场”这项农事写在秋季；按本课所学，秋天是收获的季节。这里判断的是课文所写的季节与秋收规律相符，并不是说“场”这个字本身表示收获。",
+        "knowledge_point": "四季农事规律识记",
+        "options": [],
+        "question": "“秋季里，稻上场”写的是秋季农事；按本课所学，秋天是收获的季节。",
+        "score": 2,
+        "type": "true_false",
+        "id": 3
+      },
+      {
+        "answer": "一群小朋友在操场上欢笑。",
+        "difficulty": 1,
+        "explanation": "答案是“一群小朋友在操场上欢笑”。题目说许多小朋友一起欢笑，表示许多人时常用“群”；“支”“条”“座”都不适合修饰这里的小朋友。",
+        "knowledge_point": "量词的正确使用",
+        "options": [
+          "一支小朋友在操场上欢笑。",
+          "一群小朋友在操场上欢笑。",
+          "一条小朋友在操场上欢笑。",
+          "一座小朋友在操场上欢笑。"
+        ],
+        "question": "小朋友们在操场上一起欢笑。下面哪句话的量词使用恰当？",
+        "score": 2,
+        "type": "choice",
+        "id": 4
+      },
+      {
+        "answer": "对",
+        "difficulty": 2,
+        "explanation": "“狐”左边是“犭”，题目问的是查字时先确定哪个部首。先确定“犭”部，再按字典的部首目录、检字表和正文步骤查找，所以判断为对。",
+        "knowledge_point": "部首查字法操作流程",
+        "options": [],
+        "question": "用部首查字法查“狐”字，应该先查“犭”部。",
+        "score": 2,
+        "type": "true_false",
+        "id": 5
+      },
+      {
+        "answer": "一根竹枝，一只海鸥",
+        "difficulty": 1,
+        "explanation": "答案是“一根竹枝，一只海鸥”。题目说的是一段竹枝，常用“根”；海鸥是单只动物，常用“只”。其他选项至少有一处量词与对应对象不搭配。",
+        "knowledge_point": "量词的正确使用",
+        "options": [
+          "一根竹枝，一只海鸥",
+          "一双竹枝，一头海鸥",
+          "一艘竹枝，一把海鸥",
+          "一扇竹枝，一座海鸥"
+        ],
+        "question": "桌上放着一段竹枝，海面上飞着一只海鸥。选出量词搭配恰当的一项。",
+        "score": 5,
+        "type": "choice",
+        "id": 6
+      },
+      {
+        "id": 7,
+        "type": "choice",
+        "score": 5,
+        "difficulty": 2,
+        "knowledge_point": "不同树木与动物的特征认知",
+        "question": "根据课文，“枫树秋天（  ）”，括号里填哪个词？",
+        "options": [
+          "穿绿装",
+          "叶儿红",
+          "披金装",
+          "百草香"
+        ],
+        "answer": "叶儿红",
+        "explanation": "枫树的特点是秋天叶子变红。"
+      },
+      {
+        "answer": "一艘军舰和一条帆船",
+        "difficulty": 1,
+        "explanation": "答案是“一艘军舰和一条帆船”。军舰常用“艘”，帆船可以用“条”；其他选项至少有一个量词不适合对应的船。",
+        "knowledge_point": "量词的正确使用",
+        "options": [
+          "一只军舰和一个帆船",
+          "一座军舰和一条帆船",
+          "一艘军舰和一条帆船",
+          "一口军舰和一双帆船"
+        ],
+        "question": "海上有一艘军舰和一条帆船。选出量词搭配恰当的一组。",
+        "score": 5,
+        "type": "choice",
+        "id": 8
+      },
+      {
+        "answer": "三画",
+        "difficulty": 1,
+        "explanation": "草字头写作“艹”，按部首笔画数计为三画。在部首目录中，应到三画部首一栏寻找“艹”。",
+        "knowledge_point": "部首查字法操作流程",
+        "options": [
+          "二画",
+          "三画",
+          "四画",
+          "五画"
+        ],
+        "question": "在部首目录中，“草字头”应该在几画里找？",
+        "score": 5,
+        "type": "choice",
+        "id": 9
+      },
+      {
+        "answer": "夏季",
+        "difficulty": 2,
+        "explanation": "答案是“夏季”。按本课所学，夏季农事忙，采桑、插秧都是课文写到的夏季农事；春季常见耕地、播种，秋季收获，冬季储藏或休整。",
+        "knowledge_point": "四季农事规律识记",
+        "options": [
+          "春季",
+          "夏季",
+          "秋季",
+          "冬季"
+        ],
+        "question": "按本课所学，采桑、插秧通常属于哪个季节的农事？",
+        "score": 5,
+        "type": "choice",
+        "id": 10
+      },
+      {
+        "id": 11,
+        "type": "choice",
+        "score": 5,
+        "difficulty": 2,
+        "knowledge_point": "不同树木与动物的特征认知",
+        "question": "阅读短文：小白兔说：“我是短尾巴。”小松鼠说：“我是大尾巴。”小象说：“我有一根长鼻子。”这段话描写了动物的什么？",
+        "options": [
+          "生活习惯",
+          "外形特征",
+          "捕捉本领",
+          "生活环境"
+        ],
+        "answer": "外形特征",
+        "explanation": "文中提到的尾巴、鼻子都是动物的身体部位，即外形特征。"
+      },
+      {
+        "answer": "第一笔",
+        "difficulty": 2,
+        "explanation": "题目给出的字典说明规定，难以确定部首的字先按第一笔查找。因此，按照这本字典的说明，先查第一笔；不能由此推断其他字典也一定采用同一办法。",
+        "knowledge_point": "部首查字法操作流程",
+        "options": [
+          "第一笔",
+          "最后一笔",
+          "中间一笔",
+          "最下面一画"
+        ],
+        "question": "一本字典的说明写着：“难以确定部首的字，先按第一笔查找。”按照这本字典的说明，遇到难以确定部首的字，先查什么？",
+        "score": 5,
+        "type": "choice",
+        "id": 12
+      },
+      {
+        "id": 13,
+        "type": "choice",
+        "score": 5,
+        "difficulty": 1,
+        "knowledge_point": "不同树木与动物的特征认知",
+        "question": "“人和动物是朋友”告诉我们要：",
+        "options": [
+          "去森林玩",
+          "保护动物",
+          "在家里喂养",
+          "观察动物"
+        ],
+        "answer": "保护动物",
+        "explanation": "《拍手歌》的主旨是关爱和保护动物。"
+      },
+      {
+        "answer": "犁",
+        "difficulty": 1,
+        "explanation": "答案是“犁”。犁是用来翻土的农具；棉是纺织材料，谷和麦是粮食作物名称。",
+        "knowledge_point": "四季农事规律识记",
+        "options": [
+          "棉",
+          "谷",
+          "麦",
+          "犁"
+        ],
+        "question": "下列哪个汉字表示农具？",
+        "score": 5,
+        "type": "choice",
+        "id": 14
+      },
+      {
+        "id": 15,
+        "type": "choice",
+        "score": 5,
+        "difficulty": 2,
+        "knowledge_point": "不同树木与动物的特征认知",
+        "question": "“百里香”通常是用来形容：",
+        "options": [
+          "桂花盛开",
+          "稻谷成熟",
+          "杨树高大",
+          "竹子翠绿"
+        ],
+        "answer": "桂花盛开",
+        "explanation": "形容花香浓郁常用“百里香”。"
+      },
+      {
+        "answer": "条",
+        "difficulty": 1,
+        "explanation": "答案是“条”。题目限定从“条、座、双”中选择，“一条小溪”搭配恰当；“座”常用于山等，“双”常用于成对的物品。",
+        "knowledge_point": "量词的正确使用",
+        "options": [],
+        "question": "从“条、座、双”中选一个填空：一（  ）小溪。",
+        "score": 5,
+        "type": "fill_blank_text",
+        "id": 16
+      },
+      {
+        "answer": "秋",
+        "difficulty": 2,
+        "explanation": "答案是“秋”。按本课所学，春天耕地播种，夏季农事忙，秋季收获，所以“秋收”中的季节字是“秋”。题目要求填一个字。",
+        "knowledge_point": "四季农事规律识记",
+        "options": [],
+        "question": "用一个字补全词语：春耕、夏忙、（　）收。",
+        "score": 5,
+        "type": "fill_blank_text",
+        "id": 17
+      },
+      {
+        "id": 18,
+        "type": "fill_blank_text",
+        "score": 5,
+        "difficulty": 1,
+        "knowledge_point": "不同树木与动物的特征认知",
+        "question": "（  ）树木活化石，银杏水杉满园载。",
+        "options": [],
+        "answer": "这种",
+        "explanation": "教材原文：银杏水杉活化石。"
+      },
+      {
+        "id": 19,
+        "type": "matching",
+        "score": 5,
+        "difficulty": 1,
+        "knowledge_point": "不同树木与动物的特征认知",
+        "question": "请将树木与其对应的特点连接起来：",
+        "options": [
+          "杨树",
+          "榕树",
+          "梧桐",
+          "木棉",
+          "叶片壮",
+          "高大",
+          "喜暖",
+          "树冠大"
+        ],
+        "answer": "A-2,B-4,C-1,D-3",
+        "explanation": "杨树高，榕树冠，梧桐手掌，木棉喜暖。"
+      },
+      {
+        "id": 20,
+        "type": "matching",
+        "score": 5,
+        "difficulty": 1,
+        "knowledge_point": "不同树木与动物的特征认知",
+        "question": "请将动物与其叫声或动作连接起来：",
+        "options": [
+          "猛虎",
+          "雄鹰",
+          "百灵",
+          "黄鹂",
+          "飞翔",
+          "下山",
+          "唱歌",
+          "深林"
+        ],
+        "answer": "A-2,B-1,C-4,D-3",
+        "explanation": "猛虎下山，雄鹰飞翔，黄鹂唱歌，百灵深林。"
+      },
+      {
+        "answer": "葡—艹",
+        "difficulty": 2,
+        "explanation": "“葡”的部首是“艹”，所以“葡—艹”对应正确。“笨”查“⺮”部，“酸”查“酉”部，“忙”查“忄”部，其他三组都不符合。",
+        "knowledge_point": "部首查字法操作流程",
+        "options": [
+          "葡—艹",
+          "葡—⺮",
+          "葡—酉",
+          "葡—忄"
+        ],
+        "question": "下面哪一组汉字和部首对应正确？",
+        "score": 5,
+        "type": "choice",
+        "id": 21
+      },
+      {
+        "id": 22,
+        "type": "word_order",
+        "score": 5,
+        "difficulty": 2,
+        "knowledge_point": "不同树木与动物的特征认知",
+        "question": "将下列词语排列成一句赞美大自然的话：",
+        "options": [
+          "我们要",
+          "动物",
+          "不仅要",
+          "爱护",
+          "保护",
+          "环境"
+        ],
+        "answer": "我们要,不仅要,保护,环境,爱护,动物",
+        "explanation": "考察递进关系句式的应用。"
+      },
+      {
+        "answer": "春、夏、秋、冬",
+        "difficulty": 2,
+        "explanation": "答案是“春、夏、秋、冬”。一年四季按时间先后依次为春季、夏季、秋季、冬季；依次写出题目给出的四个季节，得到这个顺序。",
+        "knowledge_point": "四季农事规律识记",
+        "options": [],
+        "question": "把四季按一年中的先后顺序排列：冬、秋、春、夏。请写出四个季节，用顿号隔开。",
+        "score": 5,
+        "type": "fill_blank_text",
+        "id": 23
+      },
+      {
+        "answer": "对",
+        "difficulty": 1,
+        "explanation": "答案是“对”。鞋通常成双使用，表示两只配成一双的鞋时可以说“一双鞋”，所以题干中的量词使用恰当。",
+        "knowledge_point": "量词的正确使用",
+        "options": [],
+        "question": "判断：“一双鞋”中的量词使用恰当。",
+        "score": 3,
+        "type": "true_false",
+        "id": 24
+      },
+      {
+        "answer": "一根竹枝",
+        "difficulty": 2,
+        "explanation": "答案是“一根竹枝”。题目明确说的是从竹子上折下的一段枝条，不是整株竹子；一段竹枝细长，常说“一根竹枝”。“棵”常用于整株植物，“艘”用于船，“双”用于成对的物品。",
+        "knowledge_point": "量词的正确使用",
+        "options": [
+          "一棵竹枝",
+          "一根竹枝",
+          "一艘竹枝",
+          "一双竹枝"
+        ],
+        "question": "小明从竹子上折下一段细长的枝条。下面哪种说法适合表示这段枝条？",
+        "score": 4,
+        "type": "choice",
+        "id": 25
+      },
+      {
+        "answer": "冬季",
+        "difficulty": 2,
+        "explanation": "答案是“冬季”。题目明确说庄稼已经收好，农家正在储藏粮食；按本课所学，秋季收获之后，冬季储藏或休整，因此对应冬季。",
+        "knowledge_point": "四季农事规律识记",
+        "options": [
+          "春季",
+          "夏季",
+          "秋季",
+          "冬季"
+        ],
+        "question": "秋季收好庄稼后，农家把粮食储藏起来。按本课所学，这项活动通常对应哪个季节？",
+        "score": 5,
+        "type": "choice",
+        "id": 26
+      },
+      {
+        "answer": "6",
+        "difficulty": 2,
+        "explanation": "题目已说明检字表按部首笔画数和除去部首后的笔画数排列，并给出“桥”除去“木”后是六画。因此应按剩余六画查找，空格填写“6”。",
+        "knowledge_point": "部首查字法操作流程",
+        "options": [],
+        "question": "字典的检字表按“部首笔画数、除去部首后的笔画数”排列。“桥”查“木”部；“木”是4画，“桥”除去“木”后是6画。只填一个数字：在检字表中按几画找“桥”？",
+        "score": 3,
+        "type": "fill_blank",
+        "id": 27
+      },
+      {
+        "answer": "检字表",
+        "difficulty": 3,
+        "explanation": "查字过程中，先查部首目录，再按目录提示到检字表找字。既然题目说明还没有查检字表，也还没有找到正文页码，下一步应先查检字表，而不是直接翻正文或重新查目录。",
+        "knowledge_point": "部首查字法操作流程",
+        "options": [],
+        "question": "查一个字时，小文已经在部首目录中找到部首对应的检字表页码，但还没有在检字表里找到这个字。下一步应查哪一部分？（填三个字）",
+        "score": 3,
+        "type": "fill_blank_text",
+        "id": 28
+      }
+    ]
+  },
+  "exam": {
+    "title": "二年级语文上册第二单元综合检测试卷",
+    "total_score": 100,
+    "time_minutes": 60,
+    "questions": [
+      {
+        "id": 1,
+        "type": "true_false",
+        "score": 2,
+        "difficulty": 1,
+        "knowledge_point": "不同树木与动物的特征认知",
+        "question": "锦鸡的羽毛非常漂亮，由于受到惊吓会开屏。",
+        "options": [],
+        "answer": "错",
+        "explanation": "开屏的是孔雀，不是锦鸡。"
+      },
+      {
+        "id": 2,
+        "type": "true_false",
+        "score": 2,
+        "difficulty": 2,
+        "knowledge_point": "部首查字法操作流程",
+        "question": "“深”字按照部首查字法，先查三点水，再查7画。",
+        "options": [],
+        "answer": "错",
+        "explanation": "“深”字除去部首“氵”，右边部分“罙”是8画。"
+      },
+      {
+        "id": 3,
+        "type": "true_false",
+        "score": 2,
+        "difficulty": 1,
+        "knowledge_point": "不同树木与动物的特征认知",
+        "question": "水杉是活化石。",
+        "options": [],
+        "answer": "对",
+        "explanation": "教材中明确记载水杉是活化石植物。"
+      },
+      {
+        "id": 4,
+        "type": "true_false",
+        "score": 2,
+        "difficulty": 2,
+        "knowledge_point": "四季农事规律识记",
+        "question": "“冬季里，雪飘飞，新制棉衣暖又轻。”写的是农民冬天的生活。",
+        "options": [],
+        "answer": "对",
+        "explanation": "《田家四季歌》描写了冬季农民的情况。"
+      },
+      {
+        "id": 5,
+        "type": "true_false",
+        "score": 2,
+        "difficulty": 1,
+        "knowledge_point": "量词的正确使用",
+        "question": "“一丛大山”这个词语用法正确。",
+        "options": [],
+        "answer": "错",
+        "explanation": "大山应用“座”，灌木、翠竹才用“丛”。"
+      },
+      {
+        "id": 6,
+        "type": "choice",
+        "score": 5,
+        "difficulty": 3,
+        "knowledge_point": "部首查字法操作流程",
+        "question": "如果要查“旗”字的部首，下列哪项是正确的？",
+        "options": [
+          "方",
+          "其",
+          "方部，总共14画",
+          "⺩"
+        ],
+        "answer": "方部，总共14画",
+        "explanation": "“旗”的部首是“方”，全字总笔画为14画。"
+      },
+      {
+        "id": 7,
+        "type": "choice",
+        "score": 5,
+        "difficulty": 2,
+        "knowledge_point": "量词的正确使用",
+        "question": "下列量词中，哪一个不适合用来形容“人”？",
+        "options": [
+          "位",
+          "个",
+          "层",
+          "群"
+        ],
+        "answer": "层",
+        "explanation": "“层”用于楼层或层级，不用于人。"
+      },
+      {
+        "id": 8,
+        "type": "choice",
+        "score": 5,
+        "difficulty": 1,
+        "knowledge_point": "不同树木与动物的特征认知",
+        "question": "“树木”被称为地球的什么？",
+        "options": [
+          "血液",
+          "肺",
+          "眼睛",
+          "心脏"
+        ],
+        "answer": "肺",
+        "explanation": "森林可以净化空气，常被称为“地球之肺”。"
+      },
+      {
+        "id": 9,
+        "type": "choice",
+        "score": 5,
+        "difficulty": 2,
+        "knowledge_point": "四季农事规律识记",
+        "question": "“早起勤耕作，归来（  ）。”句子中括号里应填：",
+        "options": [
+          "披月光",
+          "一身汗",
+          "戴红花",
+          "乐陶陶"
+        ],
+        "answer": "披月光",
+        "explanation": "出自原文，形容辛勤劳作到月亮出来才回家。"
+      },
+      {
+        "id": 10,
+        "type": "choice",
+        "score": 5,
+        "difficulty": 2,
+        "knowledge_point": "量词的正确使用",
+        "question": "选出量词使用错误的一项：",
+        "options": [
+          "一方鱼塘",
+          "一块稻田",
+          "一座花园",
+          "一把红旗"
+        ],
+        "answer": "一把红旗",
+        "explanation": "红旗通常说“一面红旗”。"
+      },
+      {
+        "id": 11,
+        "type": "choice",
+        "score": 5,
+        "difficulty": 3,
+        "knowledge_point": "不同树木与动物的特征认知",
+        "question": "儿歌阅读：公鸡公鸡真美丽，大红冠子花外衣。油亮脖子金黄脚，要比漂亮我第一。这首儿歌主要描写公鸡的哪方面？",
+        "options": [
+          "勤劳性格",
+          "捕食动作",
+          "色彩丰富的外形",
+          "生活环境"
+        ],
+        "answer": "色彩丰富的外形",
+        "explanation": "红冠、花外衣、金黄脚都体现了色彩的美丽。"
+      },
+      {
+        "id": 12,
+        "type": "choice",
+        "score": 5,
+        "difficulty": 2,
+        "knowledge_point": "不同树木与动物的特征认知",
+        "question": "古诗《墨梅》中“不要人夸好颜色，只留清气满乾坤”，这种树是指：",
+        "options": [
+          "梅树",
+          "柳树",
+          "松树",
+          "柏树"
+        ],
+        "answer": "梅树",
+        "explanation": "由诗名《墨梅》可知描写的是梅树。"
+      },
+      {
+        "id": 13,
+        "type": "choice",
+        "score": 5,
+        "difficulty": 1,
+        "knowledge_point": "部首查字法操作流程",
+        "question": "确定一个字的部首后，接下来应该在字典的哪个部分查找？",
+        "options": [
+          "拼音索引",
+          "检字表",
+          "正文最后页",
+          "封面"
+        ],
+        "answer": "检字表",
+        "explanation": "查字典顺序：部首目录 -> 检字表 -> 正文。"
+      },
+      {
+        "id": 14,
+        "type": "choice",
+        "score": 5,
+        "difficulty": 2,
+        "knowledge_point": "四季农事规律识记",
+        "question": "秋天到了，田野里到处是收获的景象，我们可以用哪个词形容？",
+        "options": [
+          "春暖花开",
+          "五谷丰登",
+          "冰天雪地",
+          "生机勃勃"
+        ],
+        "answer": "五谷丰登",
+        "explanation": "五谷丰登专门形容粮食丰收。"
+      },
+      {
+        "id": 15,
+        "type": "choice",
+        "score": 5,
+        "difficulty": 3,
+        "knowledge_point": "部首查字法操作流程",
+        "question": "“园”字查字典，下列说法正确的是：",
+        "options": [
+          "先查元，再查3画",
+          "先查方框，再查4画",
+          "先查方框，再查7画",
+          "先查元，再查7画"
+        ],
+        "answer": "先查方框，再查4画",
+        "explanation": "全包围字查外框，除去部首后内部“元”是4画。"
+      },
+      {
+        "id": 16,
+        "type": "fill_blank_text",
+        "score": 5,
+        "difficulty": 2,
+        "knowledge_point": "量词的正确使用",
+        "question": "写出合适的量词：一（  ）石桥。",
+        "options": [],
+        "answer": "座",
+        "explanation": "建筑、大山常用“座”。"
+      },
+      {
+        "id": 17,
+        "type": "fill_blank_text",
+        "score": 5,
+        "difficulty": 2,
+        "knowledge_point": "不同树木与动物的特征认知",
+        "question": "什么树叶像手掌？",
+        "options": [],
+        "answer": "梧桐",
+        "explanation": "梧桐树叶形状似掌。"
+      },
+      {
+        "id": 18,
+        "type": "fill_blank_text",
+        "score": 5,
+        "difficulty": 3,
+        "knowledge_point": "部首查字法操作流程",
+        "question": "用部首查字法，“装”字查（  ）部。",
+        "options": [],
+        "answer": "衣",
+        "explanation": "“装”是上下结构，部首在下部是“衣”。"
+      },
+      {
+        "id": 19,
+        "type": "matching",
+        "score": 5,
+        "difficulty": 2,
+        "knowledge_point": "四季农事规律识记",
+        "question": "将季节与对应农事活动连起来：",
+        "options": [
+          "春",
+          "夏",
+          "秋",
+          "冬",
+          "采桑",
+          "播种",
+          "储藏",
+          "打场"
+        ],
+        "answer": "A-2,B-1,C-4,D-3",
+        "explanation": "春种，夏忙，秋收，冬藏。"
+      },
+      {
+        "id": 20,
+        "type": "matching",
+        "score": 5,
+        "difficulty": 1,
+        "knowledge_point": "量词的正确使用",
+        "question": "将物品与常用量词连起来：",
+        "options": [
+          "小溪",
+          "圆月",
+          "翠竹",
+          "鲜花",
+          "束",
+          "条",
+          "竿",
+          "轮"
+        ],
+        "answer": "A-2,B-4,C-3,D-1",
+        "explanation": "搭配关系：溪-条，月-轮，竹-竿，花-束。"
+      },
+      {
+        "id": 21,
+        "type": "matching",
+        "score": 5,
+        "difficulty": 2,
+        "knowledge_point": "不同树木与动物的特征认知",
+        "question": "动物与生活场所连一连：",
+        "options": [
+          "丛林",
+          "蓝天",
+          "竹林",
+          "池塘",
+          "鸳鸯",
+          "熊猫",
+          "百灵",
+          "雄鹰"
+        ],
+        "answer": "A-3,B-4,C-2,D-1",
+        "explanation": "百灵在丛林，鸳鸯在池塘，雄鹰在天，熊猫在竹林。"
+      },
+      {
+        "id": 22,
+        "type": "word_order",
+        "score": 5,
+        "difficulty": 2,
+        "knowledge_point": "不同树木与动物的特征认知",
+        "question": "将词语排成描写秋游的句子：",
+        "options": [
+          "红红的",
+          "枫叶",
+          "真像",
+          "手掌",
+          "红红的"
+        ],
+        "answer": "红红的,枫叶,真像,红红的,手掌",
+        "explanation": "描述秋天景物的特征。"
+      },
+      {
+        "id": 23,
+        "type": "word_order",
+        "score": 5,
+        "difficulty": 3,
+        "knowledge_point": "量词的正确使用",
+        "question": "将数量词语排成优美的句子：",
+        "options": [
+          "一只小鸟",
+          "掠过",
+          "平静的",
+          "正飞快地",
+          "水面"
+        ],
+        "answer": "一只小鸟,正飞快地,掠过,平静的,水面",
+        "explanation": "考察主谓宾搭配和量词应用。"
+      }
+    ]
+  },
+  "knowledge_summary": [
+    {
+      "common_mistakes": [
+        "把“支”用于一群人；表示许多人时常说“一群人”。",
+        "把表示枝条的量词直接套用到整株植物上；要先看清说的是整株竹子还是一段竹枝。",
+        "只凭形状猜量词，不看具体名词和所指对象；军舰常说“一艘”，海鸥常说“一只”。"
+      ],
+      "core_concept": "量词表示人或事物的单位，常放在数词后、名词前。量词要和名词及具体所指搭配，例如“一群小朋友”“一双鞋”“一艘军舰”“一条小溪”。同一种植物也要看所指对象：整株竹子可说“一棵竹子”，一段竹枝可说“一根竹枝”。",
+      "key_formula": "常见表达：数词 + 量词 + 名词。例如：一群小朋友、一双鞋、一艘军舰。",
+      "point": "量词的正确使用",
+      "tips": "先看清说的是什么、数量是多少，再把数词、量词和名词连起来读一读。遇到容易混淆的对象，先分清所指：是整株植物还是一段枝条，是成对的物品还是单件物品。"
+    },
+    {
+      "point": "不同树木与动物的特征认知",
+      "core_concept": "通过对树木外形（如手掌状、针状）和生活习性（如喜暖、耐寒）的观察，以及对动物动作、外貌的识记，培养对大自然的热爱和环保意识。重点掌握文中提到的典型动植物特征。",
+      "key_formula": "抓住关键特征词（如：高、大、红、暖、飞、鸣）进行识别",
+      "common_mistakes": [
+        "混淆银杏叶和松树叶的形状",
+        "不清楚哪些动物是受保护的益鸟"
+      ],
+      "tips": "可以编顺口溜记忆，如：梧桐手掌、枫叶红、水杉银杏活化石。"
+    },
+    {
+      "common_mistakes": [
+        "把四季顺序记乱，误把春季播种和秋季收获放在同一阶段。",
+        "把夏季的采桑、插秧误记到秋季；按本课所学，这些是夏季农事。"
+      ],
+      "core_concept": "四季农事有大致的先后规律：春天耕地、播种，夏天农事忙，秋天收获，冬天储藏或休整。季节与农事的联系帮助我们认识一年中农业活动的顺序；实际农事也可能受地区、作物和天气影响。",
+      "key_formula": "春耕播种，夏忙农事，秋天收获，冬季储藏或休整；按春、夏、秋、冬的顺序记忆。",
+      "point": "四季农事规律识记",
+      "tips": "先排好春、夏、秋、冬，再把熟悉的农事活动放到对应季节。比较时抓住“播种在收获前”“秋季收获”等线索，不要把不确定的活动次序说成唯一固定安排。"
+    },
+    {
+      "common_mistakes": [
+        "把部首的笔画数和整字的笔画数混为一谈。",
+        "在检字表中数整字笔画，而不是除去部首后的笔画。",
+        "查到检字表中的正文页码后，忘记翻正文。",
+        "不同字典对难检字的处理可能不同，不能把某一本字典的说明当成所有字典通用的规则。"
+      ],
+      "core_concept": "知道一个字怎么写、但不知道它怎么读时，可以用部首查字法查字。先确定部首并查部首目录，接着在检字表中按部首笔画数和除去部首后的笔画数找字，记下正文页码，最后翻到正文查字。具体查法和页码按手边字典的说明及编排操作。",
+      "key_formula": "确定部首 → 查部首目录，记下检字表页码 → 在检字表按部首笔画数和剩余笔画数找字，记下正文页码 → 翻正文查字。",
+      "point": "部首查字法操作流程",
+      "tips": "按步骤查，不跳步。比如查“河”，先确定“氵”是查找的部首，再按字典目录找到相应检字表；按检字表的说明找到“河”及正文页码，最后按页码翻正文。遇到难以确定部首的字，先看字典的查字说明，不要自行认定所有字典都按同一规则处理。"
+    }
+  ]
+}

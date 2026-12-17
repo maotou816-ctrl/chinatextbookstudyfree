@@ -1,0 +1,901 @@
+{
+  "textbook": "人教版小学数学一年级上册",
+  "unit": "1~5的认识和加减法",
+  "unit_number": 3,
+  "unit_test": {
+    "title": "第3单元「1~5的认识和加减法」基础达标测验",
+    "total_score": 160,
+    "time_minutes": 40,
+    "questions": [
+      {
+        "type": "true_false",
+        "score": 2,
+        "difficulty": 1,
+        "knowledge_point": "1~5的基数与序数含义",
+        "question": "5个小朋友从队伍前面往后排成一队。从前往后数，小明排第2个。小明后面有3个小朋友。",
+        "options": [],
+        "answer": "对",
+        "explanation": "从前往后数，小明是第2个，他前面有1个小朋友。小明和他前面的小朋友共占前2个位置；全队有5人，后面的位置是第3、第4、第5个，共有3人，所以说法正确。",
+        "id": 1
+      },
+      {
+        "type": "true_false",
+        "score": 2,
+        "difficulty": 1,
+        "knowledge_point": "0的认识与相关加减法",
+        "question": "1～5中的一个数加上0，结果还是这个数。",
+        "options": [],
+        "answer": "对",
+        "explanation": "1～5中的数加上0，表示没有增加数量，所以结果还是原来的数。例如，1个物品再添0个，仍是1个。因此这个说法正确。",
+        "id": 2
+      },
+      {
+        "type": "true_false",
+        "score": 2,
+        "difficulty": 1,
+        "knowledge_point": "通过符号(=、>、<)比较大小",
+        "question": "3比4大，所以可以用符号 3 > 4 表示。",
+        "options": [],
+        "answer": "错",
+        "explanation": "3比4小，不是比4大。3和4的大小关系应写成3<4，所以题目中的说法是错的。",
+        "id": 3
+      },
+      {
+        "type": "true_false",
+        "score": 2,
+        "difficulty": 2,
+        "knowledge_point": "5以内数的分与合",
+        "question": "把5个苹果分给两个小朋友，只有一种分法。",
+        "options": [],
+        "answer": "错",
+        "explanation": "5个苹果可以分成1个和4个，也可以分成2个和3个。这至少有两种分法，所以“只有一种分法”不对。",
+        "id": 4
+      },
+      {
+        "type": "true_false",
+        "score": 2,
+        "difficulty": 2,
+        "knowledge_point": "减法的初步认识",
+        "question": "5颗糖果，拿走2颗后还剩3颗。有人说：“要求还剩多少，算式应是2－5＝3。”这个说法对吗？",
+        "options": [],
+        "answer": "错",
+        "explanation": "原来有5颗，拿走2颗，要求还剩多少，应从原来的总数中减去拿走的数量，列式为5－2＝3。2是拿走的数量，不是原来的总数，所以2－5＝3不符合题意。",
+        "id": 5
+      },
+      {
+        "type": "choice",
+        "score": 5,
+        "difficulty": 1,
+        "knowledge_point": "1~5的基数与序数含义",
+        "question": "把1、2、3、4、5按从小到大的顺序排好，排在最中间的是哪个数？",
+        "options": [
+          "2",
+          "4",
+          "3",
+          "5"
+        ],
+        "answer": "3",
+        "explanation": "从小到大排列是1、2、3、4、5。中间的位置是第3个，排在这个位置上的数是3。",
+        "id": 6
+      },
+      {
+        "type": "choice",
+        "score": 5,
+        "difficulty": 1,
+        "knowledge_point": "通过符号(=、>、<)比较大小",
+        "question": "下面哪一个大小关系写对了？",
+        "options": [
+          "2>5",
+          "2<5",
+          "2=5",
+          "5<2"
+        ],
+        "answer": "2<5",
+        "explanation": "2比5小，所以左边的数小于右边的数，应写成2<5。其余关系分别表示2比5大、2和5一样大，或5比2小，都不符合这两个数的实际大小。",
+        "id": 7
+      },
+      {
+        "type": "choice",
+        "score": 5,
+        "difficulty": 1,
+        "knowledge_point": "5以内数的分与合",
+        "question": "4可以分成2和几？",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "answer": "2",
+        "explanation": "4分成两部分，其中一部分是2，另一部分也要是2，因为2和2合起来是4。",
+        "id": 8
+      },
+      {
+        "type": "choice",
+        "score": 5,
+        "difficulty": 1,
+        "knowledge_point": "加法的初步认识",
+        "question": "树上有2只小鸟，又飞来了3只，现在一共有几只？",
+        "options": [
+          "1只",
+          "4只",
+          "5只",
+          "0只"
+        ],
+        "answer": "5只",
+        "explanation": "原来有2只，又飞来3只，是把两部分合起来求总数，所以用加法：2+3=5。现在一共有5只小鸟。",
+        "id": 9
+      },
+      {
+        "type": "choice",
+        "score": 5,
+        "difficulty": 2,
+        "knowledge_point": "减法的初步认识",
+        "question": "小明有5块饼干，吃了一些后还剩1块，吃了多少块？",
+        "options": [
+          "2块",
+          "3块",
+          "4块",
+          "5块"
+        ],
+        "answer": "4块",
+        "explanation": "原来有5块，剩下1块，吃掉的数量是5－1＝4，所以吃了4块。吃掉的4块和剩下的1块合起来是5块，符合原来的数量。",
+        "id": 10
+      },
+      {
+        "type": "choice",
+        "score": 5,
+        "difficulty": 1,
+        "knowledge_point": "0的认识与相关加减法",
+        "question": "计算 4 - 0 = ○，圈里应填什么？",
+        "options": [
+          "4",
+          "0",
+          "5",
+          "1"
+        ],
+        "answer": "4",
+        "explanation": "减去0表示没有拿走任何东西，原来有4个，仍然有4个，所以4-0=4。",
+        "id": 11
+      },
+      {
+        "type": "choice",
+        "score": 5,
+        "difficulty": 2,
+        "knowledge_point": "1~5的基数与序数含义",
+        "question": "一队小朋友排队，从前往后数小红排第3，小红前面有几个人？",
+        "options": [
+          "1人",
+          "2人",
+          "3人",
+          "4人"
+        ],
+        "answer": "2人",
+        "explanation": "从前往后数，第1个和第2个小朋友在小红前面。小红排第3，所以她前面有2个人。",
+        "id": 12
+      },
+      {
+        "type": "choice",
+        "score": 5,
+        "difficulty": 1,
+        "knowledge_point": "加法的初步认识",
+        "question": "下面哪个算式的得数是5？",
+        "options": [
+          "1+3",
+          "2+2",
+          "3+2",
+          "0+4"
+        ],
+        "answer": "3+2",
+        "explanation": "分别计算：1+3=4，2+2=4，3+2=5，0+4=4。只有3+2的得数是5。",
+        "id": 13
+      },
+      {
+        "type": "choice",
+        "score": 5,
+        "difficulty": 1,
+        "knowledge_point": "减法的初步认识",
+        "question": "算式 4－1 的结果是多少？",
+        "options": [
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "answer": "3",
+        "explanation": "从4个里去掉1个，剩下3个，所以4－1＝3。",
+        "id": 14
+      },
+      {
+        "type": "choice",
+        "score": 5,
+        "difficulty": 1,
+        "knowledge_point": "0的认识与相关加减法",
+        "question": "盒子里原来有3块积木，拿出3块后，盒子里还剩几块？",
+        "options": [
+          "1块",
+          "3块",
+          "2块",
+          "0块"
+        ],
+        "answer": "0块",
+        "explanation": "盒子里原来有3块积木，拿出的也是3块，表示全部拿走了，没有剩下积木，所以还剩0块。",
+        "id": 15
+      },
+      {
+        "type": "choice",
+        "score": 5,
+        "difficulty": 1,
+        "knowledge_point": "通过符号(=、>、<)比较大小",
+        "question": "和 4 相等的数是哪个？",
+        "options": [
+          "3",
+          "4",
+          "5",
+          "0"
+        ],
+        "answer": "4",
+        "explanation": "题目要找和4一样大的数。选项中的4与4相等，可以写成4=4；3、5和0都不等于4。",
+        "id": 16
+      },
+      {
+        "type": "choice",
+        "score": 5,
+        "difficulty": 2,
+        "knowledge_point": "5以内数的分与合",
+        "question": "5可以分成几和几？",
+        "options": [
+          "1和3",
+          "2和2",
+          "4和1",
+          "3和3"
+        ],
+        "answer": "4和1",
+        "explanation": "两个部分合起来要是5。4和1合起来是5；1和3、2和2合起来是4，3和3合起来是6，所以只有4和1符合。",
+        "id": 17
+      },
+      {
+        "type": "choice",
+        "score": 5,
+        "difficulty": 3,
+        "knowledge_point": "加法的初步认识",
+        "question": "已知 ○ + 1 = 4，那么 ○ 应该是几？",
+        "options": [
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "answer": "3",
+        "explanation": "○表示一个数，这个数加上1等于4。3加1等于4，所以○里应填3。检验：3+1=4。",
+        "id": 18
+      },
+      {
+        "type": "fill_blank",
+        "score": 5,
+        "difficulty": 1,
+        "knowledge_point": "5以内数的分与合",
+        "question": "5可以分成2和 ___。",
+        "options": [],
+        "answer": "3",
+        "explanation": "整体是5，已知一部分是2。另一部分是3，因为2和3合起来是5。",
+        "id": 19
+      },
+      {
+        "type": "fill_blank",
+        "score": 5,
+        "difficulty": 2,
+        "knowledge_point": "1~5的基数与序数含义",
+        "question": "一栋楼没有地下层，地面上的楼层从下往上依次叫第1层、第2层……小明家住在第4层，小明家下面有 ___ 层。（填一个数字）",
+        "options": [],
+        "answer": "3",
+        "explanation": "楼层从下往上编号，且没有地下层。第4层下面是第1层、第2层和第3层，共3层，所以填3。",
+        "id": 20
+      },
+      {
+        "type": "fill_blank",
+        "score": 5,
+        "difficulty": 1,
+        "knowledge_point": "加法的初步认识",
+        "question": "停车场原来有1辆车，又开进来4辆，现在共有 ___ 辆车。",
+        "options": [],
+        "answer": "5",
+        "explanation": "原来有1辆，又开进来4辆，要把两部分合起来，用加法计算：1+4=5。现在共有5辆车。",
+        "id": 21
+      },
+      {
+        "type": "calculation",
+        "score": 5,
+        "difficulty": 1,
+        "knowledge_point": "减法的初步认识",
+        "question": "4－2＝____",
+        "options": [],
+        "answer": "2",
+        "explanation": "从4个里去掉2个，还剩2个，所以4－2＝2。留下的2个和去掉的2个合起来是4个。",
+        "id": 22
+      },
+      {
+        "type": "calculation",
+        "score": 5,
+        "difficulty": 1,
+        "knowledge_point": "0的认识与相关加减法",
+        "question": "0 + 5 = ?",
+        "options": [],
+        "answer": "5",
+        "explanation": "0表示没有。把0和5合起来，数量仍是5，所以0+5=5。",
+        "id": 23
+      },
+      {
+        "type": "choice",
+        "score": 5,
+        "difficulty": 2,
+        "knowledge_point": "1~5的基数与序数含义",
+        "question": "有5朵花从左到右排成一排。小乐说：“第4朵花表示一共有4朵花。”下面哪句话正确？",
+        "options": [
+          "小乐说得对，一共有4朵花",
+          "第4朵表示位置，这一排一共有5朵花",
+          "第4朵表示这一排一共有4朵花",
+          "第4朵表示这一排一共有1朵花"
+        ],
+        "answer": "第4朵表示位置，这一排一共有5朵花",
+        "explanation": "题目说明这一排有5朵花，所以总数是5。“第4朵”表示从左往右数时的位置，不表示总数是4。",
+        "id": 24
+      },
+      {
+        "type": "fill_blank",
+        "score": 5,
+        "difficulty": 1,
+        "knowledge_point": "1~5的基数与序数含义",
+        "question": "桌上摆着4个三角形：△ △ △ △。一共有 ___ 个三角形。（填一个数字）",
+        "options": [],
+        "answer": "4",
+        "explanation": "桌上摆着4个三角形，依次点数是1个、2个、3个、4个，所以一共有4个。",
+        "id": 25
+      },
+      {
+        "type": "choice",
+        "score": 5,
+        "difficulty": 2,
+        "knowledge_point": "通过符号(=、>、<)比较大小",
+        "question": "先算左边，再选出正确的比较式。",
+        "options": [
+          "2+2>5",
+          "2+2=5",
+          "2+2<3",
+          "2+2<5"
+        ],
+        "answer": "2+2<5",
+        "explanation": "先算左边：2+2=4。4比5小，所以2+2<5正确；4不等于5，也不大于5，更不小于3。",
+        "id": 26
+      },
+      {
+        "type": "fill_blank_text",
+        "score": 3,
+        "difficulty": 1,
+        "knowledge_point": "通过符号(=、>、<)比较大小",
+        "question": "在□中填一个符号（=、>、<）：2 □ 3",
+        "options": [],
+        "answer": "<",
+        "explanation": "左边是2，右边是3。2比3小，所以应填小于号，写成2<3。",
+        "id": 27
+      },
+      {
+        "type": "choice",
+        "score": 5,
+        "difficulty": 2,
+        "knowledge_point": "通过符号(=、>、<)比较大小",
+        "question": "把1、3、5按从小到大排列，并用符号连接，哪一项正确？",
+        "options": [
+          "5>3>1",
+          "1>3>5",
+          "3<1<5",
+          "1<3<5"
+        ],
+        "answer": "1<3<5",
+        "explanation": "从小到大排列时，每个数都要比它右边的数小。1比3小，3比5小，所以正确的连接方式是1<3<5。",
+        "id": 28
+      },
+      {
+        "type": "fill_blank",
+        "score": 5,
+        "difficulty": 1,
+        "knowledge_point": "5以内数的分与合",
+        "question": "盒里一共有4颗珠子，分成左右两堆，左边有1颗，右边有 ___ 颗。",
+        "options": [],
+        "answer": "3",
+        "explanation": "珠子分成左右两堆，左右两堆合起来是4颗。左边有1颗，另一堆有3颗，因为1和3合起来是4。",
+        "id": 29
+      },
+      {
+        "type": "choice",
+        "score": 5,
+        "difficulty": 2,
+        "knowledge_point": "5以内数的分与合",
+        "question": "5颗棋子分成左、右两堆，左边比右边多1颗。左边和右边各有几颗？",
+        "options": [
+          "左边1颗，右边4颗",
+          "左边2颗，右边3颗",
+          "左边4颗，右边1颗",
+          "左边3颗，右边2颗"
+        ],
+        "answer": "左边3颗，右边2颗",
+        "explanation": "左右两堆合起来要有5颗，且左边要比右边多1颗。3颗和2颗合起来是5颗，左边也比右边多1颗，符合两个条件。",
+        "id": 30
+      },
+      {
+        "type": "choice",
+        "score": 5,
+        "difficulty": 2,
+        "knowledge_point": "加法的初步认识",
+        "question": "左边有2枚棋子，右边有1枚棋子。把两边的棋子合起来，下面哪个算式表示合起来的总数？",
+        "options": [
+          "2-1",
+          "1+1",
+          "3+1",
+          "2+1"
+        ],
+        "answer": "2+1",
+        "explanation": "左边有2枚，右边有1枚，合起来求总数要用加法，因此算式是2+1。两部分合起来是3枚。",
+        "id": 31
+      },
+      {
+        "type": "calculation",
+        "score": 5,
+        "difficulty": 1,
+        "knowledge_point": "加法的初步认识",
+        "question": "计算：1+1=___",
+        "options": [],
+        "answer": "2",
+        "explanation": "把1个和另1个合起来，数一数共2个，所以1+1=2。",
+        "id": 32
+      },
+      {
+        "type": "choice",
+        "score": 5,
+        "difficulty": 2,
+        "knowledge_point": "减法的初步认识",
+        "question": "5个棋子分成拿走的和留下的两部分，留下的比拿走的多1个。拿走几个？",
+        "options": [
+          "3个",
+          "2个",
+          "1个",
+          "4个"
+        ],
+        "answer": "2个",
+        "explanation": "拿走2个，留下3个，两部分合起来是5个，且留下的比拿走的多1个，因此符合题意，拿走2个。",
+        "id": 33
+      },
+      {
+        "type": "calculation",
+        "score": 5,
+        "difficulty": 2,
+        "knowledge_point": "减法的初步认识",
+        "question": "有一些积木，拿走2块后还剩2块。原来有多少块？____块",
+        "options": [],
+        "answer": "4",
+        "explanation": "原来的积木分成拿走的2块和剩下的2块，所以原来有2＋2＝4块。",
+        "id": 34
+      },
+      {
+        "type": "fill_blank",
+        "score": 2,
+        "difficulty": 1,
+        "knowledge_point": "0的认识与相关加减法",
+        "question": "篮子里一个球也没有。篮子里有几个球？（填一个数字）____",
+        "options": [],
+        "answer": "0",
+        "explanation": "篮子里一个球也没有，表示球的个数是0，所以应填0。",
+        "id": 35
+      },
+      {
+        "type": "choice",
+        "score": 5,
+        "difficulty": 2,
+        "knowledge_point": "0的认识与相关加减法",
+        "question": "每次都从5个圆片开始，分别拿走0个或5个。哪句话正确？",
+        "options": [
+          "拿走0个剩0个，拿走5个剩5个。",
+          "拿走0个剩5个，拿走5个剩0个。",
+          "两种情况都剩5个。",
+          "两种情况都剩0个。"
+        ],
+        "answer": "拿走0个剩5个，拿走5个剩0个。",
+        "explanation": "每次开始时都有5个圆片。拿走0个表示没有拿走，仍剩5个；拿走5个表示全部拿走，剩0个。因此“拿走0个剩5个，拿走5个剩0个”正确。",
+        "id": 36
+      }
+    ]
+  },
+  "exam": {
+    "title": "第3单元「1~5的认识和加减法」综合能力测试",
+    "total_score": 100,
+    "time_minutes": 60,
+    "questions": [
+      {
+        "id": 1,
+        "type": "true_false",
+        "score": 2,
+        "difficulty": 1,
+        "knowledge_point": "0的认识与相关加减法",
+        "question": "0和任何数相乘都得0。（本单元考查范围：0比1小）",
+        "options": [],
+        "answer": "对",
+        "explanation": "虽然主要学加减，但0表示没有的概念是基础。在加减中，$0 + 0 = 0$，$0 - 0 = 0$。"
+      },
+      {
+        "id": 2,
+        "type": "true_false",
+        "score": 2,
+        "difficulty": 2,
+        "knowledge_point": "通过符号(=、>、<)比较大小",
+        "question": "算式 $2 + 1$ 的结果比 $5 - 3$ 的结果大。",
+        "options": [],
+        "answer": "对",
+        "explanation": "$2 + 1 = 3$，$5 - 3 = 2$，$3 > 2$，所以正确。"
+      },
+      {
+        "id": 3,
+        "type": "true_false",
+        "score": 2,
+        "difficulty": 1,
+        "knowledge_point": "加法的初步认识",
+        "question": "2和3合起来是5。",
+        "options": [],
+        "answer": "对",
+        "explanation": "加法就是合并的意思，$2 + 3 = 5$。"
+      },
+      {
+        "id": 4,
+        "type": "true_false",
+        "score": 2,
+        "difficulty": 2,
+        "knowledge_point": "1~5的基数与序数含义",
+        "question": "第5个数就是指一共有5个数。",
+        "options": [],
+        "answer": "错",
+        "explanation": "“第5”是指序数，指特定排在第5位置的那一个；“一共5个”是基数，指总数。两者含义不同。"
+      },
+      {
+        "id": 5,
+        "type": "true_false",
+        "score": 2,
+        "difficulty": 3,
+        "knowledge_point": "5以内数的分与合",
+        "question": "只要两个数的和是5，这两个数就一定是2和3。",
+        "options": [],
+        "answer": "错",
+        "explanation": "还可能是1和4，或者0和5。"
+      },
+      {
+        "id": 6,
+        "type": "choice",
+        "score": 5,
+        "difficulty": 1,
+        "knowledge_point": "1~5的基数与序数含义",
+        "question": "1, 2, ( ), 4, 5。括号里应该填几？",
+        "options": [
+          "0",
+          "3",
+          "5",
+          "1"
+        ],
+        "answer": "3",
+        "explanation": "这是按照从小到大的顺序排列，2后面是3。"
+      },
+      {
+        "id": 7,
+        "type": "choice",
+        "score": 5,
+        "difficulty": 2,
+        "knowledge_point": "通过符号(=、>、<)比较大小",
+        "question": "下面的算式中，得数最大的是哪个？",
+        "options": [
+          "1+2",
+          "5-0",
+          "3+1",
+          "4-2"
+        ],
+        "answer": "5-0",
+        "explanation": "$1+2=3$, $5-0=5$, $3+1=4$, $4-2=2$。5最大。"
+      },
+      {
+        "id": 8,
+        "type": "choice",
+        "score": 5,
+        "difficulty": 1,
+        "knowledge_point": "5以内数的分与合",
+        "question": "把4个饼干分给两个小朋友，每人分得同样多，每人分几个？",
+        "options": [
+          "1个",
+          "2个",
+          "3个",
+          "4个"
+        ],
+        "answer": "2个",
+        "explanation": "4可以分成2和2，所以每人分2个正好分完且相等。"
+      },
+      {
+        "id": 9,
+        "type": "choice",
+        "score": 5,
+        "difficulty": 2,
+        "knowledge_point": "加法的初步认识",
+        "question": "一共有5个气球，左手拿了2个，右手拿了几个？",
+        "options": [
+          "2个",
+          "3个",
+          "4个",
+          "5个"
+        ],
+        "answer": "3个",
+        "explanation": "总数5减去左手的2等于右手的：$5 - 2 = 3$。验证：$2 + 3 = 5$ ✓。"
+      },
+      {
+        "id": 10,
+        "type": "choice",
+        "score": 5,
+        "difficulty": 3,
+        "knowledge_point": "减法的初步认识",
+        "question": "5 - ( ) > 3，括号里可以填几？",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "answer": "1",
+        "explanation": "如果填1，$5 - 1 = 4$，$4 > 3$ 成立；填2则得2不大于3；填3得2不大于3；填4得1不大于3。"
+      },
+      {
+        "id": 11,
+        "type": "choice",
+        "score": 5,
+        "difficulty": 1,
+        "knowledge_point": "0的认识与相关加减法",
+        "question": "小猫钓鱼，一条也没钓到，用哪个数表示？",
+        "options": [
+          "1",
+          "2",
+          "0",
+          "3"
+        ],
+        "answer": "0",
+        "explanation": "0表示一个也没有。"
+      },
+      {
+        "id": 12,
+        "type": "choice",
+        "score": 5,
+        "difficulty": 2,
+        "knowledge_point": "1~5的基数与序数含义",
+        "question": "从1数到5，第4个数是多少？",
+        "options": [
+          "3",
+          "4",
+          "5",
+          "2"
+        ],
+        "answer": "4",
+        "explanation": "1（第一），2（第二），3（第三），4（第四），所以是4。"
+      },
+      {
+        "id": 13,
+        "type": "choice",
+        "score": 5,
+        "difficulty": 2,
+        "knowledge_point": "通过符号(=、>、<)比较大小",
+        "question": "如果 $\bigcirc < 3$，那么 $\bigcirc$ 可能是几？",
+        "options": [
+          "3",
+          "4",
+          "5",
+          "2"
+        ],
+        "answer": "2",
+        "explanation": "比3小的数有0, 1, 2。选项中只有2符合要求。"
+      },
+      {
+        "id": 14,
+        "type": "choice",
+        "score": 5,
+        "difficulty": 1,
+        "knowledge_point": "5以内数的分与合",
+        "question": "3可以分成1和几？",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "answer": "2",
+        "explanation": "$1 + 2 = 3$，所以3可以分成1和2。"
+      },
+      {
+        "id": 15,
+        "type": "choice",
+        "score": 5,
+        "difficulty": 2,
+        "knowledge_point": "加法的初步认识",
+        "question": "$2 + 2$ 的得数和下面哪个算式相同？",
+        "options": [
+          "5-1",
+          "1+1",
+          "3+2",
+          "4-3"
+        ],
+        "answer": "5-1",
+        "explanation": "$2+2=4$。选项：$5-1=4$，$1+1=2$，$3+2=5$，$4-3=1$。故选 5-1。"
+      },
+      {
+        "id": 16,
+        "type": "choice",
+        "score": 5,
+        "difficulty": 1,
+        "knowledge_point": "减法的初步认识",
+        "question": "5个苹果，吃了5个，还剩几个？",
+        "options": [
+          "0个",
+          "5个",
+          "1个",
+          "10个"
+        ],
+        "answer": "0个",
+        "explanation": "$5 - 5 = 0$。"
+      },
+      {
+        "id": 17,
+        "type": "choice",
+        "score": 5,
+        "difficulty": 3,
+        "knowledge_point": "0的认识与相关加减法",
+        "question": "已知 $\triangle - \triangle = 0$，且 $\triangle + \triangle = 4$，那么 $\triangle$ 是多少？",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "answer": "2",
+        "explanation": "相同的两个数相加等于4，只有 $2 + 2 = 4$，所以 $\triangle$ 是 2。"
+      },
+      {
+        "id": 18,
+        "type": "choice",
+        "score": 5,
+        "difficulty": 3,
+        "knowledge_point": "1~5的基数与序数含义",
+        "question": "一群小动物排队，公鸡前面有2只，后面有2只，一共有几只小动物？",
+        "options": [
+          "3只",
+          "4只",
+          "5只",
+          "2只"
+        ],
+        "answer": "5只",
+        "explanation": "前面2只 + 公鸡1只 + 后面2只 = 5只。$2 + 1 + 2 = 5$。"
+      },
+      {
+        "id": 19,
+        "type": "fill_blank",
+        "score": 5,
+        "difficulty": 1,
+        "knowledge_point": "通过符号(=、>、<)比较大小",
+        "question": "在 1, 5, 3 这三个数中，最大的数是 ___。",
+        "options": [],
+        "answer": "5",
+        "explanation": "比较大小：$5 > 3 > 1$，最大的数是5。"
+      },
+      {
+        "id": 20,
+        "type": "fill_blank",
+        "score": 5,
+        "difficulty": 2,
+        "knowledge_point": "加法的初步认识",
+        "question": "小红有2元钱，妈妈又给了2元，小红现在有 ___ 元钱。",
+        "options": [],
+        "answer": "4",
+        "explanation": "原有2元，增加2元。列式：$2 + 2 = 4$。验算：$4 - 2 = 2$ ✓。"
+      },
+      {
+        "id": 21,
+        "type": "fill_blank",
+        "score": 5,
+        "difficulty": 3,
+        "knowledge_point": "5以内数的分与合",
+        "question": "有两个盘子，一共放了5个苹果。第一个盘子放了1个，第二个盘子要放 ___ 个。",
+        "options": [],
+        "answer": "4",
+        "explanation": "总数是5，分成了1和另外一部分。列式：$5 - 1 = 4$。验算：$1 + 4 = 5$ ✓。"
+      },
+      {
+        "id": 22,
+        "type": "calculation",
+        "score": 5,
+        "difficulty": 1,
+        "knowledge_point": "减法的初步认识",
+        "question": "$5 - 4 = ?$",
+        "options": [],
+        "answer": "1",
+        "explanation": "$5 - 4 = 1$。验算：$1 + 4 = 5$ ✓。"
+      },
+      {
+        "id": 23,
+        "type": "calculation",
+        "score": 5,
+        "difficulty": 2,
+        "knowledge_point": "0的认识与相关加减法",
+        "question": "$3 - 3 + 2 = ?$",
+        "options": [],
+        "answer": "2",
+        "explanation": "先算 $3 - 3 = 0$，再算 $0 + 2 = 2$。验算：$2 - 2 + 3 = 3$ ✓。"
+      }
+    ]
+  },
+  "knowledge_summary": [
+    {
+      "point": "1~5的基数与序数含义",
+      "core_concept": "基数表示物体的总个数，回答“有几个”；序数表示物体排列中的位置，回答“第几个”。例如，3只小鸭排成一行，“有3只”说的是总数，“第2只”说的是位置。",
+      "key_formula": "数总数时回答“几个”；找位置时先确定从哪一边开始，再依次数“第1个、第2个……”。",
+      "tips": "先看题目问的是总数还是位置。数总数时，一个物体只数一次；找第几个时，先确定数的方向，再从起点一个一个数到目标物体。",
+      "common_mistakes": [
+        "把“第4个”误认为“一共有4个”。“第4个”表示位置，不一定表示物体总数是4。",
+        "没有看清从左边还是右边开始数，导致位置数错。",
+        "点数时漏数或重复数同一个物体，造成总数错误。"
+      ]
+    },
+    {
+      "point": "通过符号(=、>、<)比较大小",
+      "core_concept": "“=”表示两边一样大；“>”表示左边的数比右边大；“<”表示左边的数比右边小。例如，4>2，表示4比2大。",
+      "key_formula": "左边比右边大：左边 > 右边；左边比右边小：左边 < 右边；两边一样大：左边 = 右边。",
+      "tips": "先看两边分别是什么数；如果有算式，先算出得数；再比较两边谁大、谁小，最后选“=” “>”或“<”。记住：大于号开口朝大数，尖尖对小数；小于号开口也朝大数，尖尖对小数。",
+      "common_mistakes": [
+        "把“>”和“<”的方向弄反；左边数大于右边数时要用“>”。",
+        "两边一样大时误用“>”或“<”；一样大要用“=”。",
+        "比较含有算式的两边时，忘了先算出算式的得数。"
+      ]
+    },
+    {
+      "point": "5以内数的分与合",
+      "core_concept": "一个整体可以分成两个部分；把两个部分合起来，数量仍是原来的整体数量。例如，3个按钮可以分成1个和2个，合起来还是3个。",
+      "key_formula": "整体 = 部分 + 部分。知道整体和其中一部分，可以想出另一部分。",
+      "tips": "先数清整体有多少，再摆出或指出其中一部分，数一数剩下的部分。检查时把两部分合起来数，确认和整体一样多。按一部分从少到多依次尝试，可以有顺序地找出不同分法。",
+      "common_mistakes": [
+        "只想到一种分法，漏掉其他分法；可以按一部分的数量从少到多逐个尝试。",
+        "把两个部分的数量看反，或只数其中一部分；要分别数清两部分。",
+        "分完后两部分合起来不是原来的整体数量；要把两部分重新合起来检查。"
+      ]
+    },
+    {
+      "point": "加法的初步认识",
+      "core_concept": "加法表示把两部分合在一起，求合起来一共有多少。比如盒中原有3枚棋子，又放入0枚，合起来还是3枚，可以写成3+0=3。算式里的“+”叫加号，“=”表示两边的数相等。",
+      "key_formula": "部分 + 部分 = 合起来的总数。例如：3+0=3。",
+      "tips": "先找出题目中的两部分，再把它们合起来数一数，最后用“第一部分+第二部分=总数”写算式。数物体时一个一个指着数，不漏数、不重复数。",
+      "common_mistakes": [
+        "看到两部分合起来却写成减法；合并求总数时应使用加号。",
+        "数合起来的物体时漏数或重复数，导致总数不对。",
+        "把加号和等号混淆；加号连接两部分，等号表示算式两边相等。"
+      ]
+    },
+    {
+      "point": "减法的初步认识",
+      "core_concept": "减法表示从原来的总数中去掉一部分，求还剩多少；也可以在知道原来总数和剩下数量时，求去掉了多少。例如，4个纽扣去掉3个，还剩1个，可以写成4－3＝1。",
+      "key_formula": "原来总数－去掉的数量＝剩下的数量；原来总数－剩下的数量＝去掉的数量。",
+      "tips": "先弄清原来一共有多少，再看题目问的是“还剩多少”还是“去掉多少”。求还剩多少，就用原来总数减去去掉的数量；求去掉多少，就用原来总数减去剩下的数量。可以摆出相应数量的小物件，拿走一部分后数一数；算完还可以检查去掉的和剩下的合起来是否等于原来总数。",
+      "common_mistakes": [
+        "把去掉的数量当成原来总数，或把剩下的数量当成去掉的数量，导致减法顺序弄错。",
+        "题目问去掉了多少时，直接把已知的去掉数量当作答案，没有根据已知条件计算。",
+        "数物品时漏数或重复数，导致剩下的数量算错。"
+      ]
+    },
+    {
+      "point": "0的认识与相关加减法",
+      "core_concept": "0可以表示一个也没有。一个数加0或减0，结果还是这个数；一个数减去它自己，结果是0。例如，2+0=2，4-4=0。",
+      "key_formula": "一个数+0=这个数；一个数-0=这个数；一个数-它自己=0。",
+      "tips": "先看算式里的运算符号和0的位置：加0或减0，原来的数量不变；从一个数里减去和它相同的数，结果是0。可以用手指或物品摆一摆：先摆出原来的数量，再按算式添上或拿走物品。",
+      "common_mistakes": [
+        "把0+一个数算成0；加0表示没有增加，结果应是原来的数。",
+        "把减去0和减去原来的全部数量混淆；减去0没有拿走物品，减去和原数相同的数量才会剩0。",
+        "看到算式中有0就认为结果一定是0；要先看清0在哪个位置以及算式的运算符号。"
+      ]
+    }
+  ]
+}
